@@ -4,12 +4,12 @@ build-backend = "hatchling.build"
 
 [project]
 name = "pyirr"
-version = "0.84.1.2"
+version = "0.85.0.1"
 description = "Python implementation of the R package irr: coefficients of interrater reliability and agreement"
 readme = "README.md"
-license = "GPL-3.0-only"
+license = "GPL-3.0-or-later"
 license-files = ["LICENSE"]
-authors = [{ name = "Sophie de Klerk" }]
+authors = [{ name = "Sophie de Klerk", email = "s.de.klerk.92@gmail.com" }]
 requires-python = ">=3.11"
 keywords = ["statistics", "interrater reliability", "agreement", "kappa", "krippendorff"]
 classifiers = [

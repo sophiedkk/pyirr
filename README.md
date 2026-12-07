@@ -1,8 +1,8 @@
 # Coefficients of Interrater Reliability and Agreement
 
-[![Tests](https://github.com/rickdkk/pyirr/actions/workflows/python-app.yml/badge.svg)](https://github.com/rickdkk/pyirr/actions)
+[![Tests](https://github.com/sophiedkk/pyirr/actions/workflows/python-app.yml/badge.svg)](https://github.com/sophiedkk/pyirr/actions)
 [![DOI](https://zenodo.org/badge/484431981.svg)](https://zenodo.org/badge/latestdoi/484431981)
-[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://github.com/rickdkk/pyirr/blob/main/LICENSE)
+[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://github.com/sophiedkk/pyirr/blob/main/LICENSE)
 
 Python implementation of the R package [irr](https://CRAN.R-project.org/package=irr), all credit goes to the original
 authors [1]. The package contains functions to calculate coefficients of Interrater Reliability and Agreement for
@@ -68,7 +68,7 @@ Another simple example:
 ```python
 from pyirr import read_data, kappam_fleiss
 
-data = read_data("anxiety")  # loads example data
+data = read_data("diagnoses")  # loads example data
 kappam_fleiss(data, detail=True)
 ```
 
@@ -96,6 +96,6 @@ Subjects = 30
 
 ## References
 
-1. Gamer, M., Lemon, J., Gamer, M.M., Robinson, A. and Kendall's, W., 2012. Package 'irr'. Various coefficients of
-   interrater reliability and agreement, 22.
+1. Gamer, M., Lemon, J., Fellows, I. and Singh, P. irr: Various Coefficients of Interrater Reliability and Agreement.
+   R package. <https://CRAN.R-project.org/package=irr>
 2. Krippendorff, K., 2011. Computing Krippendorff's alpha-reliability. <https://repository.upenn.edu/asc_papers/43>

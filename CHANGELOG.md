@@ -29,6 +29,7 @@ All notable changes to this project are documented in this file. The format foll
   does, where it used the estimated ICC as irr 0.84.1 did. p-values change; the ICC and its interval do not.
 - `N2_cohen_kappa` raises `ValueError` when no agreement table matches the marginals and kappa.
 - pyirr requires Python 3.11 or later.
+- The package metadata declares the license as GPL-3.0-or-later. The license text is unchanged.
 
 Thanks to Hiroyuki Tajima for reporting the `kripp_alpha` errors and publishing the test data
 (<https://doi.org/10.5281/zenodo.24909450>).

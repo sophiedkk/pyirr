@@ -1,9 +1,10 @@
-cff-version: 1.1.0
+cff-version: 1.2.0
 message: "If you use this software, please be sure to cite the original R source. I would also appreciate it if you cite this repo."
 authors:
   - family-names: de Klerk
-    given-names: Rick
+    given-names: Sophie
     orcid: https://orcid.org/0000-0003-2745-1963
-title: rickdkk/pyirr: v0.84.1.2
-version: v0.84.1.2
-date-released: 2022-04-27
+title: pyirr
+version: 0.85.0.1
+repository-code: https://github.com/sophiedkk/pyirr
+license: GPL-3.0-or-later
