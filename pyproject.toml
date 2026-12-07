@@ -34,7 +34,12 @@ Issues = "https://github.com/sophiedkk/pyirr/issues"
 Changelog = "https://github.com/sophiedkk/pyirr/blob/main/CHANGELOG.md"
 
 [dependency-groups]
-dev = ["pytest>=8"]
+dev = ["pytest>=8", "pytest-xdist>=3.6"]
+typecheck = ["basedpyright", "pandas-stubs~=3.1.2"]
+
+[tool.uv]
+# pandas-stubs needs NumPy 2, which the oldest supported pandas cannot use, so uv resolves the groups apart.
+conflicts = [[{ group = "dev" }, { group = "typecheck" }]]
 
 [tool.hatch.build.targets.sdist]
 include = ["src", "tests", "scripts", "CHANGELOG.md", "CITATION.cff"]

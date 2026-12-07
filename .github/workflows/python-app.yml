@@ -23,7 +23,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - uses: astral-sh/setup-uv@v10
-      - run: uv run --with basedpyright basedpyright
+      - run: uv run --no-dev --group typecheck basedpyright
 
   test:
     runs-on: ubuntu-latest
@@ -40,4 +40,5 @@ jobs:
       - uses: astral-sh/setup-uv@v10
         with:
           python-version: ${{ matrix.python-version }}
-      - run: uv run --resolution ${{ matrix.resolution }} pytest
+      # --upgrade resolves afresh, so these jobs test the newest (or lowest) allowed versions, not uv.lock.
+      - run: uv run --upgrade --resolution ${{ matrix.resolution }} pytest -n auto
