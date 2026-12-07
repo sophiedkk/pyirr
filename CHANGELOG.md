@@ -9,6 +9,12 @@ All notable changes to this project are documented in this file. The format foll
 
 - Type hints for all public functions and `IRR_result`, and a `py.typed` marker so type checkers and editors use
   them.
+- A test that compares pyirr with saved results of R's irr 0.85 on 466 cases, and a script to recompute those
+  results with another irr release. Four `kripp_alpha` cases differ on purpose and are marked as such.
+- Tests against every dataset of Hiroyuki Tajima's audit that pyirr covers: the exact reference values for
+  `kappa2`, `kappam_fleiss`, `intraclass_correlation` and `kripp_alpha` (7,577 datasets), the audit's metamorphic
+  checks (rater order, unit order, renamed categories, an empty unit, rescaled ratings) for all four, and exact
+  alpha for irr's example datasets.
 
 ### Fixed
 

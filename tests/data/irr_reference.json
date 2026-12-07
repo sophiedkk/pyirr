@@ -1,0 +1,4298 @@
+{
+  "irr_version": "0.85",
+  "r_version": "R version 4.6.2 (2026-10-29)",
+  "results": {
+    "agree video": {
+      "value": 35,
+      "subjects": 20,
+      "raters": 4
+    },
+    "agree video tol1": {
+      "value": 90,
+      "subjects": 20,
+      "raters": 4
+    },
+    "agree diagnoses": {
+      "value": 16.6666666666667,
+      "subjects": 30,
+      "raters": 6
+    },
+    "agree perfect disagreement": {
+      "value": 0,
+      "subjects": 3,
+      "raters": 2
+    },
+    "bhapkar vision": {
+      "value": 11.9757201555257,
+      "statistic": 11.9757201555257,
+      "p.value": 0.00746679746972396,
+      "subjects": 7477,
+      "raters": 2
+    },
+    "finn video oneway": {
+      "value": 0.901428571428571,
+      "statistic": 10.1449275362319,
+      "p.value": 2.89486817822881e-20,
+      "subjects": 20,
+      "raters": 4
+    },
+    "finn video twoway": {
+      "value": 0.924736842105263,
+      "statistic": 13.2867132867133,
+      "p.value": 1.73627944753423e-23,
+      "subjects": 20,
+      "raters": 4
+    },
+    "icc anxiety oneway consistency single": {
+      "value": 0.175022381378693,
+      "p.value": 0.0939307271289246,
+      "subjects": 20,
+      "raters": 3,
+      "Fvalue": 1.63646228974498,
+      "df1": 19,
+      "df2": 40,
+      "lbound": -0.0774465748654547,
+      "ubound": 0.48433609381882
+    },
+    "icc anxiety oneway consistency average": {
+      "value": 0.388925729442971,
+      "p.value": 0.0939307271289246,
+      "subjects": 20,
+      "raters": 3,
+      "Fvalue": 1.63646228974498,
+      "df1": 19,
+      "df2": 40,
+      "lbound": -0.274923489878688,
+      "ubound": 0.738065123579582
+    },
+    "icc anxiety twoway consistency single": {
+      "value": 0.216049382716049,
+      "p.value": 0.0562012735474976,
+      "subjects": 20,
+      "raters": 3,
+      "Fvalue": 1.82677165354331,
+      "df1": 19,
+      "df2": 38,
+      "lbound": -0.0462578853236331,
+      "ubound": 0.522259078395644
+    },
+    "icc anxiety twoway consistency average": {
+      "value": 0.452586206896552,
+      "p.value": 0.0562012735474976,
+      "subjects": 20,
+      "raters": 3,
+      "Fvalue": 1.82677165354331,
+      "df1": 19,
+      "df2": 38,
+      "lbound": -0.152921286654072,
+      "ubound": 0.766330800234059
+    },
+    "icc anxiety twoway agreement single": {
+      "value": 0.197998259355962,
+      "p.value": 0.0562012735474976,
+      "subjects": 20,
+      "raters": 3,
+      "Fvalue": 1.82677165354331,
+      "df1": 19,
+      "df2": 38,
+      "lbound": -0.0389106260931603,
+      "ubound": 0.493573945972123
+    },
+    "icc anxiety twoway agreement single r0=0.3": {
+      "value": 0.197998259355962,
+      "p.value": 0.745820884360429,
+      "subjects": 20,
+      "raters": 3,
+      "Fvalue": 0.750142126208073,
+      "df1": 19,
+      "df2": 38.8321023201654,
+      "lbound": -0.0389106260931603,
+      "ubound": 0.493573945972123
+    },
+    "icc anxiety twoway agreement average": {
+      "value": 0.425498753117207,
+      "p.value": 0.0562012735474976,
+      "subjects": 20,
+      "raters": 3,
+      "Fvalue": 1.82677165354331,
+      "df1": 19,
+      "df2": 38,
+      "lbound": -0.137308090502411,
+      "ubound": 0.746325723570516
+    },
+    "icc anxiety twoway agreement average r0=0.3": {
+      "value": 0.425498753117207,
+      "p.value": 0.279130823820235,
+      "subjects": 20,
+      "raters": 3,
+      "Fvalue": 1.23563151117874,
+      "df1": 19,
+      "df2": 39.9972903255617,
+      "lbound": -0.137308090502411,
+      "ubound": 0.746325723570516
+    },
+    "icc video oneway consistency single": {
+      "value": 0.112690355329949,
+      "p.value": 0.115633453098413,
+      "subjects": 20,
+      "raters": 4,
+      "Fvalue": 1.50800915331808,
+      "df1": 19,
+      "df2": 60,
+      "lbound": -0.0615796660821712,
+      "ubound": 0.377190130142396
+    },
+    "icc video oneway consistency average": {
+      "value": 0.336874051593323,
+      "p.value": 0.115633453098413,
+      "subjects": 20,
+      "raters": 4,
+      "Fvalue": 1.50800915331808,
+      "df1": 19,
+      "df2": 60,
+      "lbound": -0.302134732066045,
+      "ubound": 0.707816418986385
+    },
+    "icc video twoway consistency single": {
+      "value": 0.195983935742972,
+      "p.value": 0.0251150227303674,
+      "subjects": 20,
+      "raters": 4,
+      "Fvalue": 1.97502497502498,
+      "df1": 19,
+      "df2": 57,
+      "lbound": -0.000169158949305537,
+      "ubound": 0.466372031612043
+    },
+    "icc video twoway consistency average": {
+      "value": 0.493677288821447,
+      "p.value": 0.0251150227303674,
+      "subjects": 20,
+      "raters": 4,
+      "Fvalue": 1.97502497502498,
+      "df1": 19,
+      "df2": 57,
+      "lbound": -0.000676979348568141,
+      "ubound": 0.77757309471745
+    },
+    "icc video twoway agreement single": {
+      "value": 0.156913183279743,
+      "p.value": 0.0251150227303674,
+      "subjects": 20,
+      "raters": 4,
+      "Fvalue": 1.97502497502498,
+      "df1": 19,
+      "df2": 57,
+      "lbound": -0.00248887727548358,
+      "ubound": 0.401993056733206
+    },
+    "icc video twoway agreement single r0=0.3": {
+      "value": 0.156913183279743,
+      "p.value": 0.878587354002024,
+      "subjects": 20,
+      "raters": 4,
+      "Fvalue": 0.608601961387924,
+      "df1": 19,
+      "df2": 42.4724385815863,
+      "lbound": -0.00248887727548358,
+      "ubound": 0.401993056733206
+    },
+    "icc video twoway agreement average": {
+      "value": 0.426759947529515,
+      "p.value": 0.0251150227303674,
+      "subjects": 20,
+      "raters": 4,
+      "Fvalue": 1.97502497502498,
+      "df1": 19,
+      "df2": 57,
+      "lbound": -0.0517264245532243,
+      "ubound": 0.734949228406137
+    },
+    "icc video twoway agreement average r0=0.3": {
+      "value": 0.426759947529515,
+      "p.value": 0.242705777265401,
+      "subjects": 20,
+      "raters": 4,
+      "Fvalue": 1.26499085923218,
+      "df1": 19,
+      "df2": 57.1428535769449,
+      "lbound": -0.0517264245532243,
+      "ubound": 0.734949228406137
+    },
+    "iota anxiety": {
+      "value": 0.189979123173278,
+      "subjects": 20,
+      "raters": 3
+    },
+    "iota diagnoses": {
+      "value": 0.441808540329333,
+      "subjects": 30,
+      "raters": 6
+    },
+    "kappa2 anxiety squared": {
+      "value": 0.29676511954993,
+      "statistic": 1.34049877333002,
+      "p.value": 0.180083242860214,
+      "subjects": 20,
+      "raters": 2
+    },
+    "kappa2 anxiety equal": {
+      "value": 0.189189189189189,
+      "statistic": 1.41565884998826,
+      "p.value": 0.156875411933563,
+      "subjects": 20,
+      "raters": 2
+    },
+    "kappa2 anxiety unweighted": {
+      "value": 0.119496855345912,
+      "statistic": 1.16376222865954,
+      "p.value": 0.244520383076167,
+      "subjects": 20,
+      "raters": 2
+    },
+    "kappa2 diagnoses 2:3": {
+      "value": 0.631147540983606,
+      "statistic": 7.55976508863548,
+      "p.value": 4.04121180963557e-14,
+      "subjects": 30,
+      "raters": 2
+    },
+    "kappa2 diagnoses 5:6": {
+      "value": 0.648241206030151,
+      "statistic": 5.38211649075374,
+      "p.value": 7.36150971292204e-08,
+      "subjects": 30,
+      "raters": 2
+    },
+    "kappa2 vision": {
+      "value": 0.595388828089434,
+      "statistic": 84.5809811002106,
+      "p.value": 0,
+      "subjects": 7477,
+      "raters": 2
+    },
+    "kappam.fleiss diagnoses": {
+      "value": 0.430244520060141,
+      "statistic": 17.6518305829914,
+      "p.value": 0,
+      "subjects": 30,
+      "raters": 6
+    },
+    "kappam.fleiss diagnoses exact": {
+      "value": 0.441808540329333,
+      "subjects": 30,
+      "raters": 6
+    },
+    "kappam.fleiss diagnoses detail": {
+      "value": 0.430244520060141,
+      "statistic": 17.6518305829914,
+      "p.value": 0,
+      "subjects": 30,
+      "raters": 6,
+      "detail": {
+        "rows": ["1. Depression", "2. Personality Disorder", "3. Schizophrenia", "4. Neurosis", "5. Other"],
+        "values": [
+          [0.245, 5.192, 0],
+          [0.245, 5.192, 0],
+          [0.52, 11.031, 0],
+          [0.471, 9.994, 0],
+          [0.566, 12.009, 0]
+        ]
+      }
+    },
+    "kappam.fleiss anxiety detail": {
+      "value": -0.0410764872521247,
+      "statistic": -0.63415188879512,
+      "p.value": 0.525981702123044,
+      "subjects": 20,
+      "raters": 3,
+      "detail": {
+        "rows": ["1", "2", "3", "4", "5", "6"],
+        "values": [
+          [-0.08, -0.62, 0.535],
+          [-0.023, -0.176, 0.86],
+          [-0.111, -0.861, 0.389],
+          [0.135, 1.043, 0.297],
+          [-0.071, -0.553, 0.58],
+          [-0.071, -0.553, 0.58]
+        ]
+      }
+    },
+    "kappam.light diagnoses": {
+      "value": 0.459412144434595,
+      "statistic": 2.30539873732781,
+      "p.value": 0.0211442521572063,
+      "subjects": 30,
+      "raters": 6
+    },
+    "kappam.light anxiety": {
+      "value": -0.0174788748697766,
+      "statistic": "NaN",
+      "p.value": "NaN",
+      "subjects": 20,
+      "raters": 3,
+      "r_warning": "NaNs produced"
+    },
+    "kendall anxiety": {
+      "value": 0.501921470342523,
+      "statistic": 28.6095238095238,
+      "p.value": 0.0723803546937571,
+      "subjects": 20,
+      "raters": 3,
+      "error": "Coefficient may be incorrect due to ties"
+    },
+    "kendall anxiety correct": {
+      "value": 0.53965687595437,
+      "statistic": 30.7604419293991,
+      "p.value": 0.0428834731269479,
+      "subjects": 20,
+      "raters": 3
+    },
+    "kendall video correct": {
+      "value": 0.391584158415842,
+      "statistic": 29.760396039604,
+      "p.value": 0.0549280769925545,
+      "subjects": 20,
+      "raters": 4
+    },
+    "maxwell median split": {
+      "value": 0.6,
+      "subjects": 20,
+      "raters": 2
+    },
+    "meancor anxiety": {
+      "value": 0.223502032389992,
+      "statistic": 0.921522487084155,
+      "p.value": 0.356777706438648,
+      "subjects": 20,
+      "raters": 3
+    },
+    "meancor video nofisher": {
+      "value": "NA",
+      "subjects": 20,
+      "raters": 4,
+      "r_warning": "the standard deviation is zero"
+    },
+    "meancor perfect": {
+      "value": 0.828571428571429,
+      "statistic": 1.43512781198564,
+      "p.value": 0.151250679539311,
+      "subjects": 6,
+      "raters": 4,
+      "error": "3 perfect correlations were dropped before averaging"
+    },
+    "meanrho anxiety": {
+      "value": 0.313750486676494,
+      "statistic": 1.29362639665613,
+      "p.value": 0.195794500116623,
+      "subjects": 20,
+      "raters": 3,
+      "error": "Coefficient may be incorrect due to ties"
+    },
+    "meanrho video nofisher": {
+      "value": "NA",
+      "subjects": 20,
+      "raters": 4,
+      "error": "Coefficient may be incorrect due to ties",
+      "r_warning": "the standard deviation is zero"
+    },
+    "meanrho ties": {
+      "value": 0.773312936035456,
+      "statistic": 1.33941729536367,
+      "p.value": 0.180434862067015,
+      "subjects": 6,
+      "raters": 3,
+      "error": "Coefficient may be incorrect due to ties"
+    },
+    "meanrho perfect and ties": {
+      "value": 0.869656553478673,
+      "statistic": 1.5062893357603,
+      "p.value": 0.131992914548616,
+      "subjects": 6,
+      "raters": 3,
+      "error": "1 perfect correlation was dropped before averaging \n Coefficient may be incorrect due to ties"
+    },
+    "N.cohen.kappa": {
+      "value": 96
+    },
+    "N2.cohen.kappa 3": {
+      "value": 101
+    },
+    "N2.cohen.kappa 6": {
+      "value": 18
+    },
+    "N2.cohen.kappa 10": {
+      "value": 47
+    },
+    "N2.cohen.kappa power below alpha": {
+      "value": 4,
+      "r_warning": "Power is less than Alpha"
+    },
+    "rater.bias vision": {
+      "value": 0.536909674461256,
+      "statistic": 11.8849151765245,
+      "p.value": 0.000565904027039821,
+      "subjects": 7477,
+      "raters": 2
+    },
+    "relInterIntra gonio": {
+      "subjects": 29,
+      "raters": 2,
+      "value": {
+        "rohat": {
+          "rhohat.inter.random": 0.945065704196461,
+          "rhohat.intra.random": 0.984249114673392,
+          "rhohat.inter.fixed": 0.961251443214779,
+          "rhohat.intra.fixed": 0.983979355948605,
+          "rhohat.intra.random.part.a": 0.986438933579531,
+          "rhohat.intra.random.part.b": 0.982068996692559,
+          "rhohat.intra.fixed.part.a": 0.98620615334878,
+          "rhohat.intra.fixed.part.b": 0.981762591857534
+        },
+        "Fs": {
+          "Finter": 17.3735406785844,
+          "Fintra": 14.0484917766797,
+          "Fintra.a": 16.3533224587912,
+          "Fintra.b": 12.3130898513251
+        },
+        "pvalue": {
+          "pvalue.Finter": 2.04033456796537e-11,
+          "pvalue.Fintra": 0,
+          "pvalue.Fintra.a": 0,
+          "pvalue.Fintra.b": 1.4432899320127e-15
+        },
+        "lowvalue": {
+          "lowinter.random": 0.853592283119828,
+          "lowinter.fixed": 0.935356881665684,
+          "lowintra": 0.973051501584253,
+          "lowintra.a": 0.976790844808306,
+          "lowintra.b": 0.969331047117566
+        },
+        "sem": {
+          "SEMintra": 0.92537659311248,
+          "SEMintra.part.a": 0.857690027870236,
+          "SEMintra.part.b": 0.988438917815802,
+          "SEMinter.random": 1.72817534941168,
+          "SEMinter.fixed": 1.43915075608538
+        }
+      }
+    },
+    "robinson anxiety": {
+      "value": 0.477366255144033,
+      "subjects": 20,
+      "raters": 3
+    },
+    "robinson video": {
+      "value": 0.396987951807229,
+      "subjects": 20,
+      "raters": 4
+    },
+    "stuart.maxwell.mh vision": {
+      "value": 11.9565696229826,
+      "statistic": 11.9565696229826,
+      "p.value": 0.00753342505480059,
+      "subjects": 7477,
+      "raters": 2
+    },
+    "kripp.alpha nmm nominal": {
+      "value": 0.743421052631579,
+      "subjects": 12,
+      "raters": 4
+    },
+    "kripp.alpha anxiety nominal": {
+      "value": -0.032400849858357,
+      "subjects": 20,
+      "raters": 3
+    },
+    "kripp.alpha nmm ordinal": {
+      "value": 0.815387503754881,
+      "subjects": 12,
+      "raters": 4
+    },
+    "kripp.alpha anxiety ordinal": {
+      "value": 0.221847851608359,
+      "subjects": 20,
+      "raters": 3
+    },
+    "kripp.alpha nmm interval": {
+      "value": 0.849107142857143,
+      "subjects": 12,
+      "raters": 4
+    },
+    "kripp.alpha anxiety interval": {
+      "value": 0.163065545243619,
+      "subjects": 20,
+      "raters": 3
+    },
+    "kripp.alpha nmm ratio": {
+      "value": 0.797402774711612,
+      "subjects": 12,
+      "raters": 4
+    },
+    "kripp.alpha anxiety ratio": {
+      "value": 0.134528470566634,
+      "subjects": 20,
+      "raters": 3
+    },
+    "corpus icc 1 oneway consistency single": {
+      "value": 0.0980836070084855,
+      "p.value": 0.227854795534055,
+      "subjects": 5,
+      "raters": 5,
+      "Fvalue": 1.54375110470693,
+      "df1": 4,
+      "df2": 20,
+      "lbound": -0.126322066742723,
+      "ubound": 0.709545863796493
+    },
+    "corpus icc 1 oneway consistency average": {
+      "value": 0.352227184193762,
+      "p.value": 0.227854795534055,
+      "subjects": 5,
+      "raters": 5,
+      "Fvalue": 1.54375110470693,
+      "df1": 4,
+      "df2": 20,
+      "lbound": -1.27672398195669,
+      "ubound": 0.924325103373821
+    },
+    "corpus icc 1 twoway consistency single": {
+      "value": 0.0873897318667596,
+      "p.value": 0.255030888952576,
+      "subjects": 5,
+      "raters": 5,
+      "Fvalue": 1.47878998800614,
+      "df1": 4,
+      "df2": 16,
+      "lbound": -0.137262987452915,
+      "ubound": 0.701773386725018
+    },
+    "corpus icc 1 twoway consistency average": {
+      "value": 0.32377145631862,
+      "p.value": 0.255030888952576,
+      "subjects": 5,
+      "raters": 5,
+      "Fvalue": 1.47878998800614,
+      "df1": 4,
+      "df2": 16,
+      "lbound": -1.52193791940763,
+      "ubound": 0.921665541022018
+    },
+    "corpus icc 1 twoway agreement single": {
+      "value": 0.0908797582873796,
+      "p.value": 0.255030888952576,
+      "subjects": 5,
+      "raters": 5,
+      "Fvalue": 1.47878998800614,
+      "df1": 4,
+      "df2": 16,
+      "lbound": -0.141149619052559,
+      "ubound": 0.70982499612947
+    },
+    "corpus icc 1 twoway agreement average": {
+      "value": 0.333254454385801,
+      "p.value": 0.255030888952576,
+      "subjects": 5,
+      "raters": 5,
+      "Fvalue": 1.47878998800614,
+      "df1": 4,
+      "df2": 16,
+      "lbound": -1.55902282848706,
+      "ubound": 0.924186532965809
+    },
+    "corpus icc 2 oneway consistency single": {
+      "value": 0.21089546215917,
+      "p.value": 0.205121918893215,
+      "subjects": 5,
+      "raters": 3,
+      "Fvalue": 1.80177765573201,
+      "df1": 4,
+      "df2": 10,
+      "lbound": -0.248319006711661,
+      "ubound": 0.832726568737276
+    },
+    "corpus icc 2 oneway consistency average": {
+      "value": 0.444992562307178,
+      "p.value": 0.205121918893215,
+      "subjects": 5,
+      "raters": 3,
+      "Fvalue": 1.80177765573201,
+      "df1": 4,
+      "df2": 10,
+      "lbound": -1.47996281006711,
+      "ubound": 0.937243904643842
+    },
+    "corpus icc 2 twoway consistency single": {
+      "value": 0.205589269334058,
+      "p.value": 0.22669646811456,
+      "subjects": 5,
+      "raters": 3,
+      "Fvalue": 1.77638403434599,
+      "df1": 4,
+      "df2": 8,
+      "lbound": -0.275740204866802,
+      "ubound": 0.832880097513396
+    },
+    "corpus icc 2 twoway consistency average": {
+      "value": 0.437058664869071,
+      "p.value": 0.22669646811456,
+      "subjects": 5,
+      "raters": 3,
+      "Fvalue": 1.77638403434599,
+      "df1": 4,
+      "df2": 8,
+      "lbound": -1.84433552636816,
+      "ubound": 0.937308726119333
+    },
+    "corpus icc 2 twoway agreement single": {
+      "value": 0.207917139945681,
+      "p.value": 0.22669646811456,
+      "subjects": 5,
+      "raters": 3,
+      "Fvalue": 1.77638403434599,
+      "df1": 4,
+      "df2": 8,
+      "lbound": -0.264622514758669,
+      "ubound": 0.833386437872934
+    },
+    "corpus icc 2 twoway agreement average": {
+      "value": 0.440553974922053,
+      "p.value": 0.22669646811456,
+      "subjects": 5,
+      "raters": 3,
+      "Fvalue": 1.77638403434599,
+      "df1": 4,
+      "df2": 8,
+      "lbound": -1.60909407536494,
+      "ubound": 0.937300570000024
+    },
+    "corpus icc 3 oneway consistency single": {
+      "value": 0.774964838255978,
+      "p.value": 1.89708376524618e-06,
+      "subjects": 5,
+      "raters": 5,
+      "Fvalue": 18.21875,
+      "df1": 4,
+      "df2": 20,
+      "lbound": 0.45555079778638,
+      "ubound": 0.9687405176195
+    },
+    "corpus icc 3 oneway consistency average": {
+      "value": 0.945111492281304,
+      "p.value": 1.89708376524618e-06,
+      "subjects": 5,
+      "raters": 5,
+      "Fvalue": 18.21875,
+      "df1": 4,
+      "df2": 20,
+      "lbound": 0.807083627457514,
+      "ubound": 0.993587748596076
+    },
+    "corpus icc 3 twoway consistency single": {
+      "value": 0.741496598639456,
+      "p.value": 2.45740070918573e-05,
+      "subjects": 5,
+      "raters": 5,
+      "Fvalue": 15.3421052631579,
+      "df1": 4,
+      "df2": 16,
+      "lbound": 0.383766570691672,
+      "ubound": 0.963354382341722
+    },
+    "corpus icc 3 twoway consistency average": {
+      "value": 0.934819897084048,
+      "p.value": 2.45740070918573e-05,
+      "subjects": 5,
+      "raters": 5,
+      "Fvalue": 15.3421052631579,
+      "df1": 4,
+      "df2": 16,
+      "lbound": 0.756916245741791,
+      "ubound": 0.992449522952323
+    },
+    "corpus icc 3 twoway agreement single": {
+      "value": 0.773049645390071,
+      "p.value": 2.45740070918573e-05,
+      "subjects": 5,
+      "raters": 5,
+      "Fvalue": 15.3421052631579,
+      "df1": 4,
+      "df2": 16,
+      "lbound": 0.433041834722221,
+      "ubound": 0.968855808903532
+    },
+    "corpus icc 3 twoway agreement average": {
+      "value": 0.944540727902946,
+      "p.value": 2.45740070918573e-05,
+      "subjects": 5,
+      "raters": 5,
+      "Fvalue": 15.3421052631579,
+      "df1": 4,
+      "df2": 16,
+      "lbound": 0.792737544857429,
+      "ubound": 0.993610948572961
+    },
+    "corpus icc 4 oneway consistency single": {
+      "value": 0.791666666666667,
+      "p.value": 9.216e-07,
+      "subjects": 5,
+      "raters": 5,
+      "Fvalue": 20,
+      "df1": 4,
+      "df2": 20,
+      "lbound": 0.484025103764522,
+      "ubound": 0.97146100212505
+    },
+    "corpus icc 4 oneway consistency average": {
+      "value": 0.95,
+      "p.value": 9.216e-07,
+      "subjects": 5,
+      "raters": 5,
+      "Fvalue": 20,
+      "df1": 4,
+      "df2": 20,
+      "lbound": 0.82426524188708,
+      "ubound": 0.994158839736738
+    },
+    "corpus icc 4 twoway consistency single": {
+      "value": 0.800420168067227,
+      "p.value": 3.26153216961721e-06,
+      "subjects": 5,
+      "raters": 5,
+      "Fvalue": 21.0526315789474,
+      "df1": 4,
+      "df2": 16,
+      "lbound": 0.481597765698308,
+      "ubound": 0.973080439117499
+    },
+    "corpus icc 4 twoway consistency average": {
+      "value": 0.9525,
+      "p.value": 3.26153216961721e-06,
+      "subjects": 5,
+      "raters": 5,
+      "Fvalue": 21.0526315789474,
+      "df1": 4,
+      "df2": 16,
+      "lbound": 0.82285271408433,
+      "ubound": 0.994497589851505
+    },
+    "corpus icc 4 twoway agreement single": {
+      "value": 0.792099792099792,
+      "p.value": 3.26153216961721e-06,
+      "subjects": 5,
+      "raters": 5,
+      "Fvalue": 21.0526315789474,
+      "df1": 4,
+      "df2": 16,
+      "lbound": 0.486311493203931,
+      "ubound": 0.97147401766818
+    },
+    "corpus icc 4 twoway agreement average": {
+      "value": 0.950124688279302,
+      "p.value": 3.26153216961721e-06,
+      "subjects": 5,
+      "raters": 5,
+      "Fvalue": 21.0526315789474,
+      "df1": 4,
+      "df2": 16,
+      "lbound": 0.82543446292659,
+      "ubound": 0.994162311715953
+    },
+    "corpus icc 5 oneway consistency single": {
+      "value": 0.570392739165752,
+      "p.value": 2.55124054815084e-11,
+      "subjects": 20,
+      "raters": 5,
+      "Fvalue": 7.63853699839843,
+      "df1": 19,
+      "df2": 80,
+      "lbound": 0.375968182768762,
+      "ubound": 0.762872508565056
+    },
+    "corpus icc 5 oneway consistency average": {
+      "value": 0.869084878398878,
+      "p.value": 2.55124054815084e-11,
+      "subjects": 20,
+      "raters": 5,
+      "Fvalue": 7.63853699839843,
+      "df1": 19,
+      "df2": 80,
+      "lbound": 0.750773348227125,
+      "ubound": 0.941471535304358
+    },
+    "corpus icc 5 twoway consistency single": {
+      "value": 0.567342025040545,
+      "p.value": 5.6911317111178e-11,
+      "subjects": 20,
+      "raters": 5,
+      "Fvalue": 7.55647252421166,
+      "df1": 19,
+      "df2": 76,
+      "lbound": 0.371053884976444,
+      "ubound": 0.761241270339464
+    },
+    "corpus icc 5 twoway consistency average": {
+      "value": 0.867663119690318,
+      "p.value": 5.6911317111178e-11,
+      "subjects": 20,
+      "raters": 5,
+      "Fvalue": 7.55647252421166,
+      "df1": 19,
+      "df2": 76,
+      "lbound": 0.746823049401176,
+      "ubound": 0.940973846533086
+    },
+    "corpus icc 5 twoway agreement single": {
+      "value": 0.569991489445036,
+      "p.value": 5.6911317111178e-11,
+      "subjects": 20,
+      "raters": 5,
+      "Fvalue": 7.55647252421166,
+      "df1": 19,
+      "df2": 76,
+      "lbound": 0.374971437863716,
+      "ubound": 0.762793960422916
+    },
+    "corpus icc 5 twoway agreement average": {
+      "value": 0.868898483676339,
+      "p.value": 5.6911317111178e-11,
+      "subjects": 20,
+      "raters": 5,
+      "Fvalue": 7.55647252421166,
+      "df1": 19,
+      "df2": 76,
+      "lbound": 0.750031680567478,
+      "ubound": 0.941441555934635
+    },
+    "corpus icc 6 oneway consistency single": {
+      "value": 0.753762903005775,
+      "p.value": 4.12110739102321e-20,
+      "subjects": 20,
+      "raters": 5,
+      "Fvalue": 16.3056325023084,
+      "df1": 19,
+      "df2": 80,
+      "lbound": 0.602072745765513,
+      "ubound": 0.876457990822584
+    },
+    "corpus icc 6 oneway consistency average": {
+      "value": 0.938671498952376,
+      "p.value": 4.12110739102321e-20,
+      "subjects": 20,
+      "raters": 5,
+      "Fvalue": 16.3056325023084,
+      "df1": 19,
+      "df2": 80,
+      "lbound": 0.883247276652129,
+      "ubound": 0.972581754005935
+    },
+    "corpus icc 6 twoway consistency single": {
+      "value": 0.764185619113255,
+      "p.value": 3.2070052748305e-20,
+      "subjects": 20,
+      "raters": 5,
+      "Fvalue": 17.2031173891865,
+      "df1": 19,
+      "df2": 76,
+      "lbound": 0.615152433691093,
+      "ubound": 0.882544905276222
+    },
+    "corpus icc 6 twoway consistency average": {
+      "value": 0.941871000622912,
+      "p.value": 3.2070052748305e-20,
+      "subjects": 20,
+      "raters": 5,
+      "Fvalue": 17.2031173891865,
+      "df1": 19,
+      "df2": 76,
+      "lbound": 0.888791977193259,
+      "ubound": 0.974072751072256
+    },
+    "corpus icc 6 twoway agreement single": {
+      "value": 0.754393922213403,
+      "p.value": 3.2070052748305e-20,
+      "subjects": 20,
+      "raters": 5,
+      "Fvalue": 17.2031173891865,
+      "df1": 19,
+      "df2": 76,
+      "lbound": 0.602701771790163,
+      "ubound": 0.876815705521661
+    },
+    "corpus icc 6 twoway agreement average": {
+      "value": 0.938867093787926,
+      "p.value": 3.2070052748305e-20,
+      "subjects": 20,
+      "raters": 5,
+      "Fvalue": 17.2031173891865,
+      "df1": 19,
+      "df2": 76,
+      "lbound": 0.883421793201035,
+      "ubound": 0.972680532470371
+    },
+    "corpus icc 7 oneway consistency single": {
+      "value": 0.76361238770203,
+      "p.value": 8.89950892003846e-21,
+      "subjects": 20,
+      "raters": 5,
+      "Fvalue": 17.1517005962962,
+      "df1": 19,
+      "df2": 80,
+      "lbound": 0.615666595411773,
+      "ubound": 0.881976735206493
+    },
+    "corpus icc 7 oneway consistency average": {
+      "value": 0.94169674345785,
+      "p.value": 8.89950892003846e-21,
+      "subjects": 20,
+      "raters": 5,
+      "Fvalue": 17.1517005962962,
+      "df1": 19,
+      "df2": 80,
+      "lbound": 0.889006516300479,
+      "ubound": 0.973934255642635
+    },
+    "corpus icc 7 twoway consistency single": {
+      "value": 0.769836400060361,
+      "p.value": 1.33555580583518e-20,
+      "subjects": 20,
+      "raters": 5,
+      "Fvalue": 17.7236782936627,
+      "df1": 19,
+      "df2": 76,
+      "lbound": 0.623047105823176,
+      "ubound": 0.88567916653967
+    },
+    "corpus icc 7 twoway consistency average": {
+      "value": 0.943578303361692,
+      "p.value": 1.33555580583518e-20,
+      "subjects": 20,
+      "raters": 5,
+      "Fvalue": 17.7236782936627,
+      "df1": 19,
+      "df2": 76,
+      "lbound": 0.892058260183623,
+      "ubound": 0.974834258470934
+    },
+    "corpus icc 7 twoway agreement single": {
+      "value": 0.763972503808181,
+      "p.value": 1.33555580583518e-20,
+      "subjects": 20,
+      "raters": 5,
+      "Fvalue": 17.7236782936627,
+      "df1": 19,
+      "df2": 76,
+      "lbound": 0.616261631152339,
+      "ubound": 0.88213462234518
+    },
+    "corpus icc 7 twoway agreement average": {
+      "value": 0.941806238506131,
+      "p.value": 1.33555580583518e-20,
+      "subjects": 20,
+      "raters": 5,
+      "Fvalue": 17.7236782936627,
+      "df1": 19,
+      "df2": 76,
+      "lbound": 0.88921080887743,
+      "ubound": 0.973977636307149
+    },
+    "corpus icc 8 oneway consistency single": {
+      "value": 0.751479289940828,
+      "p.value": 0.00155682616954047,
+      "subjects": 5,
+      "raters": 3,
+      "Fvalue": 10.0714285714286,
+      "df1": 4,
+      "df2": 10,
+      "lbound": 0.29477346689757,
+      "ubound": 0.967058493268627
+    },
+    "corpus icc 8 oneway consistency average": {
+      "value": 0.900709219858156,
+      "p.value": 0.00155682616954047,
+      "subjects": 5,
+      "raters": 3,
+      "Fvalue": 10.0714285714286,
+      "df1": 4,
+      "df2": 10,
+      "lbound": 0.556334878757774,
+      "ubound": 0.988772940246582
+    },
+    "corpus icc 8 twoway consistency single": {
+      "value": 0.747787610619469,
+      "p.value": 0.00345884456158789,
+      "subjects": 5,
+      "raters": 3,
+      "Fvalue": 9.89473684210526,
+      "df1": 4,
+      "df2": 8,
+      "lbound": 0.2421052157807,
+      "ubound": 0.966978748736205
+    },
+    "corpus icc 8 twoway consistency average": {
+      "value": 0.898936170212766,
+      "p.value": 0.00345884456158789,
+      "subjects": 5,
+      "raters": 3,
+      "Fvalue": 9.89473684210526,
+      "df1": 4,
+      "df2": 8,
+      "lbound": 0.489361637606879,
+      "ubound": 0.988745150094286
+    },
+    "corpus icc 8 twoway agreement single": {
+      "value": 0.751111111111111,
+      "p.value": 0.00345884456158789,
+      "subjects": 5,
+      "raters": 3,
+      "Fvalue": 9.89473684210526,
+      "df1": 4,
+      "df2": 8,
+      "lbound": 0.290545058061203,
+      "ubound": 0.967065729502887
+    },
+    "corpus icc 8 twoway agreement average": {
+      "value": 0.900532859680284,
+      "p.value": 0.00345884456158789,
+      "subjects": 5,
+      "raters": 3,
+      "Fvalue": 9.89473684210526,
+      "df1": 4,
+      "df2": 8,
+      "lbound": 0.552185678456649,
+      "ubound": 0.98877261524717
+    },
+    "corpus icc 9 oneway consistency single": {
+      "value": -0.128205128205128,
+      "p.value": 0.586936271335977,
+      "subjects": 5,
+      "raters": 2,
+      "Fvalue": 0.772727272727273,
+      "df1": 4,
+      "df2": 5,
+      "lbound": -0.810620287849654,
+      "ubound": 0.75716903761369
+    },
+    "corpus icc 9 oneway consistency average": {
+      "value": -0.294117647058824,
+      "p.value": 0.586936271335977,
+      "subjects": 5,
+      "raters": 2,
+      "Fvalue": 0.772727272727273,
+      "df1": 4,
+      "df2": 5,
+      "lbound": -8.56079332517003,
+      "ubound": 0.861805576362713
+    },
+    "corpus icc 9 twoway consistency single": {
+      "value": -0.15,
+      "p.value": 0.61165625,
+      "subjects": 5,
+      "raters": 2,
+      "Fvalue": 0.739130434782609,
+      "df1": 4,
+      "df2": 4,
+      "lbound": -0.85708532338619,
+      "ubound": 0.753055943490079
+    },
+    "corpus icc 9 twoway consistency average": {
+      "value": -0.352941176470588,
+      "p.value": 0.61165625,
+      "subjects": 5,
+      "raters": 2,
+      "Fvalue": 0.739130434782609,
+      "df1": 4,
+      "df2": 4,
+      "lbound": -11.9943639616839,
+      "ubound": 0.859135096385863
+    },
+    "corpus icc 9 twoway agreement single": {
+      "value": -0.157894736842105,
+      "p.value": 0.61165625,
+      "subjects": 5,
+      "raters": 2,
+      "Fvalue": 0.739130434782609,
+      "df1": 4,
+      "df2": 4,
+      "lbound": -0.957077510800725,
+      "ubound": 0.76453460949902
+    },
+    "corpus icc 9 twoway agreement average": {
+      "value": -0.374999999999999,
+      "p.value": 0.61165625,
+      "subjects": 5,
+      "raters": 2,
+      "Fvalue": 0.739130434782609,
+      "df1": 4,
+      "df2": 4,
+      "lbound": 172.208119278546,
+      "ubound": 0.872047463778721
+    },
+    "corpus icc 10 oneway consistency single": {
+      "value": 0.897810218978102,
+      "p.value": 2.29719186627743e-05,
+      "subjects": 5,
+      "raters": 3,
+      "Fvalue": 27.3571428571429,
+      "df1": 4,
+      "df2": 10,
+      "lbound": 0.63065275262919,
+      "ubound": 0.987702061040333
+    },
+    "corpus icc 10 oneway consistency average": {
+      "value": 0.963446475195822,
+      "p.value": 2.29719186627743e-05,
+      "subjects": 5,
+      "raters": 3,
+      "Fvalue": 27.3571428571429,
+      "df1": 4,
+      "df2": 10,
+      "lbound": 0.836666365286804,
+      "ubound": 0.995866800456313
+    },
+    "corpus icc 10 twoway consistency single": {
+      "value": 0.897810218978102,
+      "p.value": 0.000101834706628006,
+      "subjects": 5,
+      "raters": 3,
+      "Fvalue": 27.3571428571429,
+      "df1": 4,
+      "df2": 8,
+      "lbound": 0.595383806118085,
+      "ubound": 0.987886406678556
+    },
+    "corpus icc 10 twoway consistency average": {
+      "value": 0.963446475195823,
+      "p.value": 0.000101834706628006,
+      "subjects": 5,
+      "raters": 3,
+      "Fvalue": 27.3571428571429,
+      "df1": 4,
+      "df2": 8,
+      "lbound": 0.815308482916217,
+      "ubound": 0.995929261378063
+    },
+    "corpus icc 10 twoway agreement single": {
+      "value": 0.897810218978102,
+      "p.value": 0.000101834706628006,
+      "subjects": 5,
+      "raters": 3,
+      "Fvalue": 27.3571428571429,
+      "df1": 4,
+      "df2": 8,
+      "lbound": 0.630607389140599,
+      "ubound": 0.987702314782889
+    },
+    "corpus icc 10 twoway agreement average": {
+      "value": 0.963446475195823,
+      "p.value": 0.000101834706628006,
+      "subjects": 5,
+      "raters": 3,
+      "Fvalue": 27.3571428571429,
+      "df1": 4,
+      "df2": 8,
+      "lbound": 0.836663258741338,
+      "ubound": 0.995866810493788
+    },
+    "corpus icc 11 oneway consistency single": {
+      "value": 0.821332616872649,
+      "p.value": 2.162131180749e-25,
+      "subjects": 20,
+      "raters": 5,
+      "Fvalue": 23.984962406015,
+      "df1": 19,
+      "df2": 80,
+      "lbound": 0.698776138009386,
+      "ubound": 0.913268243840965
+    },
+    "corpus icc 11 oneway consistency average": {
+      "value": 0.958307210031348,
+      "p.value": 2.162131180749e-25,
+      "subjects": 20,
+      "raters": 5,
+      "Fvalue": 23.984962406015,
+      "df1": 19,
+      "df2": 80,
+      "lbound": 0.920628310008247,
+      "ubound": 0.981360327547355
+    },
+    "corpus icc 11 twoway consistency single": {
+      "value": 0.816008806416103,
+      "p.value": 3.8799797252914e-24,
+      "subjects": 20,
+      "raters": 5,
+      "Fvalue": 23.1752136752137,
+      "df1": 19,
+      "df2": 76,
+      "lbound": 0.689706999877186,
+      "ubound": 0.910648748092563
+    },
+    "corpus icc 11 twoway consistency average": {
+      "value": 0.956850451779458,
+      "p.value": 3.8799797252914e-24,
+      "subjects": 20,
+      "raters": 5,
+      "Fvalue": 23.1752136752137,
+      "df1": 19,
+      "df2": 76,
+      "lbound": 0.917449534758343,
+      "ubound": 0.980754028284983
+    },
+    "corpus icc 11 twoway agreement single": {
+      "value": 0.821109264973495,
+      "p.value": 3.8799797252914e-24,
+      "subjects": 20,
+      "raters": 5,
+      "Fvalue": 23.1752136752137,
+      "df1": 19,
+      "df2": 76,
+      "lbound": 0.697619769926215,
+      "ubound": 0.913302554247448
+    },
+    "corpus icc 11 twoway agreement average": {
+      "value": 0.958246385108308,
+      "p.value": 3.8799797252914e-24,
+      "subjects": 20,
+      "raters": 5,
+      "Fvalue": 23.1752136752137,
+      "df1": 19,
+      "df2": 76,
+      "lbound": 0.920232476386781,
+      "ubound": 0.981367577375704
+    },
+    "corpus icc 12 oneway consistency single": {
+      "value": 0.496057587564211,
+      "p.value": 0.00259680746567417,
+      "subjects": 5,
+      "raters": 5,
+      "Fvalue": 5.92176859223392,
+      "df1": 4,
+      "df2": 20,
+      "lbound": 0.120470833955053,
+      "ubound": 0.90857561251317
+    },
+    "corpus icc 12 oneway consistency average": {
+      "value": 0.831131530314871,
+      "p.value": 0.00259680746567417,
+      "subjects": 5,
+      "raters": 5,
+      "Fvalue": 5.92176859223392,
+      "df1": 4,
+      "df2": 20,
+      "lbound": 0.406478806539698,
+      "ubound": 0.980272244103146
+    },
+    "corpus icc 12 twoway consistency single": {
+      "value": 0.472110225914892,
+      "p.value": 0.0056874622293107,
+      "subjects": 5,
+      "raters": 5,
+      "Fvalue": 5.47167428781048,
+      "df1": 4,
+      "df2": 16,
+      "lbound": 0.0854494408372504,
+      "ubound": 0.90240983341063
+    },
+    "corpus icc 12 twoway consistency average": {
+      "value": 0.81724058352162,
+      "p.value": 0.0056874622293107,
+      "subjects": 5,
+      "raters": 5,
+      "Fvalue": 5.47167428781048,
+      "df1": 4,
+      "df2": 16,
+      "lbound": 0.318414008322598,
+      "ubound": 0.978829110148135
+    },
+    "corpus icc 12 twoway agreement single": {
+      "value": 0.491844594578177,
+      "p.value": 0.0056874622293107,
+      "subjects": 5,
+      "raters": 5,
+      "Fvalue": 5.47167428781048,
+      "df1": 4,
+      "df2": 16,
+      "lbound": 0.104328977919113,
+      "ubound": 0.908585710969641
+    },
+    "corpus icc 12 twoway agreement average": {
+      "value": 0.828752743790373,
+      "p.value": 0.0056874622293107,
+      "subjects": 5,
+      "raters": 5,
+      "Fvalue": 5.47167428781048,
+      "df1": 4,
+      "df2": 16,
+      "lbound": 0.371032030396108,
+      "ubound": 0.980261799173696
+    },
+    "corpus icc 13 oneway consistency single": {
+      "value": 0.604670912951168,
+      "p.value": 0.0015309802389546,
+      "subjects": 20,
+      "raters": 2,
+      "Fvalue": 4.05907626208378,
+      "df1": 19,
+      "df2": 20,
+      "lbound": 0.241089282801896,
+      "ubound": 0.821172935524142
+    },
+    "corpus icc 13 oneway consistency average": {
+      "value": 0.753638528711299,
+      "p.value": 0.0015309802389546,
+      "subjects": 20,
+      "raters": 2,
+      "Fvalue": 4.05907626208378,
+      "df1": 19,
+      "df2": 20,
+      "lbound": 0.388512391723519,
+      "ubound": 0.901806653839609
+    },
+    "corpus icc 13 twoway consistency single": {
+      "value": 0.58848255569567,
+      "p.value": 0.00250590251360094,
+      "subjects": 20,
+      "raters": 2,
+      "Fvalue": 3.86006128702758,
+      "df1": 19,
+      "df2": 19,
+      "lbound": 0.208816691706197,
+      "ubound": 0.813992514339376
+    },
+    "corpus icc 13 twoway consistency average": {
+      "value": 0.740936755755491,
+      "p.value": 0.00250590251360094,
+      "subjects": 20,
+      "raters": 2,
+      "Fvalue": 3.86006128702758,
+      "df1": 19,
+      "df2": 19,
+      "lbound": 0.345489424722388,
+      "ubound": 0.897459617837307
+    },
+    "corpus icc 13 twoway agreement single": {
+      "value": 0.600600600600601,
+      "p.value": 0.00250590251360094,
+      "subjects": 20,
+      "raters": 2,
+      "Fvalue": 3.86006128702758,
+      "df1": 19,
+      "df2": 19,
+      "lbound": 0.217505016762241,
+      "ubound": 0.821450517091601
+    },
+    "corpus icc 13 twoway agreement average": {
+      "value": 0.75046904315197,
+      "p.value": 0.00250590251360094,
+      "subjects": 20,
+      "raters": 2,
+      "Fvalue": 3.86006128702758,
+      "df1": 19,
+      "df2": 19,
+      "lbound": 0.357348264270842,
+      "ubound": 0.901971004366173
+    },
+    "corpus icc 14 oneway consistency single": {
+      "value": 0.821449294323905,
+      "p.value": 0.0127043130637167,
+      "subjects": 5,
+      "raters": 2,
+      "Fvalue": 10.2012998908453,
+      "df1": 4,
+      "df2": 5,
+      "lbound": 0.159951358568956,
+      "ubound": 0.979281004252859
+    },
+    "corpus icc 14 oneway consistency average": {
+      "value": 0.901973276866666,
+      "p.value": 0.0127043130637167,
+      "subjects": 5,
+      "raters": 2,
+      "Fvalue": 10.2012998908453,
+      "df1": 4,
+      "df2": 5,
+      "lbound": 0.275789768919776,
+      "ubound": 0.989532059519279
+    },
+    "corpus icc 14 twoway consistency single": {
+      "value": 0.849503807940239,
+      "p.value": 0.0161346768985785,
+      "subjects": 5,
+      "raters": 2,
+      "Fvalue": 12.2893727916106,
+      "df1": 4,
+      "df2": 4,
+      "lbound": 0.122629708671812,
+      "ubound": 0.983198028208445
+    },
+    "corpus icc 14 twoway consistency average": {
+      "value": 0.918628882290669,
+      "p.value": 0.0161346768985785,
+      "subjects": 5,
+      "raters": 2,
+      "Fvalue": 12.2893727916106,
+      "df1": 4,
+      "df2": 4,
+      "lbound": 0.218468668207428,
+      "ubound": 0.991527839604231
+    },
+    "corpus icc 14 twoway agreement single": {
+      "value": 0.824117202503419,
+      "p.value": 0.0161346768985785,
+      "subjects": 5,
+      "raters": 2,
+      "Fvalue": 12.2893727916106,
+      "df1": 4,
+      "df2": 4,
+      "lbound": 0.18330109969966,
+      "ubound": 0.979473446559565
+    },
+    "corpus icc 14 twoway agreement average": {
+      "value": 0.903579223278417,
+      "p.value": 0.0161346768985785,
+      "subjects": 5,
+      "raters": 2,
+      "Fvalue": 12.2893727916106,
+      "df1": 4,
+      "df2": 4,
+      "lbound": 0.297732054333725,
+      "ubound": 0.989650265331974
+    },
+    "corpus icc 15 oneway consistency single": {
+      "value": 0.709923664122137,
+      "p.value": 0.000116694734993714,
+      "subjects": 20,
+      "raters": 2,
+      "Fvalue": 5.89473684210526,
+      "df1": 19,
+      "df2": 20,
+      "lbound": 0.407393903338103,
+      "ubound": 0.873333997722462
+    },
+    "corpus icc 15 oneway consistency average": {
+      "value": 0.830357142857143,
+      "p.value": 0.000116694734993714,
+      "subjects": 20,
+      "raters": 2,
+      "Fvalue": 5.89473684210526,
+      "df1": 19,
+      "df2": 20,
+      "lbound": 0.57893373329504,
+      "ubound": 0.932384720273302
+    },
+    "corpus icc 15 twoway consistency single": {
+      "value": 0.726872246696035,
+      "p.value": 9.48109020999667e-05,
+      "subjects": 20,
+      "raters": 2,
+      "Fvalue": 6.32258064516129,
+      "df1": 19,
+      "df2": 19,
+      "lbound": 0.428988152862069,
+      "ubound": 0.88217058125388
+    },
+    "corpus icc 15 twoway consistency average": {
+      "value": 0.841836734693878,
+      "p.value": 9.48109020999667e-05,
+      "subjects": 20,
+      "raters": 2,
+      "Fvalue": 6.32258064516129,
+      "df1": 19,
+      "df2": 19,
+      "lbound": 0.600408270709403,
+      "ubound": 0.937397056398776
+    },
+    "corpus icc 15 twoway agreement single": {
+      "value": 0.712742980561555,
+      "p.value": 9.48109020999667e-05,
+      "subjects": 20,
+      "raters": 2,
+      "Fvalue": 6.32258064516129,
+      "df1": 19,
+      "df2": 19,
+      "lbound": 0.412956601630037,
+      "ubound": 0.874572304252036
+    },
+    "corpus icc 15 twoway agreement average": {
+      "value": 0.832282471626734,
+      "p.value": 9.48109020999667e-05,
+      "subjects": 20,
+      "raters": 2,
+      "Fvalue": 6.32258064516129,
+      "df1": 19,
+      "df2": 19,
+      "lbound": 0.582147175781258,
+      "ubound": 0.933242576861365
+    },
+    "corpus icc 16 oneway consistency single": {
+      "value": 0.45699770714382,
+      "p.value": 7.17302617955951e-07,
+      "subjects": 100,
+      "raters": 2,
+      "Fvalue": 2.68322569961914,
+      "df1": 99,
+      "df2": 100,
+      "lbound": 0.287636936769363,
+      "ubound": 0.598771703647972
+    },
+    "corpus icc 16 oneway consistency average": {
+      "value": 0.627314243396692,
+      "p.value": 7.17302617955951e-07,
+      "subjects": 100,
+      "raters": 2,
+      "Fvalue": 2.68322569961914,
+      "df1": 99,
+      "df2": 100,
+      "lbound": 0.446767141506572,
+      "ubound": 0.749039656233262
+    },
+    "corpus icc 16 twoway consistency single": {
+      "value": 0.453186655506397,
+      "p.value": 9.73546539613753e-07,
+      "subjects": 100,
+      "raters": 2,
+      "Fvalue": 2.65755521539471,
+      "df1": 99,
+      "df2": 99,
+      "lbound": 0.282669183343272,
+      "ubound": 0.595939050107802
+    },
+    "corpus icc 16 twoway consistency average": {
+      "value": 0.62371430922406,
+      "p.value": 9.73546539613753e-07,
+      "subjects": 100,
+      "raters": 2,
+      "Fvalue": 2.65755521539471,
+      "df1": 99,
+      "df2": 99,
+      "lbound": 0.440751500096846,
+      "ubound": 0.746819310007544
+    },
+    "corpus icc 16 twoway agreement single": {
+      "value": 0.455569913153229,
+      "p.value": 9.73546539613755e-07,
+      "subjects": 100,
+      "raters": 2,
+      "Fvalue": 2.65755521539471,
+      "df1": 99,
+      "df2": 99,
+      "lbound": 0.284652304546205,
+      "ubound": 0.598237779251662
+    },
+    "corpus icc 16 twoway agreement average": {
+      "value": 0.625967751925181,
+      "p.value": 9.73546539613755e-07,
+      "subjects": 100,
+      "raters": 2,
+      "Fvalue": 2.65755521539471,
+      "df1": 99,
+      "df2": 99,
+      "lbound": 0.443166753377128,
+      "ubound": 0.748619265966793
+    },
+    "corpus icc 17 oneway consistency single": {
+      "value": 0.762685843568196,
+      "p.value": 1.80492199207732e-44,
+      "subjects": 100,
+      "raters": 3,
+      "Fvalue": 10.6414708886619,
+      "df1": 99,
+      "df2": 200,
+      "lbound": 0.688588830185767,
+      "ubound": 0.824914193647061
+    },
+    "corpus icc 17 oneway consistency average": {
+      "value": 0.906028028412363,
+      "p.value": 1.80492199207732e-44,
+      "subjects": 100,
+      "raters": 3,
+      "Fvalue": 10.6414708886619,
+      "df1": 99,
+      "df2": 200,
+      "lbound": 0.868999622953901,
+      "ubound": 0.933925605449593
+    },
+    "corpus icc 17 twoway consistency single": {
+      "value": 0.762923951402171,
+      "p.value": 3.25653463983799e-44,
+      "subjects": 100,
+      "raters": 3,
+      "Fvalue": 10.6541673768536,
+      "df1": 99,
+      "df2": 198,
+      "lbound": 0.688717044860696,
+      "ubound": 0.825171906442637
+    },
+    "corpus icc 17 twoway consistency average": {
+      "value": 0.906140014078198,
+      "p.value": 3.25653463983799e-44,
+      "subjects": 100,
+      "raters": 3,
+      "Fvalue": 10.6541673768536,
+      "df1": 99,
+      "df2": 198,
+      "lbound": 0.869067682471154,
+      "ubound": 0.934035692762805
+    },
+    "corpus icc 17 twoway agreement single": {
+      "value": 0.7627082127035,
+      "p.value": 3.25653463983799e-44,
+      "subjects": 100,
+      "raters": 3,
+      "Fvalue": 10.6541673768536,
+      "df1": 99,
+      "df2": 198,
+      "lbound": 0.688627319375502,
+      "ubound": 0.824926382435885
+    },
+    "corpus icc 17 twoway agreement average": {
+      "value": 0.906038550747821,
+      "p.value": 3.25653463983799e-44,
+      "subjects": 100,
+      "raters": 3,
+      "Fvalue": 10.6541673768536,
+      "df1": 99,
+      "df2": 198,
+      "lbound": 0.86901949687126,
+      "ubound": 0.933931012183842
+    },
+    "corpus icc 18 oneway consistency single": {
+      "value": 0.95322612563027,
+      "p.value": 4.81166486072086e-13,
+      "subjects": 5,
+      "raters": 5,
+      "Fvalue": 102.897281171896,
+      "df1": 4,
+      "df2": 20,
+      "lbound": 0.849742924499299,
+      "ubound": 0.99434897273058
+    },
+    "corpus icc 18 oneway consistency average": {
+      "value": 0.990281570235763,
+      "p.value": 4.81166486072086e-13,
+      "subjects": 5,
+      "raters": 5,
+      "Fvalue": 102.897281171896,
+      "df1": 4,
+      "df2": 20,
+      "lbound": 0.965842681922889,
+      "ubound": 0.998864661884797
+    },
+    "corpus icc 18 twoway consistency single": {
+      "value": 0.960231971734178,
+      "p.value": 9.17859583406139e-12,
+      "subjects": 5,
+      "raters": 5,
+      "Fvalue": 121.729140167032,
+      "df1": 4,
+      "df2": 16,
+      "lbound": 0.863538100698198,
+      "ubound": 0.995259929509422
+    },
+    "corpus icc 18 twoway consistency average": {
+      "value": 0.991785040142173,
+      "p.value": 9.17859583406139e-12,
+      "subjects": 5,
+      "raters": 5,
+      "Fvalue": 121.729140167032,
+      "df1": 4,
+      "df2": 16,
+      "lbound": 0.969362992784836,
+      "ubound": 0.999048377294922
+    },
+    "corpus icc 18 twoway agreement single": {
+      "value": 0.953293719492637,
+      "p.value": 9.17859583406139e-12,
+      "subjects": 5,
+      "raters": 5,
+      "Fvalue": 121.729140167032,
+      "df1": 4,
+      "df2": 16,
+      "lbound": 0.847574680376975,
+      "ubound": 0.994367489823846
+    },
+    "corpus icc 18 twoway agreement average": {
+      "value": 0.990296159667679,
+      "p.value": 9.17859583406139e-12,
+      "subjects": 5,
+      "raters": 5,
+      "Fvalue": 121.729140167032,
+      "df1": 4,
+      "df2": 16,
+      "lbound": 0.96525478010697,
+      "ubound": 0.998868523379257
+    },
+    "corpus icc 19 oneway consistency single": {
+      "value": 0.594387716612215,
+      "p.value": 0.00187853761364225,
+      "subjects": 20,
+      "raters": 2,
+      "Fvalue": 3.93081714216209,
+      "df1": 19,
+      "df2": 20,
+      "lbound": 0.225910916936877,
+      "ubound": 0.815875146604474
+    },
+    "corpus icc 19 oneway consistency average": {
+      "value": 0.745599969717756,
+      "p.value": 0.00187853761364225,
+      "subjects": 20,
+      "raters": 2,
+      "Fvalue": 3.93081714216209,
+      "df1": 19,
+      "df2": 20,
+      "lbound": 0.368560086733463,
+      "ubound": 0.898602690972547
+    },
+    "corpus icc 19 twoway consistency single": {
+      "value": 0.597492605278178,
+      "p.value": 0.00211681485818462,
+      "subjects": 20,
+      "raters": 2,
+      "Fvalue": 3.96885281171598,
+      "df1": 19,
+      "df2": 19,
+      "lbound": 0.222068425850215,
+      "ubound": 0.818628846818897
+    },
+    "corpus icc 19 twoway consistency average": {
+      "value": 0.748038023217183,
+      "p.value": 0.00211681485818462,
+      "subjects": 20,
+      "raters": 2,
+      "Fvalue": 3.96885281171598,
+      "df1": 19,
+      "df2": 19,
+      "lbound": 0.363430428530576,
+      "ubound": 0.900270385846814
+    },
+    "corpus icc 19 twoway agreement single": {
+      "value": 0.595174535900781,
+      "p.value": 0.00211681485818462,
+      "subjects": 20,
+      "raters": 2,
+      "Fvalue": 3.96885281171598,
+      "df1": 19,
+      "df2": 19,
+      "lbound": 0.228659488680304,
+      "ubound": 0.816053131785261
+    },
+    "corpus icc 19 twoway agreement average": {
+      "value": 0.746218702099192,
+      "p.value": 0.00211681485818462,
+      "subjects": 20,
+      "raters": 2,
+      "Fvalue": 3.96885281171598,
+      "df1": 19,
+      "df2": 19,
+      "lbound": 0.372356700233689,
+      "ubound": 0.898701224859332
+    },
+    "corpus icc 20 oneway consistency single": {
+      "value": 0.58277027027027,
+      "p.value": 0.00234816000303692,
+      "subjects": 20,
+      "raters": 2,
+      "Fvalue": 3.79352226720648,
+      "df1": 19,
+      "df2": 20,
+      "lbound": 0.208975721428392,
+      "ubound": 0.80984489457294
+    },
+    "corpus icc 20 oneway consistency average": {
+      "value": 0.736392742796158,
+      "p.value": 0.00234816000303692,
+      "subjects": 20,
+      "raters": 2,
+      "Fvalue": 3.79352226720648,
+      "df1": 19,
+      "df2": 20,
+      "lbound": 0.345707060488344,
+      "ubound": 0.894932927126924
+    },
+    "corpus icc 20 twoway consistency single": {
+      "value": 0.620172910662824,
+      "p.value": 0.00135365830995395,
+      "subjects": 20,
+      "raters": 2,
+      "Fvalue": 4.26555386949924,
+      "df1": 19,
+      "df2": 19,
+      "lbound": 0.256051487939426,
+      "ubound": 0.830173319547476
+    },
+    "corpus icc 20 twoway consistency average": {
+      "value": 0.765563856278904,
+      "p.value": 0.00135365830995395,
+      "subjects": 20,
+      "raters": 2,
+      "Fvalue": 4.26555386949924,
+      "df1": 19,
+      "df2": 19,
+      "lbound": 0.407708585831116,
+      "ubound": 0.907207323678768
+    },
+    "corpus icc 20 twoway agreement single": {
+      "value": 0.592184920198129,
+      "p.value": 0.00135365830995395,
+      "subjects": 20,
+      "raters": 2,
+      "Fvalue": 4.26555386949924,
+      "df1": 19,
+      "df2": 19,
+      "lbound": 0.227431066697876,
+      "ubound": 0.814013403014255
+    },
+    "corpus icc 20 twoway agreement average": {
+      "value": 0.743864500518493,
+      "p.value": 0.00135365830995395,
+      "subjects": 20,
+      "raters": 2,
+      "Fvalue": 4.26555386949924,
+      "df1": 19,
+      "df2": 19,
+      "lbound": 0.360565085181632,
+      "ubound": 0.898131155567721
+    },
+    "corpus icc 21 oneway consistency single": {
+      "value": 0.805034995564575,
+      "p.value": 8.00662691448309e-12,
+      "subjects": 20,
+      "raters": 3,
+      "Fvalue": 13.387376871492,
+      "df1": 19,
+      "df2": 40,
+      "lbound": 0.643561781999702,
+      "ubound": 0.909724855269068
+    },
+    "corpus icc 21 oneway consistency average": {
+      "value": 0.925302767704294,
+      "p.value": 8.00662691448309e-12,
+      "subjects": 20,
+      "raters": 3,
+      "Fvalue": 13.387376871492,
+      "df1": 19,
+      "df2": 40,
+      "lbound": 0.844154367691001,
+      "ubound": 0.967981289258853
+    },
+    "corpus icc 21 twoway consistency single": {
+      "value": 0.807051654812029,
+      "p.value": 1.56354885257447e-11,
+      "subjects": 20,
+      "raters": 3,
+      "Fvalue": 13.5482027952994,
+      "df1": 19,
+      "df2": 38,
+      "lbound": 0.644244850443012,
+      "ubound": 0.911082653238475
+    },
+    "corpus icc 21 twoway consistency average": {
+      "value": 0.926189472130801,
+      "p.value": 1.56354885257447e-11,
+      "subjects": 20,
+      "raters": 3,
+      "Fvalue": 13.5482027952994,
+      "df1": 19,
+      "df2": 38,
+      "lbound": 0.844545881321095,
+      "ubound": 0.96849321811254
+    },
+    "corpus icc 21 twoway agreement single": {
+      "value": 0.805185286064935,
+      "p.value": 1.56354885257447e-11,
+      "subjects": 20,
+      "raters": 3,
+      "Fvalue": 13.5482027952994,
+      "df1": 19,
+      "df2": 38,
+      "lbound": 0.64401708545442,
+      "ubound": 0.909763584877887
+    },
+    "corpus icc 21 twoway agreement average": {
+      "value": 0.925368943392543,
+      "p.value": 1.56354885257447e-11,
+      "subjects": 20,
+      "raters": 3,
+      "Fvalue": 13.5482027952994,
+      "df1": 19,
+      "df2": 38,
+      "lbound": 0.844387044740639,
+      "ubound": 0.967998499334288
+    },
+    "corpus icc 22 oneway consistency single": {
+      "value": 0.780563304926052,
+      "p.value": 2.19775883922792e-22,
+      "subjects": 100,
+      "raters": 2,
+      "Fvalue": 8.11424590734936,
+      "df1": 99,
+      "df2": 100,
+      "lbound": 0.690697809172149,
+      "ubound": 0.846742908153268
+    },
+    "corpus icc 22 oneway consistency average": {
+      "value": 0.876759958791209,
+      "p.value": 2.19775883922792e-22,
+      "subjects": 100,
+      "raters": 2,
+      "Fvalue": 8.11424590734936,
+      "df1": 99,
+      "df2": 100,
+      "lbound": 0.817056490432609,
+      "ubound": 0.917012221262575
+    },
+    "corpus icc 22 twoway consistency single": {
+      "value": 0.778863775198534,
+      "p.value": 4.47214859873937e-22,
+      "subjects": 100,
+      "raters": 2,
+      "Fvalue": 8.04419889502763,
+      "df1": 99,
+      "df2": 99,
+      "lbound": 0.68810780785549,
+      "ubound": 0.84562612537181
+    },
+    "corpus icc 22 twoway consistency average": {
+      "value": 0.875686813186813,
+      "p.value": 4.47214859873937e-22,
+      "subjects": 100,
+      "raters": 2,
+      "Fvalue": 8.04419889502763,
+      "df1": 99,
+      "df2": 99,
+      "lbound": 0.815241543997877,
+      "ubound": 0.916356908636038
+    },
+    "corpus icc 22 twoway agreement single": {
+      "value": 0.780353454211614,
+      "p.value": 4.47214859873937e-22,
+      "subjects": 100,
+      "raters": 2,
+      "Fvalue": 8.04419889502763,
+      "df1": 99,
+      "df2": 99,
+      "lbound": 0.690037016965776,
+      "ubound": 0.846728717077883
+    },
+    "corpus icc 22 twoway agreement average": {
+      "value": 0.876627562201882,
+      "p.value": 4.47214859873937e-22,
+      "subjects": 100,
+      "raters": 2,
+      "Fvalue": 8.04419889502763,
+      "df1": 99,
+      "df2": 99,
+      "lbound": 0.816597060095376,
+      "ubound": 0.917002963441209
+    },
+    "corpus icc 23 oneway consistency single": {
+      "value": 0.780464675620239,
+      "p.value": 4.30714567512459e-103,
+      "subjects": 100,
+      "raters": 5,
+      "Fvalue": 18.7753780132021,
+      "df1": 99,
+      "df2": 400,
+      "lbound": 0.721317217916358,
+      "ubound": 0.833608198749086
+    },
+    "corpus icc 23 oneway consistency average": {
+      "value": 0.946738755443601,
+      "p.value": 4.30714567512459e-103,
+      "subjects": 100,
+      "raters": 5,
+      "Fvalue": 18.7753780132021,
+      "df1": 99,
+      "df2": 400,
+      "lbound": 0.928271944287813,
+      "ubound": 0.961611631989543
+    },
+    "corpus icc 23 twoway consistency single": {
+      "value": 0.77995009264638,
+      "p.value": 2.91860636963512e-102,
+      "subjects": 100,
+      "raters": 5,
+      "Fvalue": 18.7221181782413,
+      "df1": 99,
+      "df2": 396,
+      "lbound": 0.72062304672506,
+      "ubound": 0.833236096158049
+    },
+    "corpus icc 23 twoway consistency average": {
+      "value": 0.946587240264182,
+      "p.value": 2.91860636963512e-102,
+      "subjects": 100,
+      "raters": 5,
+      "Fvalue": 18.7221181782413,
+      "df1": 99,
+      "df2": 396,
+      "lbound": 0.928041850485218,
+      "ubound": 0.961512567658745
+    },
+    "corpus icc 23 twoway agreement single": {
+      "value": 0.780437251171946,
+      "p.value": 2.91860636963512e-102,
+      "subjects": 100,
+      "raters": 5,
+      "Fvalue": 18.7221181782413,
+      "df1": 99,
+      "df2": 396,
+      "lbound": 0.721264990639223,
+      "ubound": 0.833596339247177
+    },
+    "corpus icc 23 twoway agreement average": {
+      "value": 0.94673068433368,
+      "p.value": 2.91860636963512e-102,
+      "subjects": 100,
+      "raters": 5,
+      "Fvalue": 18.7221181782413,
+      "df1": 99,
+      "df2": 396,
+      "lbound": 0.928255125070295,
+      "ubound": 0.961608288424488
+    },
+    "corpus icc 24 oneway consistency single": {
+      "value": 0.801623119162088,
+      "p.value": 1.88513057230622e-111,
+      "subjects": 100,
+      "raters": 5,
+      "Fvalue": 21.2045499398963,
+      "df1": 99,
+      "df2": 400,
+      "lbound": 0.746775354380376,
+      "ubound": 0.850388397756983
+    },
+    "corpus icc 24 oneway consistency average": {
+      "value": 0.952840310082766,
+      "p.value": 1.88513057230622e-111,
+      "subjects": 100,
+      "raters": 5,
+      "Fvalue": 21.2045499398963,
+      "df1": 99,
+      "df2": 400,
+      "lbound": 0.93648903825049,
+      "ubound": 0.966009364841545
+    },
+    "corpus icc 24 twoway consistency single": {
+      "value": 0.800095246895591,
+      "p.value": 4.11509356616997e-110,
+      "subjects": 100,
+      "raters": 5,
+      "Fvalue": 21.0119115346323,
+      "df1": 99,
+      "df2": 396,
+      "lbound": 0.744854008091739,
+      "ubound": 0.849217181680008
+    },
+    "corpus icc 24 twoway consistency average": {
+      "value": 0.952407947351588,
+      "p.value": 4.11509356616997e-110,
+      "subjects": 100,
+      "raters": 5,
+      "Fvalue": 21.0119115346323,
+      "df1": 99,
+      "df2": 396,
+      "lbound": 0.935883559338102,
+      "ubound": 0.96570677277589
+    },
+    "corpus icc 24 twoway agreement single": {
+      "value": 0.801550934085301,
+      "p.value": 4.11509356616997e-110,
+      "subjects": 100,
+      "raters": 5,
+      "Fvalue": 21.0119115346323,
+      "df1": 99,
+      "df2": 396,
+      "lbound": 0.746596852514666,
+      "ubound": 0.850376222320729
+    },
+    "corpus icc 24 twoway agreement average": {
+      "value": 0.952819911170703,
+      "p.value": 4.11509356616997e-110,
+      "subjects": 100,
+      "raters": 5,
+      "Fvalue": 21.0119115346323,
+      "df1": 99,
+      "df2": 396,
+      "lbound": 0.936433030777027,
+      "ubound": 0.966006165776598
+    },
+    "corpus icc 25 oneway consistency single": {
+      "value": 0.41401822849986,
+      "p.value": 0.00120755672581361,
+      "subjects": 20,
+      "raters": 3,
+      "Fvalue": 3.11961317895583,
+      "df1": 19,
+      "df2": 40,
+      "lbound": 0.14168960003415,
+      "ubound": 0.676648240057913
+    },
+    "corpus icc 25 oneway consistency average": {
+      "value": 0.679447437026564,
+      "p.value": 0.00120755672581361,
+      "subjects": 20,
+      "raters": 3,
+      "Fvalue": 3.11961317895583,
+      "df1": 19,
+      "df2": 40,
+      "lbound": 0.331210604067627,
+      "ubound": 0.862596250547159
+    },
+    "corpus icc 25 twoway consistency single": {
+      "value": 0.412806228330173,
+      "p.value": 0.0014284896107645,
+      "subjects": 20,
+      "raters": 3,
+      "Fvalue": 3.10904601639213,
+      "df1": 19,
+      "df2": 38,
+      "lbound": 0.136987001123889,
+      "ubound": 0.676846770353752
+    },
+    "corpus icc 25 twoway consistency average": {
+      "value": 0.678357928854188,
+      "p.value": 0.0014284896107645,
+      "subjects": 20,
+      "raters": 3,
+      "Fvalue": 3.10904601639213,
+      "df1": 19,
+      "df2": 38,
+      "lbound": 0.322581938600454,
+      "ubound": 0.862703778526277
+    },
+    "corpus icc 25 twoway agreement single": {
+      "value": 0.413628944445493,
+      "p.value": 0.0014284896107645,
+      "subjects": 20,
+      "raters": 3,
+      "Fvalue": 3.10904601639213,
+      "df1": 19,
+      "df2": 38,
+      "lbound": 0.140390246121679,
+      "ubound": 0.67667193621697
+    },
+    "corpus icc 25 twoway agreement average": {
+      "value": 0.679097811469627,
+      "p.value": 0.0014284896107645,
+      "subjects": 20,
+      "raters": 3,
+      "Fvalue": 3.10904601639213,
+      "df1": 19,
+      "df2": 38,
+      "lbound": 0.329452367409004,
+      "ubound": 0.862553384166779
+    },
+    "corpus icc 26 oneway consistency single": {
+      "value": 0.459994990677093,
+      "p.value": 5.99406791721873e-07,
+      "subjects": 100,
+      "raters": 2,
+      "Fvalue": 2.70366934652649,
+      "df1": 99,
+      "df2": 100,
+      "lbound": 0.29111422633899,
+      "ubound": 0.601200617441887
+    },
+    "corpus icc 26 oneway consistency average": {
+      "value": 0.630132286226221,
+      "p.value": 5.99406791721873e-07,
+      "subjects": 100,
+      "raters": 2,
+      "Fvalue": 2.70366934652649,
+      "df1": 99,
+      "df2": 100,
+      "lbound": 0.450950381306628,
+      "ubound": 0.750937279055485
+    },
+    "corpus icc 26 twoway consistency single": {
+      "value": 0.477719565094924,
+      "p.value": 2.18955728327517e-07,
+      "subjects": 100,
+      "raters": 2,
+      "Fvalue": 2.82936037104951,
+      "df1": 99,
+      "df2": 99,
+      "lbound": 0.311226348046835,
+      "ubound": 0.615760794745268
+    },
+    "corpus icc 26 twoway consistency average": {
+      "value": 0.64656322671648,
+      "p.value": 2.18955728327517e-07,
+      "subjects": 100,
+      "raters": 2,
+      "Fvalue": 2.82936037104951,
+      "df1": 99,
+      "df2": 99,
+      "lbound": 0.474710332827629,
+      "ubound": 0.762193013653789
+    },
+    "corpus icc 26 twoway agreement single": {
+      "value": 0.466395336046639,
+      "p.value": 2.18955728327517e-07,
+      "subjects": 100,
+      "raters": 2,
+      "Fvalue": 2.82936037104951,
+      "df1": 99,
+      "df2": 99,
+      "lbound": 0.29881076651267,
+      "ubound": 0.606253201711422
+    },
+    "corpus icc 26 twoway agreement average": {
+      "value": 0.636111319480909,
+      "p.value": 2.18955728327517e-07,
+      "subjects": 100,
+      "raters": 2,
+      "Fvalue": 2.82936037104951,
+      "df1": 99,
+      "df2": 99,
+      "lbound": 0.457445169667711,
+      "ubound": 0.755683553082722
+    },
+    "corpus icc 27 oneway consistency single": {
+      "value": 0.389408085868449,
+      "p.value": 0.0126499106014933,
+      "subjects": 5,
+      "raters": 5,
+      "Fvalue": 4.18877532486085,
+      "df1": 4,
+      "df2": 20,
+      "lbound": 0.0369408464107082,
+      "ubound": 0.8745473631356
+    },
+    "corpus icc 27 oneway consistency average": {
+      "value": 0.761266737305081,
+      "p.value": 0.0126499106014933,
+      "subjects": 5,
+      "raters": 5,
+      "Fvalue": 4.18877532486085,
+      "df1": 4,
+      "df2": 20,
+      "lbound": 0.160925356536001,
+      "ubound": 0.97211041504855
+    },
+    "corpus icc 27 twoway consistency single": {
+      "value": 0.387357241527463,
+      "p.value": 0.0169107912115121,
+      "subjects": 5,
+      "raters": 5,
+      "Fvalue": 4.161363095952,
+      "df1": 4,
+      "df2": 16,
+      "lbound": 0.0226398599246183,
+      "ubound": 0.874759861463257
+    },
+    "corpus icc 27 twoway consistency average": {
+      "value": 0.759694124991698,
+      "p.value": 0.0169107912115121,
+      "subjects": 5,
+      "raters": 5,
+      "Fvalue": 4.161363095952,
+      "df1": 4,
+      "df2": 16,
+      "lbound": 0.103799293740825,
+      "ubound": 0.972162916097083
+    },
+    "corpus icc 27 twoway agreement single": {
+      "value": 0.388916510251524,
+      "p.value": 0.0169107912115121,
+      "subjects": 5,
+      "raters": 5,
+      "Fvalue": 4.161363095952,
+      "df1": 4,
+      "df2": 16,
+      "lbound": 0.0348310204055852,
+      "ubound": 0.874591994669325
+    },
+    "corpus icc 27 twoway agreement average": {
+      "value": 0.760890711093102,
+      "p.value": 0.0169107912115121,
+      "subjects": 5,
+      "raters": 5,
+      "Fvalue": 4.161363095952,
+      "df1": 4,
+      "df2": 16,
+      "lbound": 0.155905784276194,
+      "ubound": 0.972106985150183
+    },
+    "corpus icc 28 oneway consistency single": {
+      "value": 0.562262592898431,
+      "p.value": 1.30993271642944e-05,
+      "subjects": 20,
+      "raters": 3,
+      "Fvalue": 4.85342388228636,
+      "df1": 19,
+      "df2": 40,
+      "lbound": 0.306560267761615,
+      "ubound": 0.774819931026397
+    },
+    "corpus icc 28 oneway consistency average": {
+      "value": 0.793959888059702,
+      "p.value": 1.30993271642944e-05,
+      "subjects": 20,
+      "raters": 3,
+      "Fvalue": 4.85342388228636,
+      "df1": 19,
+      "df2": 40,
+      "lbound": 0.57012528390294,
+      "ubound": 0.911681617343281
+    },
+    "corpus icc 28 twoway consistency single": {
+      "value": 0.556678166584524,
+      "p.value": 2.12764323333524e-05,
+      "subjects": 20,
+      "raters": 3,
+      "Fvalue": 4.76709282934964,
+      "df1": 19,
+      "df2": 38,
+      "lbound": 0.296343462066068,
+      "ubound": 0.772171618773381
+    },
+    "corpus icc 28 twoway consistency average": {
+      "value": 0.790228544776119,
+      "p.value": 2.12764323333524e-05,
+      "subjects": 20,
+      "raters": 3,
+      "Fvalue": 4.76709282934964,
+      "df1": 19,
+      "df2": 38,
+      "lbound": 0.55819531932344,
+      "ubound": 0.910456899892842
+    },
+    "corpus icc 28 twoway agreement single": {
+      "value": 0.561102831594635,
+      "p.value": 2.12764323333524e-05,
+      "subjects": 20,
+      "raters": 3,
+      "Fvalue": 4.76709282934964,
+      "df1": 19,
+      "df2": 38,
+      "lbound": 0.302821646314211,
+      "ubound": 0.774700043843876
+    },
+    "corpus icc 28 twoway agreement average": {
+      "value": 0.793188202247191,
+      "p.value": 2.12764323333524e-05,
+      "subjects": 20,
+      "raters": 3,
+      "Fvalue": 4.76709282934964,
+      "df1": 19,
+      "df2": 38,
+      "lbound": 0.566100852504983,
+      "ubound": 0.911598809052847
+    },
+    "corpus icc 29 oneway consistency single": {
+      "value": 0.318600570300505,
+      "p.value": 0.00973705591125237,
+      "subjects": 20,
+      "raters": 3,
+      "Fvalue": 2.40270400772574,
+      "df1": 19,
+      "df2": 40,
+      "lbound": 0.048109352102669,
+      "ubound": 0.605539636303813
+    },
+    "corpus icc 29 oneway consistency average": {
+      "value": 0.583802250803859,
+      "p.value": 0.00973705591125237,
+      "subjects": 20,
+      "raters": 3,
+      "Fvalue": 2.40270400772574,
+      "df1": 19,
+      "df2": 40,
+      "lbound": 0.131659910339362,
+      "ubound": 0.82159827167527
+    },
+    "corpus icc 29 twoway consistency single": {
+      "value": 0.307792207792208,
+      "p.value": 0.0128861448496993,
+      "subjects": 20,
+      "raters": 3,
+      "Fvalue": 2.33395872420263,
+      "df1": 19,
+      "df2": 38,
+      "lbound": 0.0348040955289112,
+      "ubound": 0.598271750441096
+    },
+    "corpus icc 29 twoway consistency average": {
+      "value": 0.571543408360129,
+      "p.value": 0.0128861448496993,
+      "subjects": 20,
+      "raters": 3,
+      "Fvalue": 2.33395872420263,
+      "df1": 19,
+      "df2": 38,
+      "lbound": 0.0976173214263364,
+      "ubound": 0.817108903421417
+    },
+    "corpus icc 29 twoway agreement single": {
+      "value": 0.314011262007287,
+      "p.value": 0.0128861448496993,
+      "subjects": 20,
+      "raters": 3,
+      "Fvalue": 2.33395872420263,
+      "df1": 19,
+      "df2": 38,
+      "lbound": 0.0372581466697733,
+      "ubound": 0.604692357464026
+    },
+    "corpus icc 29 twoway agreement average": {
+      "value": 0.578636826042726,
+      "p.value": 0.0128861448496993,
+      "subjects": 20,
+      "raters": 3,
+      "Fvalue": 2.33395872420263,
+      "df1": 19,
+      "df2": 38,
+      "lbound": 0.105240072637468,
+      "ubound": 0.820972385981799
+    },
+    "corpus icc 30 oneway consistency single": {
+      "value": 0.676255038475632,
+      "p.value": 7.83788172524265e-08,
+      "subjects": 20,
+      "raters": 3,
+      "Fvalue": 7.26655348047538,
+      "df1": 19,
+      "df2": 40,
+      "lbound": 0.452842172164391,
+      "ubound": 0.841708034377009
+    },
+    "corpus icc 30 oneway consistency average": {
+      "value": 0.862383177570093,
+      "p.value": 7.83788172524265e-08,
+      "subjects": 20,
+      "raters": 3,
+      "Fvalue": 7.26655348047538,
+      "df1": 19,
+      "df2": 40,
+      "lbound": 0.712881186507135,
+      "ubound": 0.941011024169469
+    },
+    "corpus icc 30 twoway consistency single": {
+      "value": 0.671960569550931,
+      "p.value": 1.57243010446686e-07,
+      "subjects": 20,
+      "raters": 3,
+      "Fvalue": 7.14524207011685,
+      "df1": 19,
+      "df2": 38,
+      "lbound": 0.443682378776686,
+      "ubound": 0.839906638698918
+    },
+    "corpus icc 30 twoway consistency average": {
+      "value": 0.860046728971962,
+      "p.value": 1.57243010446686e-07,
+      "subjects": 20,
+      "raters": 3,
+      "Fvalue": 7.14524207011685,
+      "df1": 19,
+      "df2": 38,
+      "lbound": 0.705241067474164,
+      "ubound": 0.94025950888021
+    },
+    "corpus icc 30 twoway agreement single": {
+      "value": 0.675660792951541,
+      "p.value": 1.57243010446686e-07,
+      "subjects": 20,
+      "raters": 3,
+      "Fvalue": 7.14524207011685,
+      "df1": 19,
+      "df2": 38,
+      "lbound": 0.450567219469236,
+      "ubound": 0.841669719791146
+    },
+    "corpus icc 30 twoway agreement average": {
+      "value": 0.862060889929742,
+      "p.value": 1.57243010446686e-07,
+      "subjects": 20,
+      "raters": 3,
+      "Fvalue": 7.14524207011685,
+      "df1": 19,
+      "df2": 38,
+      "lbound": 0.711124724708147,
+      "ubound": 0.9409835597422
+    },
+    "corpus icc 31 oneway consistency single": {
+      "value": 0.0924369747899159,
+      "p.value": 0.412406853684462,
+      "subjects": 5,
+      "raters": 2,
+      "Fvalue": 1.2037037037037,
+      "df1": 4,
+      "df2": 5,
+      "lbound": -0.719794873809481,
+      "ubound": 0.837028019551513
+    },
+    "corpus icc 31 oneway consistency average": {
+      "value": 0.169230769230769,
+      "p.value": 0.412406853684462,
+      "subjects": 5,
+      "raters": 2,
+      "Fvalue": 1.2037037037037,
+      "df1": 4,
+      "df2": 5,
+      "lbound": -5.13762816259167,
+      "ubound": 0.911284978392287
+    },
+    "corpus icc 31 twoway consistency single": {
+      "value": -0.0151515151515152,
+      "p.value": 0.511362766786321,
+      "subjects": 5,
+      "raters": 2,
+      "Fvalue": 0.970149253731343,
+      "df1": 4,
+      "df2": 4,
+      "lbound": -0.816514668477561,
+      "ubound": 0.806160744596691
+    },
+    "corpus icc 31 twoway consistency average": {
+      "value": -0.0307692307692308,
+      "p.value": 0.511362766786321,
+      "subjects": 5,
+      "raters": 2,
+      "Fvalue": 0.970149253731343,
+      "df1": 4,
+      "df2": 4,
+      "lbound": -8.90005388117587,
+      "ubound": 0.892678846009028
+    },
+    "corpus icc 31 twoway agreement single": {
+      "value": -0.0188679245283019,
+      "p.value": 0.511362766786321,
+      "subjects": 5,
+      "raters": 2,
+      "Fvalue": 0.970149253731343,
+      "df1": 4,
+      "df2": 4,
+      "lbound": -1.26113907644026,
+      "ubound": 0.837674325092782
+    },
+    "corpus icc 31 twoway agreement average": {
+      "value": -0.0384615384615385,
+      "p.value": 0.511362766786321,
+      "subjects": 5,
+      "raters": 2,
+      "Fvalue": 0.970149253731343,
+      "df1": 4,
+      "df2": 4,
+      "lbound": 9.65269655939293,
+      "ubound": 0.911673212332493
+    },
+    "corpus icc 32 oneway consistency single": {
+      "value": -0.414565173726055,
+      "p.value": 0.97185358453402,
+      "subjects": 5,
+      "raters": 3,
+      "Fvalue": 0.120793057627602,
+      "df1": 4,
+      "df2": 10,
+      "lbound": -0.479995576895937,
+      "ubound": 0.0222533265876061
+    },
+    "corpus icc 32 oneway consistency average": {
+      "value": -7.27862146749315,
+      "p.value": 0.97185358453402,
+      "subjects": 5,
+      "raters": 3,
+      "Fvalue": 0.120793057627602,
+      "df1": 4,
+      "df2": 10,
+      "lbound": -35.991708513588,
+      "ubound": 0.0639153226644117
+    },
+    "corpus icc 32 twoway consistency single": {
+      "value": -0.428843124582641,
+      "p.value": 0.979556483738002,
+      "subjects": 5,
+      "raters": 3,
+      "Fvalue": 0.0996006828085402,
+      "df1": 4,
+      "df2": 8,
+      "lbound": -0.48535982372211,
+      "ubound": -0.0364941503366774
+    },
+    "corpus icc 32 twoway consistency average": {
+      "value": -9.04009181264625,
+      "p.value": 0.979556483738002,
+      "subjects": 5,
+      "raters": 3,
+      "Fvalue": 0.0996006828085402,
+      "df1": 4,
+      "df2": 8,
+      "lbound": -49.7288913578641,
+      "ubound": -0.118102555868019
+    },
+    "corpus icc 32 twoway agreement single": {
+      "value": -0.572310835777974,
+      "p.value": 0.979556483738002,
+      "subjects": 5,
+      "raters": 3,
+      "Fvalue": 0.0996006828085402,
+      "df1": 4,
+      "df2": 8,
+      "lbound": -0.666058367189465,
+      "ubound": -0.0202910227239498
+    },
+    "corpus icc 32 twoway agreement average": {
+      "value": 11.8718895229317,
+      "p.value": 0.979556483738002,
+      "subjects": 5,
+      "raters": 3,
+      "Fvalue": 0.0996006828085402,
+      "df1": 4,
+      "df2": 8,
+      "lbound": 6.330386816958,
+      "ubound": -0.155907850921473
+    },
+    "corpus icc 33 oneway consistency single": {
+      "value": 0.448405253283302,
+      "p.value": 0.0514925066851779,
+      "subjects": 5,
+      "raters": 3,
+      "Fvalue": 3.43877551020408,
+      "df1": 4,
+      "df2": 10,
+      "lbound": -0.0831941745153525,
+      "ubound": 0.907442034676056
+    },
+    "corpus icc 33 oneway consistency average": {
+      "value": 0.70919881305638,
+      "p.value": 0.0514925066851779,
+      "subjects": 5,
+      "raters": 3,
+      "Fvalue": 3.43877551020408,
+      "df1": 4,
+      "df2": 10,
+      "lbound": -0.29939903461744,
+      "ubound": 0.967118373956606
+    },
+    "corpus icc 33 twoway consistency single": {
+      "value": 0.386842105263158,
+      "p.value": 0.0939502648159107,
+      "subjects": 5,
+      "raters": 3,
+      "Fvalue": 2.89270386266094,
+      "df1": 4,
+      "df2": 8,
+      "lbound": -0.166174305497931,
+      "ubound": 0.892762417417043
+    },
+    "corpus icc 33 twoway consistency average": {
+      "value": 0.654302670623146,
+      "p.value": 0.0939502648159107,
+      "subjects": 5,
+      "raters": 3,
+      "Fvalue": 2.89270386266094,
+      "df1": 4,
+      "df2": 8,
+      "lbound": -0.74668146386602,
+      "ubound": 0.961501839351095
+    },
+    "corpus icc 33 twoway agreement single": {
+      "value": 0.428571428571429,
+      "p.value": 0.0939502648159107,
+      "subjects": 5,
+      "raters": 3,
+      "Fvalue": 2.89270386266094,
+      "df1": 4,
+      "df2": 8,
+      "lbound": -0.191865095775183,
+      "ubound": 0.907844948698262
+    },
+    "corpus icc 33 twoway agreement average": {
+      "value": 0.692307692307692,
+      "p.value": 0.0939502648159107,
+      "subjects": 5,
+      "raters": 3,
+      "Fvalue": 2.89270386266094,
+      "df1": 4,
+      "df2": 8,
+      "lbound": -0.908741946974602,
+      "ubound": 0.967231888746739
+    },
+    "corpus icc 34 oneway consistency single": {
+      "value": 0.426713947990544,
+      "p.value": 0.0075851436346338,
+      "subjects": 5,
+      "raters": 5,
+      "Fvalue": 4.72164948453608,
+      "df1": 4,
+      "df2": 20,
+      "lbound": 0.0642665963289234,
+      "ubound": 0.887430618433323
+    },
+    "corpus icc 34 oneway consistency average": {
+      "value": 0.7882096069869,
+      "p.value": 0.0075851436346338,
+      "subjects": 5,
+      "raters": 5,
+      "Fvalue": 4.72164948453608,
+      "df1": 4,
+      "df2": 20,
+      "lbound": 0.255621330264049,
+      "ubound": 0.975257967443823
+    },
+    "corpus icc 34 twoway consistency single": {
+      "value": 0.493506493506494,
+      "p.value": 0.00418423352075328,
+      "subjects": 5,
+      "raters": 5,
+      "Fvalue": 5.87179487179487,
+      "df1": 4,
+      "df2": 16,
+      "lbound": 0.103051171967366,
+      "ubound": 0.908573507380651
+    },
+    "corpus icc 34 twoway consistency average": {
+      "value": 0.829694323144105,
+      "p.value": 0.00418423352075328,
+      "subjects": 5,
+      "raters": 5,
+      "Fvalue": 5.87179487179487,
+      "df1": 4,
+      "df2": 16,
+      "lbound": 0.364859190925202,
+      "ubound": 0.980271754006777
+    },
+    "corpus icc 34 twoway agreement single": {
+      "value": 0.439306358381503,
+      "p.value": 0.00418423352075328,
+      "subjects": 5,
+      "raters": 5,
+      "Fvalue": 5.87179487179487,
+      "df1": 4,
+      "df2": 16,
+      "lbound": 0.0943871618575198,
+      "ubound": 0.888124031605749
+    },
+    "corpus icc 34 twoway agreement average": {
+      "value": 0.79664570230608,
+      "p.value": 0.00418423352075328,
+      "subjects": 5,
+      "raters": 5,
+      "Fvalue": 5.87179487179487,
+      "df1": 4,
+      "df2": 16,
+      "lbound": 0.333085989894798,
+      "ubound": 0.975483011418526
+    },
+    "corpus icc 35 oneway consistency single": {
+      "value": 0.302949896765227,
+      "p.value": 0.129707639071575,
+      "subjects": 5,
+      "raters": 3,
+      "Fvalue": 2.30385131008233,
+      "df1": 4,
+      "df2": 10,
+      "lbound": -0.192561152193201,
+      "ubound": 0.865921708413405
+    },
+    "corpus icc 35 oneway consistency average": {
+      "value": 0.565944210191123,
+      "p.value": 0.129707639071575,
+      "subjects": 5,
+      "raters": 3,
+      "Fvalue": 2.30385131008233,
+      "df1": 4,
+      "df2": 10,
+      "lbound": -0.939509532872419,
+      "ubound": 0.95092021352295
+    },
+    "corpus icc 35 twoway consistency single": {
+      "value": 0.236852269935462,
+      "p.value": 0.198648481785138,
+      "subjects": 5,
+      "raters": 3,
+      "Fvalue": 1.93108684179182,
+      "df1": 4,
+      "df2": 8,
+      "lbound": -0.259343160053942,
+      "ubound": 0.844883879325287
+    },
+    "corpus icc 35 twoway consistency average": {
+      "value": 0.482156898199296,
+      "p.value": 0.198648481785138,
+      "subjects": 5,
+      "raters": 3,
+      "Fvalue": 1.93108684179182,
+      "df1": 4,
+      "df2": 8,
+      "lbound": -1.61647073969769,
+      "ubound": 0.942331035764763
+    },
+    "corpus icc 35 twoway agreement single": {
+      "value": 0.270218203578441,
+      "p.value": 0.198648481785138,
+      "subjects": 5,
+      "raters": 3,
+      "Fvalue": 1.93108684179182,
+      "df1": 4,
+      "df2": 8,
+      "lbound": -0.31879945107971,
+      "ubound": 0.866252996596695
+    },
+    "corpus icc 35 twoway agreement average": {
+      "value": 0.526249968495301,
+      "p.value": 0.198648481785138,
+      "subjects": 5,
+      "raters": 3,
+      "Fvalue": 1.93108684179182,
+      "df1": 4,
+      "df2": 8,
+      "lbound": -2.56392702900511,
+      "ubound": 0.950979044276513
+    },
+    "corpus icc 36 oneway consistency single": {
+      "value": 0.404255319148936,
+      "p.value": 0.186177390678518,
+      "subjects": 5,
+      "raters": 2,
+      "Fvalue": 2.35714285714286,
+      "df1": 4,
+      "df2": 5,
+      "lbound": -0.516236852273889,
+      "ubound": 0.913320083275782
+    },
+    "corpus icc 36 oneway consistency average": {
+      "value": 0.575757575757576,
+      "p.value": 0.186177390678518,
+      "subjects": 5,
+      "raters": 2,
+      "Fvalue": 2.35714285714286,
+      "df1": 4,
+      "df2": 5,
+      "lbound": -2.13425456114389,
+      "ubound": 0.95469659390403
+    },
+    "corpus icc 36 twoway consistency single": {
+      "value": 0.434782608695652,
+      "p.value": 0.19446042574176,
+      "subjects": 5,
+      "raters": 2,
+      "Fvalue": 2.53846153846154,
+      "df1": 4,
+      "df2": 4,
+      "lbound": -0.581905075941189,
+      "ubound": 0.921200059137032
+    },
+    "corpus icc 36 twoway consistency average": {
+      "value": 0.606060606060606,
+      "p.value": 0.19446042574176,
+      "subjects": 5,
+      "raters": 2,
+      "Fvalue": 2.53846153846154,
+      "df1": 4,
+      "df2": 4,
+      "lbound": -2.78360268186052,
+      "ubound": 0.958984000396938
+    },
+    "corpus icc 36 twoway agreement single": {
+      "value": 0.416666666666667,
+      "p.value": 0.19446042574176,
+      "subjects": 5,
+      "raters": 2,
+      "Fvalue": 2.53846153846154,
+      "df1": 4,
+      "df2": 4,
+      "lbound": -0.442500653836404,
+      "ubound": 0.913692987966281
+    },
+    "corpus icc 36 twoway agreement average": {
+      "value": 0.588235294117647,
+      "p.value": 0.19446042574176,
+      "subjects": 5,
+      "raters": 2,
+      "Fvalue": 2.53846153846154,
+      "df1": 4,
+      "df2": 4,
+      "lbound": -1.5614024754174,
+      "ubound": 0.954843761697396
+    },
+    "corpus icc 37 oneway consistency single": {
+      "value": 0.466292134831461,
+      "p.value": 0.014956112287679,
+      "subjects": 20,
+      "raters": 2,
+      "Fvalue": 2.74736842105263,
+      "df1": 19,
+      "df2": 20,
+      "lbound": 0.0507307513885395,
+      "ubound": 0.746610591287475
+    },
+    "corpus icc 37 oneway consistency average": {
+      "value": 0.636015325670498,
+      "p.value": 0.014956112287679,
+      "subjects": 20,
+      "raters": 2,
+      "Fvalue": 2.74736842105263,
+      "df1": 19,
+      "df2": 20,
+      "lbound": 0.0965627994069821,
+      "ubound": 0.854925070318196
+    },
+    "corpus icc 37 twoway consistency single": {
+      "value": 0.452690166975881,
+      "p.value": 0.0196690138668934,
+      "subjects": 20,
+      "raters": 2,
+      "Fvalue": 2.65423728813559,
+      "df1": 19,
+      "df2": 19,
+      "lbound": 0.024665903271445,
+      "ubound": 0.740455250753755
+    },
+    "corpus icc 37 twoway consistency average": {
+      "value": 0.623243933588761,
+      "p.value": 0.0196690138668934,
+      "subjects": 20,
+      "raters": 2,
+      "Fvalue": 2.65423728813559,
+      "df1": 19,
+      "df2": 19,
+      "lbound": 0.0481442842836758,
+      "ubound": 0.850875367732757
+    },
+    "corpus icc 37 twoway agreement single": {
+      "value": 0.46124763705104,
+      "p.value": 0.0196690138668934,
+      "subjects": 20,
+      "raters": 2,
+      "Fvalue": 2.65423728813559,
+      "df1": 19,
+      "df2": 19,
+      "lbound": 0.0289100287631006,
+      "ubound": 0.746455079666831
+    },
+    "corpus icc 37 twoway agreement average": {
+      "value": 0.63130659767141,
+      "p.value": 0.0196690138668934,
+      "subjects": 20,
+      "raters": 2,
+      "Fvalue": 2.65423728813559,
+      "df1": 19,
+      "df2": 19,
+      "lbound": 0.0574739143590758,
+      "ubound": 0.854748036468681
+    },
+    "corpus icc 38 oneway consistency single": {
+      "value": 0.836874203455007,
+      "p.value": 3.5874132597737e-28,
+      "subjects": 100,
+      "raters": 2,
+      "Fvalue": 11.2604765301383,
+      "df1": 99,
+      "df2": 100,
+      "lbound": 0.767052594525977,
+      "ubound": 0.887147451583005
+    },
+    "corpus icc 38 oneway consistency average": {
+      "value": 0.911193811618582,
+      "p.value": 3.5874132597737e-28,
+      "subjects": 100,
+      "raters": 2,
+      "Fvalue": 11.2604765301383,
+      "df1": 99,
+      "df2": 100,
+      "lbound": 0.868171775873761,
+      "ubound": 0.940199400782207
+    },
+    "corpus icc 38 twoway consistency single": {
+      "value": 0.835387383456678,
+      "p.value": 8.86569907650262e-28,
+      "subjects": 100,
+      "raters": 2,
+      "Fvalue": 11.1497370128592,
+      "df1": 99,
+      "df2": 99,
+      "lbound": 0.764761442798618,
+      "ubound": 0.886176834755456
+    },
+    "corpus icc 38 twoway consistency average": {
+      "value": 0.910311785933006,
+      "p.value": 8.86569907650262e-28,
+      "subjects": 100,
+      "raters": 2,
+      "Fvalue": 11.1497370128592,
+      "df1": 99,
+      "df2": 99,
+      "lbound": 0.866702347696166,
+      "ubound": 0.939654032884302
+    },
+    "corpus icc 38 twoway agreement single": {
+      "value": 0.836741950539348,
+      "p.value": 8.86569907650262e-28,
+      "subjects": 100,
+      "raters": 2,
+      "Fvalue": 11.1497370128592,
+      "df1": 99,
+      "df2": 99,
+      "lbound": 0.766542252742268,
+      "ubound": 0.887167325650366
+    },
+    "corpus icc 38 twoway agreement average": {
+      "value": 0.911115413129911,
+      "p.value": 8.86569907650262e-28,
+      "subjects": 100,
+      "raters": 2,
+      "Fvalue": 11.1497370128592,
+      "df1": 99,
+      "df2": 99,
+      "lbound": 0.867845022233195,
+      "ubound": 0.940210494050938
+    },
+    "corpus icc 39 oneway consistency single": {
+      "value": 0.208787577090691,
+      "p.value": 0.0922470927662927,
+      "subjects": 5,
+      "raters": 5,
+      "Fvalue": 2.31941543791093,
+      "df1": 4,
+      "df2": 20,
+      "lbound": -0.0729799373509919,
+      "ubound": 0.790392114263972
+    },
+    "corpus icc 39 oneway consistency average": {
+      "value": 0.568856883654837,
+      "p.value": 0.0922470927662927,
+      "subjects": 5,
+      "raters": 5,
+      "Fvalue": 2.31941543791093,
+      "df1": 4,
+      "df2": 20,
+      "lbound": -0.515336625259357,
+      "ubound": 0.949632479220511
+    },
+    "corpus icc 39 twoway consistency single": {
+      "value": 0.186966732133462,
+      "p.value": 0.121612941805397,
+      "subjects": 5,
+      "raters": 5,
+      "Fvalue": 2.14980985110288,
+      "df1": 4,
+      "df2": 16,
+      "lbound": -0.0925506906464687,
+      "ubound": 0.778353145090625
+    },
+    "corpus icc 39 twoway consistency average": {
+      "value": 0.534842581781366,
+      "p.value": 0.121612941805397,
+      "subjects": 5,
+      "raters": 5,
+      "Fvalue": 2.14980985110288,
+      "df1": 4,
+      "df2": 16,
+      "lbound": -0.734765771809918,
+      "ubound": 0.9461160652915
+    },
+    "corpus icc 39 twoway agreement single": {
+      "value": 0.198784991543982,
+      "p.value": 0.121612941805397,
+      "subjects": 5,
+      "raters": 5,
+      "Fvalue": 2.14980985110288,
+      "df1": 4,
+      "df2": 16,
+      "lbound": -0.0951649028437317,
+      "ubound": 0.790296586303002
+    },
+    "corpus icc 39 twoway agreement average": {
+      "value": 0.553675466229636,
+      "p.value": 0.121612941805397,
+      "subjects": 5,
+      "raters": 5,
+      "Fvalue": 2.14980985110288,
+      "df1": 4,
+      "df2": 16,
+      "lbound": -0.741313017530894,
+      "ubound": 0.949506824440469
+    },
+    "corpus icc 40 oneway consistency single": {
+      "value": 0.414910915537097,
+      "p.value": 2.05479549124886e-27,
+      "subjects": 100,
+      "raters": 5,
+      "Fvalue": 4.54570719703286,
+      "df1": 99,
+      "df2": 400,
+      "lbound": 0.322069569707943,
+      "ubound": 0.514886153002069
+    },
+    "corpus icc 40 oneway consistency average": {
+      "value": 0.780012227656736,
+      "p.value": 2.05479549124886e-27,
+      "subjects": 100,
+      "raters": 5,
+      "Fvalue": 4.54570719703286,
+      "df1": 99,
+      "df2": 400,
+      "lbound": 0.70373776801388,
+      "ubound": 0.84144246660306
+    },
+    "corpus icc 40 twoway consistency single": {
+      "value": 0.418787914832877,
+      "p.value": 9.30106027439697e-28,
+      "subjects": 100,
+      "raters": 5,
+      "Fvalue": 4.60271169096956,
+      "df1": 99,
+      "df2": 396,
+      "lbound": 0.325825671836939,
+      "ubound": 0.518658317953797
+    },
+    "corpus icc 40 twoway consistency average": {
+      "value": 0.782736771898622,
+      "p.value": 9.30106027439697e-28,
+      "subjects": 100,
+      "raters": 5,
+      "Fvalue": 4.60271169096956,
+      "df1": 99,
+      "df2": 396,
+      "lbound": 0.707301028272854,
+      "ubound": 0.843447449014942
+    },
+    "corpus icc 40 twoway agreement single": {
+      "value": 0.415757636590687,
+      "p.value": 9.30106027439697e-28,
+      "subjects": 100,
+      "raters": 5,
+      "Fvalue": 4.60271169096956,
+      "df1": 99,
+      "df2": 396,
+      "lbound": 0.323144344841058,
+      "ubound": 0.515511396249017
+    },
+    "corpus icc 40 twoway agreement average": {
+      "value": 0.780609965511928,
+      "p.value": 9.30106027439697e-28,
+      "subjects": 100,
+      "raters": 5,
+      "Fvalue": 4.60271169096956,
+      "df1": 99,
+      "df2": 396,
+      "lbound": 0.704689872543041,
+      "ubound": 0.841804383924286
+    },
+    "corpus fleiss 1": {
+      "value": -0.111111111111111,
+      "statistic": -0.430331482911935,
+      "p.value": 0.666954528692819,
+      "subjects": 5,
+      "raters": 3
+    },
+    "corpus fleiss 2": {
+      "value": 0.586004273504274,
+      "statistic": 10.1498917516189,
+      "p.value": 0,
+      "subjects": 100,
+      "raters": 3
+    },
+    "corpus fleiss 3": {
+      "value": 0.00308807733619758,
+      "statistic": 0.0753466801279101,
+      "p.value": 0.93993888163875,
+      "subjects": 100,
+      "raters": 3
+    },
+    "corpus fleiss 4": {
+      "value": -0.0955056179775281,
+      "statistic": -0.727355238623829,
+      "p.value": 0.467008367445915,
+      "subjects": 5,
+      "raters": 3
+    },
+    "corpus fleiss 5": {
+      "value": 0.672619047619048,
+      "statistic": 7.63792524490674,
+      "p.value": 2.19824158875781e-14,
+      "subjects": 5,
+      "raters": 5
+    },
+    "corpus fleiss 6": {
+      "value": 1,
+      "statistic": 6.52928625099011,
+      "p.value": 6.60838050947632e-11,
+      "subjects": 5,
+      "raters": 3
+    },
+    "corpus fleiss 7": {
+      "value": -0.0104217061764232,
+      "statistic": -0.651659441049963,
+      "p.value": 0.514620892811426,
+      "subjects": 100,
+      "raters": 5
+    },
+    "corpus fleiss 8": {
+      "value": 0.0129010949416498,
+      "statistic": 0.814893910142867,
+      "p.value": 0.415133039354707,
+      "subjects": 100,
+      "raters": 5
+    },
+    "corpus fleiss 9": {
+      "value": 0.263392857142857,
+      "statistic": 2.04023229844855,
+      "p.value": 0.0413271942474203,
+      "subjects": 20,
+      "raters": 3
+    },
+    "corpus fleiss 10": {
+      "value": 0.0999999999999999,
+      "statistic": 0.387298334620741,
+      "p.value": 0.698535358303339,
+      "subjects": 5,
+      "raters": 3
+    },
+    "corpus fleiss 11": {
+      "value": 0.704693814112527,
+      "statistic": 13.7439520332227,
+      "p.value": 0,
+      "subjects": 20,
+      "raters": 5
+    },
+    "corpus fleiss 12": {
+      "value": 0.58915736627298,
+      "statistic": 26.3078820224218,
+      "p.value": 0,
+      "subjects": 100,
+      "raters": 5
+    },
+    "corpus fleiss 13": {
+      "value": -0.0105448154657293,
+      "statistic": -0.296544472927008,
+      "p.value": 0.766814308895502,
+      "subjects": 20,
+      "raters": 5
+    },
+    "corpus fleiss 14": {
+      "value": -0.0299909118448955,
+      "statistic": -0.731474517444921,
+      "p.value": 0.464489363940475,
+      "subjects": 100,
+      "raters": 3
+    },
+    "corpus fleiss 15": {
+      "value": -0.110537190082645,
+      "statistic": -1.48661591209599,
+      "p.value": 0.137116282769407,
+      "subjects": 5,
+      "raters": 5
+    },
+    "corpus fleiss 16": {
+      "value": -0.121794871794872,
+      "statistic": -0.861219797599001,
+      "p.value": 0.389116998275622,
+      "subjects": 5,
+      "raters": 5
+    },
+    "corpus fleiss 17": {
+      "value": 0.366197183098592,
+      "statistic": 1.94568778379919,
+      "p.value": 0.0516922549672167,
+      "subjects": 5,
+      "raters": 3
+    },
+    "corpus fleiss 18": {
+      "value": 0.743589743589744,
+      "statistic": 11.0504964306256,
+      "p.value": 0,
+      "subjects": 20,
+      "raters": 3
+    },
+    "corpus fleiss 19": {
+      "value": -0.0526315789473684,
+      "statistic": -0.801841002140228,
+      "p.value": 0.422644937324587,
+      "subjects": 20,
+      "raters": 3
+    },
+    "corpus fleiss 20": {
+      "value": 0.00304800609601217,
+      "statistic": 0.0842352223415599,
+      "p.value": 0.932869414313853,
+      "subjects": 20,
+      "raters": 5
+    },
+    "corpus fleiss 21": {
+      "value": 0.430379746835443,
+      "statistic": 2.95298845403356,
+      "p.value": 0.00314713733905481,
+      "subjects": 5,
+      "raters": 3
+    },
+    "corpus fleiss 22": {
+      "value": -0.00723140495867768,
+      "statistic": -0.0979382165555902,
+      "p.value": 0.921981353421449,
+      "subjects": 5,
+      "raters": 5
+    },
+    "corpus fleiss 23": {
+      "value": 0.523223623500461,
+      "statistic": 10.3433395187768,
+      "p.value": 0,
+      "subjects": 20,
+      "raters": 5
+    },
+    "corpus fleiss 24": {
+      "value": 0.577464788732394,
+      "statistic": 3.43379891409854,
+      "p.value": 0.000595185557125788,
+      "subjects": 5,
+      "raters": 3
+    },
+    "corpus fleiss 25": {
+      "value": 0.569727494079584,
+      "statistic": 13.9512004167174,
+      "p.value": 0,
+      "subjects": 100,
+      "raters": 3
+    },
+    "corpus fleiss 26": {
+      "value": 0.681663837011885,
+      "statistic": 9.6401824328149,
+      "p.value": 0,
+      "subjects": 20,
+      "raters": 5
+    },
+    "corpus fleiss 27": {
+      "value": -0.0841836734693878,
+      "statistic": -0.816551569416924,
+      "p.value": 0.414184741519248,
+      "subjects": 5,
+      "raters": 5
+    },
+    "corpus fleiss 28": {
+      "value": -0.0467980295566502,
+      "statistic": -0.463591168857784,
+      "p.value": 0.642940682665532,
+      "subjects": 5,
+      "raters": 5
+    },
+    "corpus fleiss 29": {
+      "value": 0.559294871794872,
+      "statistic": 9.68727134361439,
+      "p.value": 0,
+      "subjects": 100,
+      "raters": 3
+    },
+    "corpus fleiss 30": {
+      "value": 0.0147783251231527,
+      "statistic": 0.146397211218247,
+      "p.value": 0.883607828718661,
+      "subjects": 5,
+      "raters": 5
+    },
+    "corpus fleiss 31": {
+      "value": -0.0205429288381419,
+      "statistic": -0.918452047472945,
+      "p.value": 0.35838225275585,
+      "subjects": 100,
+      "raters": 5
+    },
+    "corpus fleiss 32": {
+      "value": 0.032258064516129,
+      "statistic": 0.164251079954401,
+      "p.value": 0.869533491105057,
+      "subjects": 5,
+      "raters": 3
+    },
+    "corpus fleiss 33": {
+      "value": 0.65734649122807,
+      "statistic": 20.787121242006,
+      "p.value": 0,
+      "subjects": 100,
+      "raters": 5
+    },
+    "corpus fleiss 34": {
+      "value": 0.880382775119617,
+      "statistic": 9.23039496757957,
+      "p.value": 0,
+      "subjects": 5,
+      "raters": 5
+    },
+    "corpus fleiss 35": {
+      "value": -0.0118149824032177,
+      "statistic": -0.331533717673476,
+      "p.value": 0.740241376644009,
+      "subjects": 20,
+      "raters": 5
+    },
+    "corpus fleiss 36": {
+      "value": -0.0847107438016529,
+      "statistic": -1.13144031344683,
+      "p.value": 0.257869811841932,
+      "subjects": 5,
+      "raters": 5
+    },
+    "corpus fleiss 37": {
+      "value": -0.323529411764706,
+      "statistic": -1.62955512035361,
+      "p.value": 0.103195556239432,
+      "subjects": 5,
+      "raters": 3
+    },
+    "corpus fleiss 38": {
+      "value": 0.124579124579125,
+      "statistic": 0.964985749560097,
+      "p.value": 0.334551949484248,
+      "subjects": 20,
+      "raters": 3
+    },
+    "corpus fleiss 39": {
+      "value": 0.0760869565217391,
+      "statistic": 0.941486339132328,
+      "p.value": 0.346455686668839,
+      "subjects": 5,
+      "raters": 5
+    },
+    "corpus fleiss 40": {
+      "value": -0.2,
+      "statistic": -0.774596669241484,
+      "p.value": 0.438578026081,
+      "subjects": 5,
+      "raters": 3
+    },
+    "corpus kappa2 1 unweighted": {
+      "value": 0.686192468619247,
+      "statistic": 6.86342679967495,
+      "p.value": 6.72284450331517e-12,
+      "subjects": 100,
+      "raters": 2
+    },
+    "corpus kappa2 1 equal": {
+      "value": 0.686192468619247,
+      "statistic": 6.86342679967495,
+      "p.value": 6.72284450331517e-12,
+      "subjects": 100,
+      "raters": 2
+    },
+    "corpus kappa2 1 squared": {
+      "value": 0.686192468619247,
+      "statistic": 6.86342679967495,
+      "p.value": 6.72284450331517e-12,
+      "subjects": 100,
+      "raters": 2
+    },
+    "corpus kappa2 2 unweighted": {
+      "value": -0.25,
+      "statistic": -1.44337567297406,
+      "p.value": 0.148914673178766,
+      "subjects": 5,
+      "raters": 2
+    },
+    "corpus kappa2 2 equal": {
+      "value": -0.176470588235294,
+      "statistic": -1.36930639376291,
+      "p.value": 0.170903520230799,
+      "subjects": 5,
+      "raters": 2
+    },
+    "corpus kappa2 2 squared": {
+      "value": -0.142857142857143,
+      "statistic": -0.668153104781058,
+      "p.value": 0.504035866452507,
+      "subjects": 5,
+      "raters": 2
+    },
+    "corpus kappa2 3 unweighted": {
+      "value": 1,
+      "statistic": 3.76968517462526,
+      "p.value": 0.000163453598780894,
+      "subjects": 5,
+      "raters": 2
+    },
+    "corpus kappa2 3 equal": {
+      "value": 1,
+      "statistic": 3.19504825211347,
+      "p.value": 0.00139807464121167,
+      "subjects": 5,
+      "raters": 2
+    },
+    "corpus kappa2 3 squared": {
+      "value": 1,
+      "statistic": 2.23606797749979,
+      "p.value": 0.0253473186774684,
+      "subjects": 5,
+      "raters": 2
+    },
+    "corpus kappa2 4 unweighted": {
+      "value": 0.5,
+      "statistic": 2.24733287487747,
+      "p.value": 0.0246187613808151,
+      "subjects": 20,
+      "raters": 2
+    },
+    "corpus kappa2 4 equal": {
+      "value": 0.5,
+      "statistic": 2.24733287487747,
+      "p.value": 0.0246187613808151,
+      "subjects": 20,
+      "raters": 2
+    },
+    "corpus kappa2 4 squared": {
+      "value": 0.5,
+      "statistic": 2.24733287487747,
+      "p.value": 0.0246187613808151,
+      "subjects": 20,
+      "raters": 2
+    },
+    "corpus kappa2 5 unweighted": {
+      "value": 0.83739837398374,
+      "statistic": 5.25653897345244,
+      "p.value": 1.46791679922487e-07,
+      "subjects": 20,
+      "raters": 2
+    },
+    "corpus kappa2 5 equal": {
+      "value": 0.88235294117647,
+      "statistic": 4.8538860126793,
+      "p.value": 1.21065340796811e-06,
+      "subjects": 20,
+      "raters": 2
+    },
+    "corpus kappa2 5 squared": {
+      "value": 0.924242424242424,
+      "statistic": 4.14525012412391,
+      "p.value": 3.39442979642168e-05,
+      "subjects": 20,
+      "raters": 2
+    },
+    "corpus kappa2 6 unweighted": {
+      "value": 0.649474211316975,
+      "statistic": 13.0150842472352,
+      "p.value": 0,
+      "subjects": 100,
+      "raters": 2
+    },
+    "corpus kappa2 6 equal": {
+      "value": 0.604692680438664,
+      "statistic": 8.83939339741876,
+      "p.value": 0,
+      "subjects": 100,
+      "raters": 2
+    },
+    "corpus kappa2 6 squared": {
+      "value": 0.568696736645188,
+      "statistic": 5.68765853142485,
+      "p.value": 1.28793025133689e-08,
+      "subjects": 100,
+      "raters": 2
+    },
+    "corpus kappa2 7 unweighted": {
+      "value": 0.749216300940439,
+      "statistic": 6.75980563338266,
+      "p.value": 1.38176137198798e-11,
+      "subjects": 20,
+      "raters": 2
+    },
+    "corpus kappa2 7 equal": {
+      "value": 0.61764705882353,
+      "statistic": 4.01697823746451,
+      "p.value": 5.89491656066699e-05,
+      "subjects": 20,
+      "raters": 2
+    },
+    "corpus kappa2 7 squared": {
+      "value": 0.502212389380531,
+      "statistic": 2.35154891796496,
+      "p.value": 0.0186954312009355,
+      "subjects": 20,
+      "raters": 2
+    },
+    "corpus kappa2 8 unweighted": {
+      "value": 0,
+      "statistic": 0,
+      "p.value": 1,
+      "subjects": 100,
+      "raters": 2
+    },
+    "corpus kappa2 8 equal": {
+      "value": 0,
+      "statistic": 0,
+      "p.value": 1,
+      "subjects": 100,
+      "raters": 2
+    },
+    "corpus kappa2 8 squared": {
+      "value": 0,
+      "statistic": 0,
+      "p.value": 1,
+      "subjects": 100,
+      "raters": 2
+    },
+    "corpus kappa2 9 unweighted": {
+      "value": -0.666666666666667,
+      "statistic": -1.49071198499986,
+      "p.value": 0.136037128114143,
+      "subjects": 5,
+      "raters": 2
+    },
+    "corpus kappa2 9 equal": {
+      "value": -0.666666666666667,
+      "statistic": -1.49071198499986,
+      "p.value": 0.136037128114143,
+      "subjects": 5,
+      "raters": 2
+    },
+    "corpus kappa2 9 squared": {
+      "value": -0.666666666666667,
+      "statistic": -1.49071198499986,
+      "p.value": 0.136037128114143,
+      "subjects": 5,
+      "raters": 2
+    },
+    "corpus kappa2 10 unweighted": {
+      "value": -0.0216346153846155,
+      "statistic": -0.216737887467504,
+      "p.value": 0.828412619811606,
+      "subjects": 100,
+      "raters": 2
+    },
+    "corpus kappa2 10 equal": {
+      "value": -0.0216346153846155,
+      "statistic": -0.216737887467504,
+      "p.value": 0.828412619811606,
+      "subjects": 100,
+      "raters": 2
+    },
+    "corpus kappa2 10 squared": {
+      "value": -0.0216346153846155,
+      "statistic": -0.216737887467504,
+      "p.value": 0.828412619811606,
+      "subjects": 100,
+      "raters": 2
+    },
+    "corpus kappa2 11 unweighted": {
+      "value": 0.077574474519885,
+      "statistic": 1.10330569025734,
+      "p.value": 0.269894436358057,
+      "subjects": 100,
+      "raters": 2
+    },
+    "corpus kappa2 11 equal": {
+      "value": 0.0366972477064218,
+      "statistic": 0.471920966934722,
+      "p.value": 0.636983201701208,
+      "subjects": 100,
+      "raters": 2
+    },
+    "corpus kappa2 11 squared": {
+      "value": -0.00510282975104389,
+      "statistic": -0.0517345044522811,
+      "p.value": 0.958740243464615,
+      "subjects": 100,
+      "raters": 2
+    },
+    "corpus kappa2 12 unweighted": {
+      "value": 0.736842105263158,
+      "statistic": 3.37569975519288,
+      "p.value": 0.000736282213491535,
+      "subjects": 5,
+      "raters": 2
+    },
+    "corpus kappa2 12 equal": {
+      "value": 0.848484848484848,
+      "statistic": 3.19504825211347,
+      "p.value": 0.00139807464121167,
+      "subjects": 5,
+      "raters": 2
+    },
+    "corpus kappa2 12 squared": {
+      "value": 0.931506849315069,
+      "statistic": 2.19835755047546,
+      "p.value": 0.0279236362195121,
+      "subjects": 5,
+      "raters": 2
+    },
+    "corpus kappa2 13 unweighted": {
+      "value": 0.555735056542811,
+      "statistic": 5.56188860439045,
+      "p.value": 2.66870630039051e-08,
+      "subjects": 100,
+      "raters": 2
+    },
+    "corpus kappa2 13 equal": {
+      "value": 0.555735056542811,
+      "statistic": 5.56188860439045,
+      "p.value": 2.66870630039051e-08,
+      "subjects": 100,
+      "raters": 2
+    },
+    "corpus kappa2 13 squared": {
+      "value": 0.555735056542811,
+      "statistic": 5.56188860439045,
+      "p.value": 2.66870630039051e-08,
+      "subjects": 100,
+      "raters": 2
+    },
+    "corpus kappa2 14 unweighted": {
+      "value": 0.743202416918429,
+      "statistic": 10.4859963775235,
+      "p.value": 0,
+      "subjects": 100,
+      "raters": 2
+    },
+    "corpus kappa2 14 equal": {
+      "value": 0.754464285714286,
+      "statistic": 9.44790390131002,
+      "p.value": 0,
+      "subjects": 100,
+      "raters": 2
+    },
+    "corpus kappa2 14 squared": {
+      "value": 0.765395894428153,
+      "statistic": 7.65735108012036,
+      "p.value": 1.88737914186277e-14,
+      "subjects": 100,
+      "raters": 2
+    },
+    "corpus kappa2 15 unweighted": {
+      "value": 1,
+      "statistic": 2.23606797749979,
+      "p.value": 0.0253473186774682,
+      "subjects": 5,
+      "raters": 2
+    },
+    "corpus kappa2 15 equal": {
+      "value": 1,
+      "statistic": 2.23606797749979,
+      "p.value": 0.0253473186774682,
+      "subjects": 5,
+      "raters": 2
+    },
+    "corpus kappa2 15 squared": {
+      "value": 1,
+      "statistic": 2.23606797749979,
+      "p.value": 0.0253473186774682,
+      "subjects": 5,
+      "raters": 2
+    },
+    "corpus kappa2 16 unweighted": {
+      "value": -0.153846153846154,
+      "statistic": -0.372677996249965,
+      "p.value": 0.709388115014226,
+      "subjects": 5,
+      "raters": 2
+    },
+    "corpus kappa2 16 equal": {
+      "value": -0.153846153846154,
+      "statistic": -0.372677996249965,
+      "p.value": 0.709388115014226,
+      "subjects": 5,
+      "raters": 2
+    },
+    "corpus kappa2 16 squared": {
+      "value": -0.153846153846154,
+      "statistic": -0.372677996249965,
+      "p.value": 0.709388115014226,
+      "subjects": 5,
+      "raters": 2
+    },
+    "corpus kappa2 17 unweighted": {
+      "value": 0.87012987012987,
+      "statistic": 7.42955439526104,
+      "p.value": 1.0902390101819e-13,
+      "subjects": 20,
+      "raters": 2
+    },
+    "corpus kappa2 17 equal": {
+      "value": 0.82078853046595,
+      "statistic": 5.68595428562526,
+      "p.value": 1.30084192306867e-08,
+      "subjects": 20,
+      "raters": 2
+    },
+    "corpus kappa2 17 squared": {
+      "value": 0.734375,
+      "statistic": 3.34988692995525,
+      "p.value": 0.000808445543726277,
+      "subjects": 20,
+      "raters": 2
+    },
+    "corpus kappa2 18 unweighted": {
+      "value": 1,
+      "statistic": 2.23606797749979,
+      "p.value": 0.0253473186774682,
+      "subjects": 5,
+      "raters": 2
+    },
+    "corpus kappa2 18 equal": {
+      "value": 1,
+      "statistic": 2.23606797749979,
+      "p.value": 0.0253473186774682,
+      "subjects": 5,
+      "raters": 2
+    },
+    "corpus kappa2 18 squared": {
+      "value": 1,
+      "statistic": 2.23606797749979,
+      "p.value": 0.0253473186774682,
+      "subjects": 5,
+      "raters": 2
+    },
+    "corpus kappa2 19 unweighted": {
+      "value": 0.545454545454546,
+      "statistic": 1.36930639376292,
+      "p.value": 0.170903520230797,
+      "subjects": 5,
+      "raters": 2
+    },
+    "corpus kappa2 19 equal": {
+      "value": 0.545454545454546,
+      "statistic": 1.36930639376292,
+      "p.value": 0.170903520230797,
+      "subjects": 5,
+      "raters": 2
+    },
+    "corpus kappa2 19 squared": {
+      "value": 0.545454545454546,
+      "statistic": 1.36930639376292,
+      "p.value": 0.170903520230797,
+      "subjects": 5,
+      "raters": 2
+    },
+    "corpus kappa2 20 unweighted": {
+      "value": -0.0526315789473685,
+      "statistic": -0.256494588021289,
+      "p.value": 0.797568958837549,
+      "subjects": 5,
+      "raters": 2
+    },
+    "corpus kappa2 20 equal": {
+      "value": -3.17206578464331e-16,
+      "statistic": -1.1331166295921e-15,
+      "p.value": 0.999999999999999,
+      "subjects": 5,
+      "raters": 2
+    },
+    "corpus kappa2 20 squared": {
+      "value": 0.0506329113924051,
+      "statistic": 0.127827498141228,
+      "p.value": 0.898285488204613,
+      "subjects": 5,
+      "raters": 2
+    },
+    "corpus kappa2 21 unweighted": {
+      "value": 0.105691056910569,
+      "statistic": 0.663446666552249,
+      "p.value": 0.507044526452561,
+      "subjects": 20,
+      "raters": 2
+    },
+    "corpus kappa2 21 equal": {
+      "value": -0.0273972602739726,
+      "statistic": -0.169515875905203,
+      "p.value": 0.865390885901906,
+      "subjects": 20,
+      "raters": 2
+    },
+    "corpus kappa2 21 squared": {
+      "value": -0.197916666666667,
+      "statistic": -0.907285652773758,
+      "p.value": 0.364255759210584,
+      "subjects": 20,
+      "raters": 2
+    },
+    "corpus kappa2 22 unweighted": {
+      "value": 0.354838709677419,
+      "statistic": 2.13481586904513,
+      "p.value": 0.032776053530116,
+      "subjects": 20,
+      "raters": 2
+    },
+    "corpus kappa2 22 equal": {
+      "value": 0.4,
+      "statistic": 2.35702260395516,
+      "p.value": 0.018422125454099,
+      "subjects": 20,
+      "raters": 2
+    },
+    "corpus kappa2 22 squared": {
+      "value": 0.455445544554456,
+      "statistic": 2.10223257224381,
+      "p.value": 0.035532907843324,
+      "subjects": 20,
+      "raters": 2
+    },
+    "corpus kappa2 23 unweighted": {
+      "value": 0.575212393803099,
+      "statistic": 11.6017203054683,
+      "p.value": 0,
+      "subjects": 100,
+      "raters": 2
+    },
+    "corpus kappa2 23 equal": {
+      "value": 0.615480029769288,
+      "statistic": 8.96898356391107,
+      "p.value": 0,
+      "subjects": 100,
+      "raters": 2
+    },
+    "corpus kappa2 23 squared": {
+      "value": 0.645320197044335,
+      "statistic": 6.46258375311067,
+      "p.value": 1.02930108880628e-10,
+      "subjects": 100,
+      "raters": 2
+    },
+    "corpus kappa2 24 unweighted": {
+      "value": 0.0188679245283018,
+      "statistic": 0.120307417295217,
+      "p.value": 0.904239628639622,
+      "subjects": 20,
+      "raters": 2
+    },
+    "corpus kappa2 24 equal": {
+      "value": 0.166666666666667,
+      "statistic": 0.975900072948534,
+      "p.value": 0.329113985978607,
+      "subjects": 20,
+      "raters": 2
+    },
+    "corpus kappa2 24 squared": {
+      "value": 0.330543933054393,
+      "statistic": 1.4834405614065,
+      "p.value": 0.137957397506779,
+      "subjects": 20,
+      "raters": 2
+    },
+    "corpus kappa2 25 unweighted": {
+      "value": 0.0778816199376947,
+      "statistic": 1.57976313942716,
+      "p.value": 0.114161119971438,
+      "subjects": 100,
+      "raters": 2
+    },
+    "corpus kappa2 25 equal": {
+      "value": 0.162725297200562,
+      "statistic": 2.41601961217653,
+      "p.value": 0.0156912161557137,
+      "subjects": 100,
+      "raters": 2
+    },
+    "corpus kappa2 25 squared": {
+      "value": 0.226939203354298,
+      "statistic": 2.28845597401167,
+      "p.value": 0.022110981177115,
+      "subjects": 100,
+      "raters": 2
+    },
+    "corpus kappa2 26 unweighted": {
+      "value": 0.62,
+      "statistic": 6.20124037212404,
+      "p.value": 5.60198776256016e-10,
+      "subjects": 100,
+      "raters": 2
+    },
+    "corpus kappa2 26 equal": {
+      "value": 0.62,
+      "statistic": 6.20124037212404,
+      "p.value": 5.60198776256016e-10,
+      "subjects": 100,
+      "raters": 2
+    },
+    "corpus kappa2 26 squared": {
+      "value": 0.62,
+      "statistic": 6.20124037212404,
+      "p.value": 5.60198776256016e-10,
+      "subjects": 100,
+      "raters": 2
+    },
+    "corpus kappa2 27 unweighted": {
+      "value": 0.013363307106282,
+      "statistic": 0.270877838193889,
+      "p.value": 0.786484990566289,
+      "subjects": 100,
+      "raters": 2
+    },
+    "corpus kappa2 27 equal": {
+      "value": 0.0134366299479483,
+      "statistic": 0.192637739255487,
+      "p.value": 0.847242686809065,
+      "subjects": 100,
+      "raters": 2
+    },
+    "corpus kappa2 27 squared": {
+      "value": 0.0348487694908887,
+      "statistic": 0.351157025548363,
+      "p.value": 0.725470548300447,
+      "subjects": 100,
+      "raters": 2
+    },
+    "corpus kappa2 28 unweighted": {
+      "value": 0.599358974358974,
+      "statistic": 5.99358974358974,
+      "p.value": 2.05258809948816e-09,
+      "subjects": 100,
+      "raters": 2
+    },
+    "corpus kappa2 28 equal": {
+      "value": 0.599358974358974,
+      "statistic": 5.99358974358974,
+      "p.value": 2.05258809948816e-09,
+      "subjects": 100,
+      "raters": 2
+    },
+    "corpus kappa2 28 squared": {
+      "value": 0.599358974358974,
+      "statistic": 5.99358974358974,
+      "p.value": 2.05258809948816e-09,
+      "subjects": 100,
+      "raters": 2
+    },
+    "corpus kappa2 29 unweighted": {
+      "value": 0.705882352941177,
+      "statistic": 2.76759362408666,
+      "p.value": 0.00564718225580663,
+      "subjects": 5,
+      "raters": 2
+    },
+    "corpus kappa2 29 equal": {
+      "value": 0.583333333333333,
+      "statistic": 2.35969951862134,
+      "p.value": 0.0182897427861664,
+      "subjects": 5,
+      "raters": 2
+    },
+    "corpus kappa2 29 squared": {
+      "value": 0.5,
+      "statistic": 1.38675049056307,
+      "p.value": 0.165517858697471,
+      "subjects": 5,
+      "raters": 2
+    },
+    "corpus kappa2 30 unweighted": {
+      "value": 0.66243050039714,
+      "statistic": 6.7326932945418,
+      "p.value": 1.66551217262167e-11,
+      "subjects": 100,
+      "raters": 2
+    },
+    "corpus kappa2 30 equal": {
+      "value": 0.66243050039714,
+      "statistic": 6.7326932945418,
+      "p.value": 1.66551217262167e-11,
+      "subjects": 100,
+      "raters": 2
+    },
+    "corpus kappa2 30 squared": {
+      "value": 0.66243050039714,
+      "statistic": 6.7326932945418,
+      "p.value": 1.66551217262167e-11,
+      "subjects": 100,
+      "raters": 2
+    },
+    "corpus kappa2 31 unweighted": {
+      "value": 0.545454545454546,
+      "statistic": 1.36930639376292,
+      "p.value": 0.170903520230797,
+      "subjects": 5,
+      "raters": 2
+    },
+    "corpus kappa2 31 equal": {
+      "value": 0.545454545454546,
+      "statistic": 1.36930639376292,
+      "p.value": 0.170903520230797,
+      "subjects": 5,
+      "raters": 2
+    },
+    "corpus kappa2 31 squared": {
+      "value": 0.545454545454546,
+      "statistic": 1.36930639376292,
+      "p.value": 0.170903520230797,
+      "subjects": 5,
+      "raters": 2
+    },
+    "corpus kappa2 32 unweighted": {
+      "value": 0.0579710144927536,
+      "statistic": 0.405511869949688,
+      "p.value": 0.685101295098264,
+      "subjects": 20,
+      "raters": 2
+    },
+    "corpus kappa2 32 equal": {
+      "value": 0.148936170212766,
+      "statistic": 0.905963862007189,
+      "p.value": 0.364954980412196,
+      "subjects": 20,
+      "raters": 2
+    },
+    "corpus kappa2 32 squared": {
+      "value": 0.236111111111111,
+      "statistic": 1.14302666012235,
+      "p.value": 0.253027522176094,
+      "subjects": 20,
+      "raters": 2
+    },
+    "corpus kappa2 33 unweighted": {
+      "value": -0.153846153846154,
+      "statistic": -0.372677996249965,
+      "p.value": 0.709388115014226,
+      "subjects": 5,
+      "raters": 2
+    },
+    "corpus kappa2 33 equal": {
+      "value": -0.153846153846154,
+      "statistic": -0.372677996249965,
+      "p.value": 0.709388115014226,
+      "subjects": 5,
+      "raters": 2
+    },
+    "corpus kappa2 33 squared": {
+      "value": -0.153846153846154,
+      "statistic": -0.372677996249965,
+      "p.value": 0.709388115014226,
+      "subjects": 5,
+      "raters": 2
+    },
+    "corpus kappa2 34 unweighted": {
+      "value": -0.176470588235294,
+      "statistic": -0.7319250547114,
+      "p.value": 0.464214312771031,
+      "subjects": 5,
+      "raters": 2
+    },
+    "corpus kappa2 34 equal": {
+      "value": -0.19047619047619,
+      "statistic": -0.912870929175276,
+      "p.value": 0.361310428526179,
+      "subjects": 5,
+      "raters": 2
+    },
+    "corpus kappa2 34 squared": {
+      "value": -0.206896551724138,
+      "statistic": -0.731925054711398,
+      "p.value": 0.464214312771032,
+      "subjects": 5,
+      "raters": 2
+    },
+    "corpus kappa2 35 unweighted": {
+      "value": -0.274509803921569,
+      "statistic": -1.28445772598075,
+      "p.value": 0.198981845997242,
+      "subjects": 20,
+      "raters": 2
+    },
+    "corpus kappa2 35 equal": {
+      "value": -0.274509803921569,
+      "statistic": -1.28445772598075,
+      "p.value": 0.198981845997242,
+      "subjects": 20,
+      "raters": 2
+    },
+    "corpus kappa2 35 squared": {
+      "value": -0.274509803921569,
+      "statistic": -1.28445772598075,
+      "p.value": 0.198981845997242,
+      "subjects": 20,
+      "raters": 2
+    },
+    "corpus kappa2 36 unweighted": {
+      "value": 0.210526315789474,
+      "statistic": 1.49071198499986,
+      "p.value": 0.136037128114143,
+      "subjects": 5,
+      "raters": 2
+    },
+    "corpus kappa2 36 equal": {
+      "value": -0.153846153846154,
+      "statistic": -0.912870929175275,
+      "p.value": 0.361310428526179,
+      "subjects": 5,
+      "raters": 2
+    },
+    "corpus kappa2 36 squared": {
+      "value": -0.499999999999999,
+      "statistic": -1.66666666666666,
+      "p.value": 0.0955807045456301,
+      "subjects": 5,
+      "raters": 2
+    },
+    "corpus kappa2 37 unweighted": {
+      "value": 0,
+      "statistic": 0,
+      "p.value": 1,
+      "subjects": 5,
+      "raters": 2
+    },
+    "corpus kappa2 37 equal": {
+      "value": 0,
+      "statistic": 0,
+      "p.value": 1,
+      "subjects": 5,
+      "raters": 2
+    },
+    "corpus kappa2 37 squared": {
+      "value": 0,
+      "statistic": 0,
+      "p.value": 1,
+      "subjects": 5,
+      "raters": 2
+    },
+    "corpus kappa2 38 unweighted": {
+      "value": -0.0843373493975904,
+      "statistic": -1.19999938775557,
+      "p.value": 0.230139578222165,
+      "subjects": 100,
+      "raters": 2
+    },
+    "corpus kappa2 38 equal": {
+      "value": -0.154299175500589,
+      "statistic": -2.0100892367188,
+      "p.value": 0.0444217450293647,
+      "subjects": 100,
+      "raters": 2
+    },
+    "corpus kappa2 38 squared": {
+      "value": -0.230516817063167,
+      "statistic": -2.31350329737606,
+      "p.value": 0.0206949836781662,
+      "subjects": 100,
+      "raters": 2
+    },
+    "corpus kappa2 39 unweighted": {
+      "value": 0.734311740890688,
+      "statistic": 14.5401037328283,
+      "p.value": 0,
+      "subjects": 100,
+      "raters": 2
+    },
+    "corpus kappa2 39 equal": {
+      "value": 0.771153620467081,
+      "statistic": 10.7455612959818,
+      "p.value": 0,
+      "subjects": 100,
+      "raters": 2
+    },
+    "corpus kappa2 39 squared": {
+      "value": 0.792122538293217,
+      "statistic": 7.93491868203862,
+      "p.value": 1.99840144432528e-15,
+      "subjects": 100,
+      "raters": 2
+    },
+    "corpus kappa2 40 unweighted": {
+      "value": -0.222935044105854,
+      "statistic": -2.24063601201464,
+      "p.value": 0.0250496620352332,
+      "subjects": 100,
+      "raters": 2
+    },
+    "corpus kappa2 40 equal": {
+      "value": -0.222935044105854,
+      "statistic": -2.24063601201464,
+      "p.value": 0.0250496620352332,
+      "subjects": 100,
+      "raters": 2
+    },
+    "corpus kappa2 40 squared": {
+      "value": -0.222935044105854,
+      "statistic": -2.24063601201464,
+      "p.value": 0.0250496620352332,
+      "subjects": 100,
+      "raters": 2
+    }
+  }
+}

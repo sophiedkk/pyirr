@@ -37,7 +37,7 @@ Changelog = "https://github.com/sophiedkk/pyirr/blob/main/CHANGELOG.md"
 dev = ["pytest>=8"]
 
 [tool.hatch.build.targets.sdist]
-include = ["src", "tests", "CHANGELOG.md", "CITATION.cff"]
+include = ["src", "tests", "scripts", "CHANGELOG.md", "CITATION.cff"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
@@ -50,7 +50,6 @@ typeCheckingMode = "standard"
 
 [tool.ruff]
 line-length = 120
-extend-exclude = ["irr_audit_deposit"]
 
 [tool.ruff.lint]
 select = ["E", "F", "W", "I", "UP", "B", "NPY", "PD", "RUF"]

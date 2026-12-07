@@ -6,7 +6,7 @@ from pathlib import Path
 import numpy as np
 import pytest
 
-from pyirr import kripp_alpha
+from pyirr import kripp_alpha, read_data
 
 METHODS = ["nominal", "ordinal", "interval", "ratio"]
 AUDIT_FILE = Path(__file__).parent / "data" / "krippendorff_alpha_audit.json.gz"
@@ -88,3 +88,21 @@ def test_audit_corpus(case):
             assert math.isnan(value), method
         else:
             assert value == pytest.approx(reference, rel=1e-9, abs=1e-12), method
+
+
+# Exact alpha for irr's example datasets, from Tajima's replication package (outputs/posthoc.json, "real").
+IRR_DATASETS = [
+    ("diagnoses", "nominal", 0.43340982828202895),
+    ("anxiety", "ordinal", 0.22838694529232215),
+    ("anxiety", "interval", 0.1700986078886311),
+    ("video", "interval", 0.10887690044139284),
+    ("video", "ordinal", 0.1194629355687048),
+]
+
+
+@pytest.mark.parametrize(("name", "method", "exact"), IRR_DATASETS)
+def test_irr_example_datasets(name, method, exact):
+    ratings = read_data(name)
+    if name == "diagnoses":  # labels such as "4. Neurosis"; Tajima used the category numbers
+        ratings = ratings.apply(lambda column: column.str.split(".").str[0].astype(int))
+    assert kripp_alpha(ratings, method).value == pytest.approx(exact, rel=1e-9, abs=1e-12)
