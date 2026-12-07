@@ -1,7 +1,7 @@
 # Coefficients of Interrater Reliability and Agreement
 
 [![Tests](https://github.com/sophiedkk/pyirr/actions/workflows/python-app.yml/badge.svg)](https://github.com/sophiedkk/pyirr/actions)
-[![DOI](https://zenodo.org/badge/484431981.svg)](https://zenodo.org/badge/latestdoi/484431981)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.6499273.svg)](https://doi.org/10.5281/zenodo.6499273)
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://github.com/sophiedkk/pyirr/blob/main/LICENSE)
 
 Python implementation of the R package [irr](https://CRAN.R-project.org/package=irr), all credit goes to the original
