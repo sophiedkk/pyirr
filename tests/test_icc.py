@@ -1,7 +1,12 @@
+import json
+from pathlib import Path
+
 import numpy as np
 import pytest
 
 from pyirr import intraclass_correlation
+
+DATA = Path(__file__).parent / "data"
 
 
 def test_intraclass_correlation(anxiety):
@@ -57,3 +62,17 @@ def test_agreement_single_r0_matches_irr(anxiety):
     assert icc.pvalue == pytest.approx(0.745820884360429)
     assert icc.lower_bound == pytest.approx(-0.0389106260931603)
     assert icc.upper_bound == pytest.approx(0.493573945972123)
+
+
+def test_agreement_average_warns_on_inverted_interval():
+    # Dataset 9 of the irr comparison corpus; irr 0.85 returns the same inverted interval.
+    ratings = json.loads((DATA / "irr_comparison_corpus.json").read_text())["icc"][8]
+    with pytest.warns(RuntimeWarning, match=r"interval of ICC\(A,2\) is inverted"):
+        icc = intraclass_correlation(ratings, "twoway", "agreement", "average")
+    assert icc.lower_bound > icc.upper_bound
+
+
+def test_agreement_average_does_not_warn_on_valid_interval(anxiety):
+    # pytest turns warnings into errors, so any warning fails this test.
+    icc = intraclass_correlation(anxiety, "twoway", "agreement", "average")
+    assert icc.lower_bound < icc.upper_bound

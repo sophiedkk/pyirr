@@ -1,3 +1,4 @@
+import warnings
 from dataclasses import asdict, dataclass
 from typing import Any, Literal
 
@@ -193,5 +194,13 @@ def intraclass_correlation(
                 FU = f.ppf(1 - alpha / 2, v, ns - 1)
                 lbound = (ns * (MSr - FL * MSe)) / (FL * (MSc - MSe) + ns * MSr)
                 ubound = (ns * (FU * MSr - MSe)) / (MSc - MSe + ns * FU * MSr)
+                # NOTE: irr 0.85 also returns the inverted interval; we keep its values and only warn.
+                if lbound > ubound:
+                    warnings.warn(
+                        f"The confidence interval of {name} is inverted (lower bound {lbound:.3f} > upper bound "
+                        f"{ubound:.3f}). The McGraw and Wong (1996) procedure gives no usable interval for this data.",
+                        RuntimeWarning,
+                        stacklevel=2,
+                    )
 
     return ICC_result(ns, nr, model, mtype, name, coeff, r0, Fvalue, df1, df2, pvalue, conf_level, lbound, ubound)
