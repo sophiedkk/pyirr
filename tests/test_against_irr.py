@@ -34,6 +34,7 @@ KNOWN_DIFFERENCES = {
 anxiety, diagnoses, video, vision, nmm, gonio = (
     p.read_data(name) for name in ("anxiety", "diagnoses", "video", "vision", "nmm", "gonio")
 )
+photo = p.read_data("photo")
 median_split = (anxiety >= anxiety.median()).astype(int)
 rho_ties = [[1, 2, 1], [1, 1, 3], [2, 4, 2], [3, 3, 5], [4, 6, 4], [5, 5, 6]]
 rho_perfect_ties = [[1, 1, 1], [2, 2, 1], [3, 3, 4], [4, 4, 3], [5, 5, 6], [6, 6, 5]]
@@ -57,6 +58,8 @@ CASES: dict[str, Callable[[], Any]] = {
     "finn video twoway": lambda: p.finn(video, 6, model="twoway"),
     "iota anxiety": lambda: p.iota([anxiety]),
     "iota diagnoses": lambda: p.iota([diagnoses], "nominal"),
+    "iota photo": lambda: p.iota(photo),
+    "iota photo standardized": lambda: p.iota(photo, standardize=True),
     "kappa2 anxiety squared": lambda: p.kappa2(anxiety.iloc[:, :2], "squared"),
     "kappa2 anxiety equal": lambda: p.kappa2(anxiety.iloc[:, :2], "equal"),
     "kappa2 anxiety unweighted": lambda: p.kappa2(anxiety.iloc[:, :2], "unweighted"),

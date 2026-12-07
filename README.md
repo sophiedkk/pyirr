@@ -11,7 +11,7 @@ and others. This is a straight line-for-line port from the R-package, so it is n
 as an exercise to learn more about R. For documentation I highly recommend you head over to the R package page, they put
 in a lot of effort for the documentation!
 
-pyirr follows irr 0.85. On the 466 cases in `tests/test_against_irr.py` it gives the same results as irr, except
+pyirr follows irr 0.85. On the 468 cases in `tests/test_against_irr.py` it gives the same results as irr, except
 for `kripp_alpha` (see below). `scripts/compare_with_irr` recomputes the saved irr results.
 
 ## Differences from irr
@@ -26,13 +26,12 @@ for `kripp_alpha` (see below). `scripts/compare_with_irr` recomputes the saved i
 
 These differences were reported by Hiroyuki Tajima, who also published the test data in `tests/data`.
 
-Two smaller differences apply to all functions:
+One smaller difference applies to several functions: ratings that mix text and numbers raise `ValueError` in
+`kappa2`, `kappam_fleiss`, `kappam_light`, `bhapkar` and nominal `iota`. irr returns a value for such data. Convert
+the ratings to one type first, for example with `ratings.astype(str)`.
 
-- Ratings that mix text and numbers raise `ValueError` in `kappa2`, `kappam_fleiss`, `kappam_light`, `bhapkar` and
-  nominal `iota`. irr returns a value for such data. Convert the ratings to one type first, for example with
-  `ratings.astype(str)`.
-- `read_data("photo")` returns the example from irr's `iota` help page (Janson and Olsson, 2001) after
-  z-standardizing each variable. irr has no `photo` dataset; its help page uses the raw weights and heights.
+irr has no `photo` dataset. `read_data("photo")` returns the example from irr's `iota` help page: the weight and
+height ratings of Janson and Olsson (2001), Table 1.
 
 ## How to install
 

@@ -9,6 +9,7 @@ root <- args[1]
 corpus <- fromJSON(file.path(root, "tests/data/irr_comparison_corpus.json"), simplifyVector = TRUE)
 nmm <- as.matrix(read.csv(file.path(root, "src/pyirr/data/nmm.csv"), row.names = 1))
 gonio <- read.csv(file.path(root, "src/pyirr/data/gonio.csv"), row.names = 1)
+photo <- lapply(1:2, function(i) as.matrix(read.csv(file.path(root, sprintf("src/pyirr/data/photo_%d.csv", i)), row.names = 1)))
 data(anxiety, diagnoses, video, vision, package = "irr")
 
 fields <- function(r) {
@@ -18,7 +19,7 @@ fields <- function(r) {
     v <- r[[n]]
     if (is.numeric(v) && length(v) == 1) out[[n]] <- as.vector(v)
   }
-  if (!is.null(r$detail)) out$detail <- list(rows = rownames(r$detail), values = unclass(r$detail))
+  if (!is.null(r$detail) && !is.character(r$detail)) out$detail <- list(rows = rownames(r$detail), values = unclass(r$detail))
   if (is.list(r$value)) out$value <- lapply(r$value, function(x) as.list(x))
   if (!is.null(r$error)) out$error <- r$error
   out
@@ -56,6 +57,8 @@ for (d in c("anxiety", "video")) for (m in c("oneway", "twoway")) for (t in c("c
   }
 run("iota anxiety", iota(list(anxiety)))
 run("iota diagnoses", iota(list(diagnoses), "nominal"))
+run("iota photo", iota(photo))
+run("iota photo standardized", iota(photo, standardize = TRUE))
 run("kappa2 anxiety squared", kappa2(anxiety[, 1:2], "squared"))
 run("kappa2 anxiety equal", kappa2(anxiety[, 1:2], "equal"))
 run("kappa2 anxiety unweighted", kappa2(anxiety[, 1:2], "unweighted"))

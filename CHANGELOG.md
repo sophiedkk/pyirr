@@ -9,7 +9,7 @@ All notable changes to this project are documented in this file. The format foll
 
 - Type hints for all public functions and `IRR_result`, and a `py.typed` marker so type checkers and editors use
   them.
-- A test that compares pyirr with saved results of R's irr 0.85 on 466 cases, and a script to recompute those
+- A test that compares pyirr with saved results of R's irr 0.85 on 468 cases, and a script to recompute those
   results with another irr release. Four `kripp_alpha` cases differ on purpose and are marked as such.
 - Tests against every dataset of Hiroyuki Tajima's audit that pyirr covers: the exact reference values for
   `kappa2`, `kappam_fleiss`, `intraclass_correlation` and `kripp_alpha` (7,577 datasets), the audit's metamorphic
@@ -57,9 +57,13 @@ All notable changes to this project are documented in this file. The format foll
   (`scale_data`) or `kripp_alpha` (`method`) raises `ValueError` naming the allowed values. Before, most of
   these raised `UnboundLocalError`.
 - Ratings that mix text and numbers raise `ValueError` with a hint in `kappa2`, `kappam_fleiss`, `kappam_light`,
-  `bhapkar` and nominal `iota`, where they raised an unclear `TypeError`.
+  `bhapkar` and nominal `iota`, where they raised an unclear `TypeError`. This differs from irr 0.85, which
+  returns a value for such data.
 - Coefficients, test statistics and p-values are Python `float` values, where some functions returned NumPy
   scalars or 0-d arrays. The numbers are unchanged.
+- The `photo` sample data ships as two CSV files instead of a pickle, so loading it no longer unpickles a file.
+- `read_data("photo")` returns the raw weight and height ratings from irr's `iota` example (Janson and Olsson,
+  2001), where it returned z-standardized values. `iota` on this data now gives irr's example results.
 - pyirr requires Python 3.11 or later.
 - The package metadata declares the license as GPL-3.0-or-later. The license text is unchanged.
 

@@ -229,6 +229,16 @@
       "subjects": 30,
       "raters": 6
     },
+    "iota photo": {
+      "value": 0.755014909189482,
+      "subjects": 5,
+      "raters": 3
+    },
+    "iota photo standardized": {
+      "value": 0.744825656541478,
+      "subjects": 5,
+      "raters": 3
+    },
     "kappa2 anxiety squared": {
       "value": 0.29676511954993,
       "statistic": 1.34049877333002,
