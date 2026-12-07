@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "pyirr"
-version = "0.85.0.1"
+version = "0.85.1"
 description = "Python implementation of the R package irr: coefficients of interrater reliability and agreement"
 readme = "README.md"
 license = "GPL-3.0-or-later"
@@ -30,6 +30,7 @@ dependencies = [
 
 [project.urls]
 Homepage = "https://github.com/sophiedkk/pyirr"
+Source = "https://github.com/sophiedkk/pyirr"
 Issues = "https://github.com/sophiedkk/pyirr/issues"
 Changelog = "https://github.com/sophiedkk/pyirr/blob/main/CHANGELOG.md"
 

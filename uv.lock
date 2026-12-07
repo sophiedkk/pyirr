@@ -408,7 +408,7 @@ wheels = [
 
 [[package]]
 name = "pyirr"
-version = "0.85.0.1"
+version = "0.85.1"
 source = { editable = "." }
 dependencies = [
     { name = "numpy", version = "2.4.6", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.12'" },
