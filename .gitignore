@@ -56,3 +56,8 @@ Thumbs.db
 /build/
 /dist/
 /pyirr.egg-info/
+
+# Python #
+##########
+__pycache__/
+.venv/
