@@ -140,7 +140,7 @@ def rel_inter_intra(ratings, nraters, rho_inter=0.6, rho_intra=0.8, conf_level=0
     F_intra_part = (1 - rho_intra) * MSS / ((1 + (mm - 1) * rho_intra) * sighat2e_part * tt)
     F_intra_part_p = 1 - f.cdf(F_intra_part, nn - 1, nn * (mm - 1))
 
-    F3 = 1 - f.ppf(1 - alpha, nn - 1, nn * (mm - 1))
+    F3 = f.ppf(1 - alpha, nn - 1, nn * (mm - 1))
 
     low_intra = (MSS / tt - F3 * MSE) / (MSS / tt + F3 * (mm - 1) * MSE)
     low_intra = min(low_intra, 1)
@@ -148,7 +148,7 @@ def rel_inter_intra(ratings, nraters, rho_inter=0.6, rho_intra=0.8, conf_level=0
     F4 = f.ppf(1 - alpha, nn - 1, nn * (mm - 1))
     low_intra_part = (MSS / tt - F4 * MSEpart) / (MSS / tt + F4 * (mm - 1) * MSEpart)
 
-    low_intra_part = np.clip(low_intra_part, 1, None)
+    low_intra_part = np.minimum(low_intra_part, 1)
 
     SEMintra = np.sqrt(MSE)
     SEMintra_part = np.sqrt(MSEpart)

@@ -56,7 +56,7 @@ Raters = 3
 ICC(A,1) = 0.20
 
 F-Test, H0: r0 = 0 ; H1 : r0 > 0
-F(19.00,39.75) = 1.83, p = 0.0543
+F(19.00,38.00) = 1.83, p = 0.0562
 
 95%-Confidence Interval for ICC Population Values:
 -0.039 < ICC < 0.494

@@ -111,17 +111,20 @@ def intraclass_correlation(ratings, model="oneway", mtype="consistency", unit="s
                 # Shrout & Fleiss (1979), ICC(2,1)
                 name = "ICC(A,1)"
                 coeff = (MSr - MSe) / (MSr + (nr - 1) * MSe + (nr / ns) * (MSc - MSe))
+                # NOTE: irr 0.85 takes the test's degrees of freedom from r0, as for ICC(A,k); irr 0.84.1 took them
+                # from the estimated ICC.
                 a = (nr * r0) / (ns * (1 - r0))
                 b = 1 + (nr * r0 * (ns - 1)) / (ns * (1 - r0))
-                Fvalue = MSr / (a * MSc + b * MSe)
-                a = (nr * coeff) / (ns * (1 - coeff))
-                b = 1 + (nr * coeff * (ns - 1)) / (ns * (1 - coeff))
                 v = (a * MSc + b * MSe) ** 2 / ((a * MSc) ** 2 / (nr - 1) + (b * MSe) ** 2 / ((ns - 1) * (nr - 1)))
+                Fvalue = MSr / (a * MSc + b * MSe)
                 df1 = ns - 1
                 df2 = v
                 pvalue = 1 - f.cdf(Fvalue, df1, df2)
 
                 # confidence interval (McGraw & Wong, 1996)
+                a = (nr * coeff) / (ns * (1 - coeff))
+                b = 1 + (nr * coeff * (ns - 1)) / (ns * (1 - coeff))
+                v = (a * MSc + b * MSe) ** 2 / ((a * MSc) ** 2 / (nr - 1) + (b * MSe) ** 2 / ((ns - 1) * (nr - 1)))
                 FL = f.ppf(1 - alpha / 2, ns - 1, v)
                 FU = f.ppf(1 - alpha / 2, v, ns - 1)
                 lbound = (ns * (MSr - FL * MSe)) / (FL * (nr * MSc + (nr * ns - nr - ns) * MSe) + ns * MSr)
@@ -168,6 +171,9 @@ def intraclass_correlation(ratings, model="oneway", mtype="consistency", unit="s
                 pvalue = 1 - f.cdf(Fvalue, df1, df2)
 
                 # confidence interval (McGraw & Wong, 1996)
+                a = (nr * coeff) / (ns * (1 - coeff))
+                b = 1 + (nr * coeff * (ns - 1)) / (ns * (1 - coeff))
+                v = (a * MSc + b * MSe) ** 2 / ((a * MSc) ** 2 / (nr - 1) + (b * MSe) ** 2 / ((ns - 1) * (nr - 1)))
                 FL = f.ppf(1 - alpha / 2, ns - 1, v)
                 FU = f.ppf(1 - alpha / 2, v, ns - 1)
                 lbound = (ns * (MSr - FL * MSe)) / (FL * (MSc - MSe) + ns * MSr)
