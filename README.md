@@ -11,6 +11,18 @@ and others. This is a straight line-for-line port from the R-package, so it is n
 as an exercise to learn more about R. For documentation I highly recommend you head over to the R package page, they put
 in a lot of effort for the documentation!
 
+## Differences from irr
+
+`kripp_alpha` differs from irr in two places:
+
+- With complete data and three or more raters, irr weights each pair of ratings in a unit 1 instead of 1/(m - 1),
+  where m is the number of ratings in the unit. pyirr uses 1/(m - 1), as Krippendorff (2011) [2] does, so its values
+  differ from irr for that kind of data.
+- When the pairable ratings show no variation, the expected disagreement is 0 and alpha = 1 - Do/De has no value.
+  irr returns 1 for a single category; pyirr returns NaN.
+
+These differences were reported by Hiroyuki Tajima, who also published the test data in `tests/data`.
+
 ## How to install
 
 The package is available on the Python Package Index (PyPI). To install it you can run:
@@ -86,3 +98,4 @@ Subjects = 30
 
 1. Gamer, M., Lemon, J., Gamer, M.M., Robinson, A. and Kendall's, W., 2012. Package 'irr'. Various coefficients of
    interrater reliability and agreement, 22.
+2. Krippendorff, K., 2011. Computing Krippendorff's alpha-reliability. <https://repository.upenn.edu/asc_papers/43>

@@ -17,6 +17,7 @@
 *.7z
 *.dmg
 *.gz
+!tests/data/*.json.gz
 *.iso
 *.jar
 *.rar

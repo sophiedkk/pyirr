@@ -7,11 +7,22 @@ All notable changes to this project are documented in this file. The format foll
 
 ### Fixed
 
+- `kripp_alpha` weights each pair of ratings in a unit 1/(m - 1), as Krippendorff (2011) defines it. With complete
+  data and three or more raters it used weight 1, inherited from R's irr, and returned wrong values. Results for
+  such data now differ from irr.
+- `kripp_alpha` gave wrong values with two or three categories and raised `IndexError` with six or more.
+- `kripp_alpha` could pair cells with the wrong squared differences for ordinal, interval and ratio data, depending
+  on the NumPy version and CPU.
 - `import pyirr` failed with setuptools 81 and later, which no longer ship `pkg_resources`.
 - `N2_cohen_kappa` failed with PuLP 4. It now uses SciPy's linear programming solver and no longer needs PuLP.
 - `rel_inter_intra` failed with pandas 3.
 
 ### Changed
 
+- `kripp_alpha` returns NaN when alpha has no value (no variation in the pairable ratings), where it returned 1
+  for a single category. An unknown `method` raises `ValueError`.
 - `N2_cohen_kappa` raises `ValueError` when no agreement table matches the marginals and kappa.
 - pyirr requires Python 3.11 or later.
+
+Thanks to Hiroyuki Tajima for reporting the `kripp_alpha` errors and publishing the test data
+(<https://doi.org/10.5281/zenodo.24909450>).
