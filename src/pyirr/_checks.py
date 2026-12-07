@@ -1,6 +1,7 @@
 from collections.abc import Collection
 
 import numpy as np
+from numpy.typing import ArrayLike
 
 
 def check_choice(name: str, value: object, allowed: Collection[str]) -> None:
@@ -9,7 +10,7 @@ def check_choice(name: str, value: object, allowed: Collection[str]) -> None:
         raise ValueError(f"{name} must be one of {', '.join(map(repr, allowed))}, got {value!r}")
 
 
-def categories(ratings) -> np.ndarray:
+def categories(ratings: ArrayLike) -> np.ndarray:
     """The sorted distinct ratings, with a clear error when text and numbers are mixed."""
     try:
         return np.unique(ratings)

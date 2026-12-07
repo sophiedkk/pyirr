@@ -2,10 +2,11 @@ import numpy as np
 import pandas as pd
 from scipy.stats import chi2
 
+from ._types import Ratings
 from .IRR_result import IRR_result
 
 
-def kendall(ratings, correct=False):
+def kendall(ratings: Ratings, correct: bool = False) -> IRR_result:
     """Computes Kendall's coefficient of concordance as an index of interrater reliability of ordinal data. The
     coefficient could be corrected for ties within raters.
 
@@ -46,9 +47,10 @@ def kendall(ratings, correct=False):
 
         coeff = 12 * np.cov(np.sum(ratings_rank, axis=1)) * (ns - 1) / (nr**2 * (ns**3 - ns))
 
+    coeff = float(coeff)
     Xvalue = nr * (ns - 1) * coeff
     df1 = ns - 1
-    pvalue = 1 - chi2.cdf(Xvalue, df1)
+    pvalue = float(1 - chi2.cdf(Xvalue, df1))
 
     method = "Kendall's coefficient of concordance"
     name = "Wt" if correct else "W"

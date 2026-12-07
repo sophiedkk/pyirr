@@ -2,10 +2,11 @@ import numpy as np
 import pandas as pd
 from scipy.stats import chi2
 
+from ._types import Ratings
 from .IRR_result import IRR_result
 
 
-def stuart_maxwell_mh(ratings):
+def stuart_maxwell_mh(ratings: Ratings) -> IRR_result:
     """Calculates the Stuart-Maxwell coefficient of concordance for two raters.
 
     Parameters
@@ -46,9 +47,9 @@ def stuart_maxwell_mh(ratings):
             else:
                 smS[i, j] = -(smx[i, j] + smx[j, i])
 
-    smstat = smd.T @ np.linalg.inv(smS) @ smd
+    smstat = float(smd.T @ np.linalg.inv(smS) @ smd)
 
-    p = 1 - chi2.cdf(smstat, k_minus1)
+    p = float(1 - chi2.cdf(smstat, k_minus1))
 
     return IRR_result(
         "Stuart-Maxwell marginal homogeneity", int(np.sum(smx)), 2, "Chisq", smstat, smstat, f"Chisq({k_minus1})", p

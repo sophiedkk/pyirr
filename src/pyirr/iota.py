@@ -1,16 +1,15 @@
-from copy import deepcopy
 from typing import Literal
 
 import numpy as np
 import pandas as pd
-from numpy.typing import ArrayLike
 
 from ._checks import categories, check_choice
+from ._types import Ratings
 from .IRR_result import IRR_result
 
 
 def iota(
-    ratings: list[ArrayLike], scale_data: Literal["quantitative", "nominal"] = "quantitative", standardize: bool = False
+    ratings: list[Ratings], scale_data: Literal["quantitative", "nominal"] = "quantitative", standardize: bool = False
 ) -> IRR_result:
     """Computes iota as an index of interrater agreement of quantitative or nominal multivariate observations.
 
@@ -31,35 +30,32 @@ def iota(
     """
     check_choice("scale_data", scale_data, ("quantitative", "nominal"))
 
-    ratings = deepcopy(ratings)
     detail = None
-    for i, rating in enumerate(ratings):
-        rating = pd.DataFrame(rating)
-        ratings[i] = rating.dropna()
+    frames = [pd.DataFrame(rating).dropna() for rating in ratings]
 
-    ns = ratings[0].shape[0]
-    nr = ratings[0].shape[1]
+    ns = frames[0].shape[0]
+    nr = frames[0].shape[1]
 
-    nvar = len(ratings)  # number of variables
+    nvar = len(frames)  # number of variables
 
     if scale_data == "quantitative":
         if standardize:
-            for i, rating in enumerate(ratings):
+            for i, rating in enumerate(frames):
                 x = np.ravel(rating)
-                ratings[i] = (rating - x.mean()) / x.std()
+                frames[i] = (rating - x.mean()) / x.std()
             detail = "Variables have been z-standardized before the computation"
-        ratinglist = [np.array(rating) for rating in ratings]  # Take original as new rating-structure
+        ratinglist = [np.array(rating) for rating in frames]  # Take original as new rating-structure
     else:  # nominal
         ratinglist = []
         dummyn = 0
-        for i, rating in enumerate(ratings):
+        for rating in frames:
             # How many levels were used?
             levels = categories(rating)
 
             for level in levels:
                 # Build new rating-structure
                 ratinglist.append(np.zeros((ns, nr)))
-                ratinglist[dummyn][ratings[i] == level] = 1 / np.sqrt(2)
+                ratinglist[dummyn][(rating == level).to_numpy()] = 1 / np.sqrt(2)
                 dummyn += 1
 
     # Compute coefficient
@@ -75,4 +71,4 @@ def iota(
 
     coeff = 1 - (nr * doSS) / deSS
 
-    return IRR_result(f"iota for {scale_data} ({nvar} variable(s))", ns, nr, "iota", coeff, detail=detail)
+    return IRR_result(f"iota for {scale_data} ({nvar} variable(s))", ns, nr, "iota", float(coeff), detail=detail)

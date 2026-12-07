@@ -3,7 +3,15 @@ from math import ceil
 from scipy.stats import norm
 
 
-def N_cohen_kappa(rate1, rate2, k1, k0, alpha=0.05, power=0.8, twosided=False):
+def N_cohen_kappa(
+    rate1: float,
+    rate2: float,
+    k1: float,
+    k0: float,
+    alpha: float = 0.05,
+    power: float = 0.8,
+    twosided: bool = False,
+) -> int:
     """Sample Size Calculation for Cohen's Kappa Statistic.
 
     Parameters

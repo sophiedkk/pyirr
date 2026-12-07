@@ -7,11 +7,12 @@ from pandas.api.types import is_numeric_dtype
 from scipy.stats import norm
 
 from ._checks import categories, check_choice
+from ._types import Ratings
 from .IRR_result import IRR_result
 
 
 def kappa2(
-    ratings: ArrayLike, weight: Literal["unweighted", "equal", "squared"] | ArrayLike, sort_levels: bool = False
+    ratings: Ratings, weight: Literal["unweighted", "equal", "squared"] | ArrayLike, sort_levels: bool = False
 ) -> IRR_result:
     """Cohen's Kappa and weighted Kappa for two raters
 
@@ -58,12 +59,13 @@ def kappa2(
     nc = ttab.shape[1]
 
     if not isinstance(weight, str):
-        w = 1 - (np.asarray(weight) - min(weight)) / (max(weight) - min(weight))
+        weights = np.asarray(weight, dtype=float)
+        w = 1 - (weights - weights.min()) / (weights.max() - weights.min())
     elif weight == "equal":
         w = np.arange((nc - 1), -1, -1) / (nc - 1)
     elif weight == "squared":
         w = 1 - np.arange(0, nc, 1) ** 2 / (nc - 1) ** 2
-    elif weight == "unweighted":
+    else:  # unweighted
         w = np.zeros(nc)
         w[0] = 1
 
@@ -96,7 +98,7 @@ def kappa2(
     SE_kappa = np.sqrt(var_kappa)
     u = value / SE_kappa
 
-    pvalue = 2 * (1 - norm.cdf(abs(u)))
+    pvalue = float(2 * (1 - norm.cdf(abs(u))))
 
     # return kappa2_result(ns, nr, value, u, p_value, weight)
     method = f"Cohen's Kappa for 2 Raters (Weights: {weight})"

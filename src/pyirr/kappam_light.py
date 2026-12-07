@@ -4,11 +4,12 @@ from scipy.special import comb
 from scipy.stats import norm
 
 from ._checks import categories
+from ._types import Ratings
 from .IRR_result import IRR_result
 from .kappa2 import kappa2
 
 
-def kappam_light(ratings):
+def kappam_light(ratings: Ratings) -> IRR_result:
     """Computes Light's Kappa as an index of interrater agreement between m raters on categorical data.
 
     Parameters
@@ -59,8 +60,8 @@ def kappam_light(ratings):
     varkappa = chanceP / (ns * (1 - chanceP))
 
     SEkappa = np.sqrt(varkappa)
-    u = value / SEkappa
-    pvalue = 2 * (1 - norm.cdf(np.abs(u)))
+    u = float(value / SEkappa)
+    pvalue = float(2 * (1 - norm.cdf(np.abs(u))))
 
     method = "Light's Kappa for m Raters"
     return IRR_result(method, ns, nr, "Kappa", value, u, "z", pvalue)

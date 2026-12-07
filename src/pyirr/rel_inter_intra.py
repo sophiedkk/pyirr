@@ -6,10 +6,13 @@ import statsmodels.api as sm
 from scipy.stats import f
 from statsmodels.formula.api import ols
 
+from ._types import Ratings
 from .IRR_result import IRR_result
 
 
-def rel_inter_intra(ratings, nraters, rho_inter=0.6, rho_intra=0.8, conf_level=0.95):
+def rel_inter_intra(
+    ratings: Ratings, nraters: int, rho_inter: float = 0.6, rho_intra: float = 0.8, conf_level: float = 0.95
+) -> IRR_result:
     """Calculates inter- and intra-rater reliability coefficients.
 
     Parameters

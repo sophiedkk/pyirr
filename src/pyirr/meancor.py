@@ -1,11 +1,14 @@
+from typing import Any
+
 import numpy as np
 from scipy.stats import norm
 
 from ._correlation import r_cor
+from ._types import Ratings
 from .IRR_result import IRR_result
 
 
-def meancor(ratings, fisher=True):
+def meancor(ratings: Ratings, fisher: bool = True) -> IRR_result:
     """Computes the mean of bivariate Pearson's product moment correlations between raters as an index of the interrater
     reliability of quantitative data.
 
@@ -48,21 +51,22 @@ def meancor(ratings, fisher=True):
         coeff = (np.exp(2 * mrz) - 1) / (np.exp(2 * mrz) + 1)
         SE = np.sqrt(1 / (ns - 3))
 
-        u = coeff / SE
-        pvalue = 2 * (1 - norm.cdf(np.abs(u)))
+        u = float(coeff / SE)
+        pvalue = float(2 * (1 - norm.cdf(np.abs(u))))
+        fisher_test: dict[str, Any] = {"statistic": u, "stat_name": "z", "pvalue": pvalue}
 
     else:
         coeff = np.mean(r)
+        fisher_test = {}
 
-    result = {
+    result: dict[str, Any] = {
         "method": "Mean of bivariate correlations R",
         "subjects": ns,
         "raters": nr,
         "irr_name": "R",
-        "value": coeff,
+        "value": float(coeff),
+        **fisher_test,
     }
-    if fisher:
-        result = {**result, "statistic": u, "stat_name": "z", "pvalue": pvalue}
     if delr > 0:
         error = "perfect correlation was" if delr == 1 else "perfect correlations were"
         result["error"] = f"{delr} {error} dropped before averaging"

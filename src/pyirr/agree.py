@@ -1,10 +1,11 @@
 import numpy as np
 import pandas as pd
 
+from ._types import Ratings
 from .IRR_result import IRR_result
 
 
-def agree(ratings, tolerance=0, numeric=True):
+def agree(ratings: Ratings, tolerance: float = 0, numeric: bool = True) -> IRR_result:
     """Calculate the percentage agreement among raters
 
     Parameters

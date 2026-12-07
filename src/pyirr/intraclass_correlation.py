@@ -1,11 +1,11 @@
 from dataclasses import asdict, dataclass
-from typing import Literal
+from typing import Any, Literal
 
 import numpy as np
-from numpy.typing import ArrayLike
 from scipy.stats import f
 
 from ._checks import check_choice
+from ._types import Ratings
 
 
 @dataclass
@@ -25,10 +25,10 @@ class ICC_result:
     lower_bound: float
     upper_bound: float
 
-    def to_dict(self):
+    def to_dict(self) -> dict[str, Any]:
         return asdict(self)
 
-    def __repr__(self):
+    def __repr__(self) -> str:
         model_string = "=" * 50 + "\n" + "Intraclass Correlation Results".center(50, " ") + "\n" + "=" * 50 + "\n"
         model_string += f"Model: {self.model}\nType: {self.mtype}\n\n"
         model_string += f"Subjects = {self.subjects}\nRaters = {self.raters}\n{self.name} = {self.value:.2f}\n\n"
@@ -41,7 +41,7 @@ class ICC_result:
 
 
 def intraclass_correlation(
-    ratings: ArrayLike,
+    ratings: Ratings,
     model: Literal["oneway", "twoway"] = "oneway",
     mtype: Literal["consistency", "agreement"] = "consistency",
     unit: Literal["single", "average"] = "single",
@@ -96,7 +96,7 @@ def intraclass_correlation(
             Fvalue = MSr / MSw * ((1 - r0) / (1 + (nr - 1) * r0))
             df1 = ns - 1
             df2 = ns * (nr - 1)
-            pvalue = 1 - f.cdf(Fvalue, df1, df2)
+            pvalue = float(1 - f.cdf(Fvalue, df1, df2))
 
             # confindence interval
             FL = (MSr / MSw) / f.ppf(1 - alpha / 2, ns - 1, ns * (nr - 1))
@@ -113,7 +113,7 @@ def intraclass_correlation(
                 Fvalue = MSr / MSe * ((1 - r0) / (1 + (nr - 1) * r0))
                 df1 = ns - 1
                 df2 = (ns - 1) * (nr - 1)
-                pvalue = 1 - f.cdf(Fvalue, df1, df2)
+                pvalue = float(1 - f.cdf(Fvalue, df1, df2))
 
                 # confindence interval
                 FL = (MSr / MSe) / f.ppf(1 - alpha / 2, ns - 1, (ns - 1) * (nr - 1))
@@ -134,7 +134,7 @@ def intraclass_correlation(
                 Fvalue = MSr / (a * MSc + b * MSe)
                 df1 = ns - 1
                 df2 = v
-                pvalue = 1 - f.cdf(Fvalue, df1, df2)
+                pvalue = float(1 - f.cdf(Fvalue, df1, df2))
 
                 # confidence interval (McGraw & Wong, 1996)
                 a = (nr * coeff) / (ns * (1 - coeff))
@@ -152,7 +152,7 @@ def intraclass_correlation(
             Fvalue = MSr / MSw * (1 - r0)
             df1 = ns - 1
             df2 = ns * (nr - 1)
-            pvalue = 1 - f.cdf(Fvalue, df1, df2)
+            pvalue = float(1 - f.cdf(Fvalue, df1, df2))
 
             # confidence interval
             FL = (MSr / MSw) / f.ppf(1 - alpha / 2, ns - 1, ns * (nr - 1))
@@ -167,7 +167,7 @@ def intraclass_correlation(
                 Fvalue = MSr / MSe * (1 - r0)
                 df1 = ns - 1
                 df2 = (ns - 1) * (nr - 1)
-                pvalue = 1 - f.cdf(Fvalue, df1, df2)
+                pvalue = float(1 - f.cdf(Fvalue, df1, df2))
 
                 # confidence interval
                 FL = (MSr / MSe) / f.ppf(1 - alpha / 2, ns - 1, (ns - 1) * (nr - 1))
@@ -183,7 +183,7 @@ def intraclass_correlation(
                 Fvalue = MSr / (a * MSc + b * MSe)
                 df1 = ns - 1
                 df2 = v
-                pvalue = 1 - f.cdf(Fvalue, df1, df2)
+                pvalue = float(1 - f.cdf(Fvalue, df1, df2))
 
                 # confidence interval (McGraw & Wong, 1996)
                 a = (nr * coeff) / (ns * (1 - coeff))

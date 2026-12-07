@@ -3,10 +3,11 @@ import pandas as pd
 from scipy.stats import chi2
 
 from ._checks import categories
+from ._types import Ratings
 from .IRR_result import IRR_result
 
 
-def bhapkar(ratings):
+def bhapkar(ratings: Ratings) -> IRR_result:
     """Calculate the percentage agreement among raters
 
     Parameters
@@ -65,7 +66,7 @@ def bhapkar(ratings):
     # test statistics
     x_value = np.sum(chimat)
     df1 = len(ttab) - 1
-    pvalue = 1 - chi2.cdf(x_value, df1)
+    pvalue = float(1 - chi2.cdf(x_value, df1))
 
     method = "Bhapkar marginal homogeneity"
     stat_name = f"Chisq({df1})"

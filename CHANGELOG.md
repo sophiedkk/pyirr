@@ -7,7 +7,8 @@ All notable changes to this project are documented in this file. The format foll
 
 ### Added
 
-- Type hints for the option arguments, and a `py.typed` marker so type checkers and editors use them.
+- Type hints for all public functions and `IRR_result`, and a `py.typed` marker so type checkers and editors use
+  them.
 
 ### Fixed
 
@@ -51,6 +52,8 @@ All notable changes to this project are documented in this file. The format foll
   these raised `UnboundLocalError`.
 - Ratings that mix text and numbers raise `ValueError` with a hint in `kappa2`, `kappam_fleiss`, `kappam_light`,
   `bhapkar` and nominal `iota`, where they raised an unclear `TypeError`.
+- Coefficients, test statistics and p-values are Python `float` values, where some functions returned NumPy
+  scalars or 0-d arrays. The numbers are unchanged.
 - pyirr requires Python 3.11 or later.
 - The package metadata declares the license as GPL-3.0-or-later. The license text is unchanged.
 

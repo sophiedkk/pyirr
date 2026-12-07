@@ -1,12 +1,15 @@
+from typing import Any
+
 import numpy as np
 import pandas as pd
 from scipy.stats import norm
 
 from ._checks import categories
+from ._types import Ratings
 from .IRR_result import IRR_result
 
 
-def kappam_fleiss(ratings, exact=False, detail=False):
+def kappam_fleiss(ratings: Ratings, exact: bool = False, detail: bool = False) -> IRR_result:
     """Computes Fleiss' Kappa as an index of interrater agreement between m raters on categorical data. Additionally,
     category-wise Kappas could be computed.
 
@@ -49,7 +52,8 @@ def kappam_fleiss(ratings, exact=False, detail=False):
         method = "Fleiss` Kappa for m Raters"
         chanceP = np.sum(np.sum(ttab, axis=0) ** 2) / (ns * nr) ** 2
 
-    value = (agreeP - chanceP) / (1 - chanceP)
+    value = float((agreeP - chanceP) / (1 - chanceP))
+    rval: dict[str, Any] = {"method": method, "subjects": ns, "raters": nr, "irr_name": "Kappa", "value": value}
 
     if not exact:
         pj = np.sum(ttab, axis=0) / (ns * nr)
@@ -58,8 +62,9 @@ def kappam_fleiss(ratings, exact=False, detail=False):
         varkappa = (2 / (sum(pj * qj) ** 2 * (ns * nr * (nr - 1)))) * (sum(pj * qj) ** 2 - sum(pj * qj * (qj - pj)))
         SEkappa = np.sqrt(varkappa)
 
-        u = value / SEkappa
-        pvalue = 2 * (1 - norm.cdf(np.abs(u)))
+        u = float(value / SEkappa)
+        pvalue = float(2 * (1 - norm.cdf(np.abs(u))))
+        rval.update(stat_name="z", statistic=u, pvalue=pvalue)
 
         if detail:
             pj = np.sum(ttab, axis=0) / (ns * nr)
@@ -74,14 +79,6 @@ def kappam_fleiss(ratings, exact=False, detail=False):
             p_valueK = 2 * (1 - norm.cdf(np.abs(uK)))
 
             tableK = pd.DataFrame([kappaK, uK, p_valueK], columns=lev, index=["Kappa", "z", "p.value"])
-            tableK = tableK.round(3).T
-
-    rval = {"method": method, "subjects": ns, "raters": nr, "irr_name": "Kappa", "value": value}
-
-    if not exact:
-        if detail:
-            rval = {**rval, "detail": tableK}
-
-        rval = {**rval, "stat_name": "z", "statistic": u, "pvalue": pvalue}
+            rval["detail"] = tableK.round(3).T
 
     return IRR_result(**rval)

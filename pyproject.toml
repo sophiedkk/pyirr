@@ -44,6 +44,10 @@ testpaths = ["tests"]
 addopts = ["--import-mode=importlib", "-ra"]
 filterwarnings = ["error"]
 
+[tool.basedpyright]
+include = ["src"]
+typeCheckingMode = "standard"
+
 [tool.ruff]
 line-length = 120
 extend-exclude = ["irr_audit_deposit"]

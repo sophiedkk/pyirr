@@ -1,9 +1,10 @@
 import numpy as np
 
+from ._types import Ratings
 from .IRR_result import IRR_result
 
 
-def robinson(ratings):
+def robinson(ratings: Ratings) -> IRR_result:
     """Computes Robinson's A as an index of the interrater reliability of quantitative data.
 
     Parameters

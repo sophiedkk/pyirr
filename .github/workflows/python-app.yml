@@ -18,6 +18,13 @@ jobs:
       - run: uvx ruff check
       - run: uvx ruff format --check
 
+  typecheck:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10
+      - run: uv run --with basedpyright basedpyright
+
   test:
     runs-on: ubuntu-latest
     strategy:

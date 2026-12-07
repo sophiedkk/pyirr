@@ -1,9 +1,10 @@
 import numpy as np
 
+from ._types import Ratings
 from .IRR_result import IRR_result
 
 
-def maxwell(ratings):
+def maxwell(ratings: Ratings) -> IRR_result:
     """Calculate Maxwell's RE
 
     Parameters

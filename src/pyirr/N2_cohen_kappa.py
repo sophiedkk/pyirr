@@ -1,11 +1,12 @@
 import warnings
 
 import numpy as np
+from numpy.typing import ArrayLike
 from scipy.optimize import linprog
 from scipy.stats import norm
 
 
-def max_tau(Marg, Kp):
+def max_tau(Marg: np.ndarray, Kp: float) -> float:
     Kappa = Kp
     Mrg = Marg
     Dim = len(Mrg)
@@ -45,7 +46,9 @@ def max_tau(Marg, Kp):
     return Tau
 
 
-def N2_cohen_kappa(mrg, k1, k0, alpha=0.05, power=0.8, twosided=False):
+def N2_cohen_kappa(
+    mrg: ArrayLike, k1: float, k0: float, alpha: float = 0.05, power: float = 0.8, twosided: bool = False
+) -> int:
     """Sample Size Calculation for Cohen's Kappa Statistic with more than one category
 
     Parameters
@@ -79,7 +82,7 @@ def N2_cohen_kappa(mrg, k1, k0, alpha=0.05, power=0.8, twosided=False):
         raise Exception("Invalid Value for Kappa under H1")
     if not np.abs(k1 - k0) > 0:
         raise Exception("Kappa under H0 must be different from H1")
-    twosided = 2 if twosided else 1
+    sides = 2 if twosided else 1
     if len(mrg) > 10:
         raise Exception("Valid only up to 10 categories")
     if len(mrg) <= 1:
@@ -95,7 +98,7 @@ def N2_cohen_kappa(mrg, k1, k0, alpha=0.05, power=0.8, twosided=False):
 
     tau_null = max_tau(mrg, k0)
     tau_alt = max_tau(mrg, k1)
-    z_alpha = norm.ppf(1 - alpha / twosided)
+    z_alpha = norm.ppf(1 - alpha / sides)
     z_beta = norm.ppf(power)
     raw_n = (((z_alpha * tau_null) + (z_beta * tau_alt)) / (k0 - k1)) ** 2
     n = np.ceil(raw_n)

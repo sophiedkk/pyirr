@@ -9,16 +9,16 @@ class IRR_result:
     raters: int
     irr_name: str
     value: float
-    statistic: float = None
-    stat_name: str = None
-    pvalue: float = None
+    statistic: float | None = None
+    stat_name: str | None = None
+    pvalue: float | None = None
     detail: Any = None
-    error: str = None
+    error: str | None = None
 
-    def to_dict(self):
+    def to_dict(self) -> dict[str, Any]:
         return asdict(self)
 
-    def __repr__(self):
+    def __repr__(self) -> str:
         model_string = "=" * 50 + "\n"
         model_string += f"{self.method}".center(50, " ") + "\n"
         model_string += "=" * 50 + "\n"

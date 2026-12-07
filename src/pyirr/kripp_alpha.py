@@ -4,12 +4,13 @@ import numpy as np
 from numpy.typing import ArrayLike
 
 from ._checks import check_choice
+from ._types import Ratings
 from .IRR_result import IRR_result
 
 METHODS = ("nominal", "ordinal", "interval", "ratio")
 
 
-def coincidence_matrix(array):
+def coincidence_matrix(array: ArrayLike) -> tuple[np.ndarray, float, np.ndarray]:
     """Coincidence matrix of a rater x unit array, with NaN for a missing rating.
 
     Returns the matrix, the number of pairable values and the sorted values (levels).
@@ -32,7 +33,7 @@ def coincidence_matrix(array):
     return cm, cm.sum(), levx
 
 
-def _squared_difference(method, c, k, nc, levx):
+def _squared_difference(method: str, c: int, k: int, nc: np.ndarray, levx: np.ndarray) -> float:
     if method == "nominal":
         return 1.0
     if method == "ordinal":
@@ -42,9 +43,7 @@ def _squared_difference(method, c, k, nc, levx):
     return ((levx[c] - levx[k]) / (levx[c] + levx[k])) ** 2  # ratio
 
 
-def kripp_alpha(
-    ratings: ArrayLike, method: Literal["nominal", "ordinal", "interval", "ratio"] = "nominal"
-) -> IRR_result:
+def kripp_alpha(ratings: Ratings, method: Literal["nominal", "ordinal", "interval", "ratio"] = "nominal") -> IRR_result:
     """Calculates the alpha coefficient of reliability proposed by Krippendorff
 
     Parameters
