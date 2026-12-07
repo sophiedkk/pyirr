@@ -26,7 +26,7 @@ def kendall(ratings, correct=False):
     ns = ratings.shape[0]
     nr = ratings.shape[1]
 
-    ratings.dropna(inplace=True)  # drop nans
+    ratings = ratings.dropna()  # drop nans
 
     if correct:
         ratings_rank = ratings.rank()

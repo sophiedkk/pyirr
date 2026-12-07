@@ -33,7 +33,7 @@ def kappam_fleiss(ratings, exact=False, detail=False):
 
     ttab = ratings.apply(lambda row: pd.Categorical(row, lev).value_counts(), axis=1)
 
-    ttab = ttab.values
+    ttab = ttab.to_numpy()
 
     agreeP = np.sum((np.sum(ttab**2, axis=1) - nr) / (nr * (nr - 1)) / ns)
 

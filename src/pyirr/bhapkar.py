@@ -21,7 +21,7 @@ def bhapkar(ratings):
     """
     ratings = pd.DataFrame(ratings)  # make sure ratings is a DataFrame
 
-    ratings.dropna(axis=0, inplace=True)
+    ratings = ratings.dropna(axis=0)
 
     ns = ratings.shape[0]
     nr = ratings.shape[1]

@@ -1,6 +1,5 @@
-import operator
-
 import numpy as np
+from scipy.optimize import linprog
 from scipy.stats import norm
 
 
@@ -25,57 +24,23 @@ def max_tau(Marg, Kp):
             else:
                 m[ii, jj] = (1 - PI0) ** 2 * (Mrg[ii] + Mrg[jj]) ** 2
 
-    AA = np.diag(np.diag(np.ones((Dim**2, Dim**2))))
-    BB = np.zeros((Dim, Dim**2))
-    CC = np.diag(np.diag(np.ones((Dim, Dim))))
+    # Maximise sum(m * p) over joint distributions p with marginals Mrg and diagonal sum PI0, as irr does with
+    # lpSolve::lp. The equality rows are: row sums, column sums, total and diagonal; p >= 0 is the bound.
+    row_sums = np.kron(np.eye(Dim), np.ones(Dim))
+    col_sums = np.tile(np.eye(Dim), Dim)
+    A_eq = np.vstack([row_sums, col_sums, np.ones(Dim**2), np.eye(Dim).ravel()])
+    b_eq = np.hstack([Mrg, Mrg, 1.0, PI0])
 
-    for i in range(Dim):
-        BB[i, (i * Dim) : ((i + 1) * Dim)] = 1.0
-        if i < Dim - 1:
-            CC = np.hstack([CC, np.diag(np.diag(np.ones((Dim, Dim))))])
-
-    DD = np.ones(Dim**2)
-    EE = np.diag(np.diag(np.ones((Dim, Dim)))).ravel()
-    A = np.vstack([AA, BB, CC, DD, EE])
-
-    f_con = A
-    f_obj = m.ravel()
-    f_dir = [operator.ge] * Dim**2 + [operator.eq] * (2 * (Dim + 1))
-    f_rhs = np.hstack([np.zeros(Dim**2), np.tile(Mrg, 2), 1.0, PI0])
-
-    Part2, _ = maximize_from_iterables(f_obj, f_con, f_dir, f_rhs)
+    solution = linprog(-m.ravel(), A_eq=A_eq, b_eq=b_eq, bounds=(0, None), method="highs")
+    if not solution.success:
+        raise ValueError(f"No agreement table has these marginals and kappa {Kp}: {solution.message}")
+    Part2 = -solution.fun
 
     TauSq = Part1 + Part2 - Part3
     if TauSq <= 0:
         raise Exception("Invalid set of inputs")
     Tau = np.sqrt(TauSq) / (1 - PIe) ** 2
     return Tau
-
-
-def maximize_from_iterables(objectives, constraints, directions, rh_constraints):
-    try:
-        from pulp import LpMaximize, LpProblem, LpVariable, lpDot, lpSum, value
-    except ModuleNotFoundError:
-        raise ImportError("This function requires the pulp library, please install that library first.")
-
-    prob = LpProblem("myProblem", LpMaximize)
-
-    variable_list = []
-    for i, objective in enumerate(objectives):
-        variable_list.append(LpVariable("x" + str(i).zfill(3)))
-
-    for constraint, direction, rh_constraint in zip(constraints, directions, rh_constraints):
-        prob += direction(lpDot(constraint, variable_list), rh_constraint)
-
-    prob += lpSum(lpDot(objectives, variable_list))
-    prob.solve()
-
-    result = 0
-    values = []
-    for v, m in zip(variable_list, objectives):
-        result += value(v) * m
-        values.append(v.varValue)
-    return result, values
 
 
 def N2_cohen_kappa(mrg, k1, k0, alpha=0.05, power=0.8, twosided=False):

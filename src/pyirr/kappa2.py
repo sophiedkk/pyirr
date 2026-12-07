@@ -24,7 +24,7 @@ def kappa2(ratings, weight, sort_levels=False):
     """
     ratings = pd.DataFrame(ratings)  # make sure ratings is a DataFrame
 
-    ratings.dropna(inplace=True)
+    ratings = ratings.dropna()
 
     ns = ratings.shape[0]
     nr = ratings.shape[1]
@@ -45,7 +45,7 @@ def kappa2(ratings, weight, sort_levels=False):
     r1 = pd.Categorical(r1, categories=levels)
     r2 = pd.Categorical(r2, categories=levels)
 
-    ttab = pd.crosstab(r1, r2, dropna=False).values
+    ttab = pd.crosstab(r1, r2, dropna=False).to_numpy()
     nc = ttab.shape[1]
 
     if not isinstance(weight, str):

@@ -25,7 +25,7 @@ def kappam_light(ratings):
     ns = ratings.shape[0]
     nr = ratings.shape[1]
 
-    ratings.dropna(inplace=True)  # drop nans
+    ratings = ratings.dropna()  # drop nans
 
     kappas = []
     for i in range(nr - 1):

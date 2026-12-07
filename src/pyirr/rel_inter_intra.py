@@ -58,10 +58,10 @@ def rel_inter_intra(ratings, nraters, rho_inter=0.6, rho_intra=0.8, conf_level=0
         aov_act_table = sm.stats.anova_lm(aov_act, typ=2)
         mean_squares.append((aov_act_table["sum_sq"] / aov_act_table["df"]).iloc[-1])
 
-    MSS = mean_squares[0][0]
-    MSR = mean_squares[0][1]
-    MSSR = mean_squares[0][2]
-    MSE = mean_squares[0][3]
+    MSS = mean_squares[0].iloc[0]
+    MSR = mean_squares[0].iloc[1]
+    MSSR = mean_squares[0].iloc[2]
+    MSE = mean_squares[0].iloc[3]
 
     # the same for random and fixed, see table 2 (p. 780) and 3 (p.281)
     MSEpart = np.array(mean_squares[1:])
@@ -181,6 +181,9 @@ def rel_inter_intra(ratings, nraters, rho_inter=0.6, rho_intra=0.8, conf_level=0
     }
 
     for key, value in detail.items():  # do some rounding in the nested dicts
-        detail[key] = {nkey: np.round(nvalue, 4) for nkey, nvalue in value.items()}
+        detail[key] = {
+            nkey: np.round(nvalue, 4).item() if np.ndim(nvalue) == 0 else np.round(nvalue, 4)
+            for nkey, nvalue in value.items()
+        }
 
     return IRR_result("Inter/Intrarater reliability", ns, nraters, "rhohat", np.nan, detail=pformat(detail))

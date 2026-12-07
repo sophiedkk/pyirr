@@ -41,6 +41,7 @@ include = ["src", "tests", "CHANGELOG.md", "CITATION.cff"]
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 addopts = ["--import-mode=importlib", "-ra"]
+filterwarnings = ["error"]
 
 [tool.ruff]
 line-length = 120

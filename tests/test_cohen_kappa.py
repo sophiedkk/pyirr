@@ -1,3 +1,5 @@
+import pytest
+
 from pyirr import N2_cohen_kappa, N_cohen_kappa
 
 
@@ -13,3 +15,9 @@ def test_n_cohen_kappa():
 
     n = N2_cohen_kappa([0.2, 0.05, 0.2, 0.05, 0.2, 0.3], k1=0.5, k0=0.1)
     assert n == 18
+
+
+def test_n2_cohen_kappa_infeasible_kappa_raises():
+    # With marginals (0.9, 0.1) the diagonal holds at least 0.8, but kappa -0.9 needs a diagonal of 0.658.
+    with pytest.raises(ValueError, match="No agreement table"):
+        N2_cohen_kappa([0.9, 0.1], k1=0.5, k0=-0.9)

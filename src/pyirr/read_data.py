@@ -1,5 +1,6 @@
+from importlib.resources import files
+
 import pandas as pd
-from pkg_resources import resource_filename
 
 
 def read_data(name):
@@ -11,8 +12,9 @@ def read_data(name):
         {"anxiety", "diagnoses", "gonio", "nmm", "photo", "video", "vision"}
 
     """
-
+    data = files("pyirr") / "data"
     if name == "photo":
-        return pd.read_pickle(resource_filename("pyirr", "data/photo.p"))
-    else:
-        return pd.read_csv(resource_filename("pyirr", f"data/{name}.csv"), index_col=0)
+        with (data / "photo.p").open("rb") as file:
+            return pd.read_pickle(file)
+    with (data / f"{name}.csv").open("rb") as file:
+        return pd.read_csv(file, index_col=0)

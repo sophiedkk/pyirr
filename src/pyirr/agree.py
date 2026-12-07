@@ -19,7 +19,7 @@ def agree(ratings, tolerance=0, numeric=True):
     """
     ratings = pd.DataFrame(ratings)  # make sure ratings is not a list or DataFrame
 
-    ratings.dropna(inplace=True)  # drop nans
+    ratings = ratings.dropna()  # drop nans
 
     ns = ratings.shape[0]
     nr = ratings.shape[1]
