@@ -5,6 +5,8 @@ All notable changes to this project are documented in this file. The format foll
 
 ## [Unreleased]
 
+## [0.85.2] - 2026-12-07
+
 ### Added
 
 - `intraclass_correlation` with `model="twoway"`, `mtype="agreement"` and `unit="average"` warns with a
@@ -78,5 +80,6 @@ All notable changes to this project are documented in this file. The format foll
 Thanks to Hiroyuki Tajima for reporting the `kripp_alpha` errors and publishing the test data
 (<https://doi.org/10.5281/zenodo.24909449>).
 
-[unreleased]: https://github.com/sophiedkk/pyirr/compare/v0.85.1...HEAD
+[unreleased]: https://github.com/sophiedkk/pyirr/compare/v0.85.2...HEAD
+[0.85.2]: https://github.com/sophiedkk/pyirr/compare/v0.85.1...v0.85.2
 [0.85.1]: https://github.com/sophiedkk/pyirr/compare/v0.84.1.2...v0.85.1
