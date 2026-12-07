@@ -1,0 +1,5 @@
+# Formatting-only commits, skipped by `git blame` and GitHub blame.
+# Run `git config blame.ignoreRevsFile .git-blame-ignore-revs` to use it locally.
+
+# style: format and lint with ruff
+cf742f44ee475246f04a741519c0a3c875a6f32e
