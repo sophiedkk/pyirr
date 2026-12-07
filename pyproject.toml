@@ -6,7 +6,7 @@ build-backend = "hatchling.build"
 name = "pyirr"
 version = "0.84.1.2"
 description = "Python implementation of the R package irr: coefficients of interrater reliability and agreement"
-readme = "README.rst"
+readme = "README.md"
 license = "GPL-3.0-only"
 license-files = ["LICENSE"]
 authors = [{ name = "Sophie de Klerk" }]
