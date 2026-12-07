@@ -1,7 +1,7 @@
 """Check pyirr against the exact reference values and metamorphic relations of Tajima's audit.
 
 Data: Hiroyuki Tajima, replication package of "Same Ratings, Different Reliability",
-<https://doi.org/10.5281/zenodo.24909450>, CC BY 4.0. See tests/data/README.md.
+<https://doi.org/10.5281/zenodo.24909449>, CC BY 4.0. See tests/data/README.md.
 """
 
 import gzip
