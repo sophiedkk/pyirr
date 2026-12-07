@@ -1,7 +1,11 @@
 from dataclasses import asdict, dataclass
+from typing import Literal
 
 import numpy as np
+from numpy.typing import ArrayLike
 from scipy.stats import f
+
+from ._checks import check_choice
 
 
 @dataclass
@@ -36,7 +40,14 @@ class ICC_result:
         return model_string
 
 
-def intraclass_correlation(ratings, model="oneway", mtype="consistency", unit="single", r0=0, conf_level=0.95):
+def intraclass_correlation(
+    ratings: ArrayLike,
+    model: Literal["oneway", "twoway"] = "oneway",
+    mtype: Literal["consistency", "agreement"] = "consistency",
+    unit: Literal["single", "average"] = "single",
+    r0: float = 0,
+    conf_level: float = 0.95,
+) -> ICC_result:
     """Calculate the intraclass correlation for a set of ratings
 
     Parameters
@@ -49,7 +60,7 @@ def intraclass_correlation(ratings, model="oneway", mtype="consistency", unit="s
         whether you want to test for "consistency" or "agreement"
     unit: {"single", "average"}
         unit of the analysis
-    r0: int
+    r0: float
         specification of the null hypothesis
     conf_level: float
         confidence level
@@ -60,6 +71,10 @@ def intraclass_correlation(ratings, model="oneway", mtype="consistency", unit="s
         The intraclass correlation statistics in an ICC_result dataclass.
 
     """
+    check_choice("model", model, ("oneway", "twoway"))
+    check_choice("mtype", mtype, ("consistency", "agreement"))
+    check_choice("unit", unit, ("single", "average"))
+
     ratings = np.array(ratings)  # make sure ratings is not a list or DataFrame
 
     alpha = 1 - conf_level

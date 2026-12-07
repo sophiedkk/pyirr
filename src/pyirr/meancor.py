@@ -1,6 +1,7 @@
 import numpy as np
-from scipy.stats import norm, pearsonr
+from scipy.stats import norm
 
+from ._correlation import r_cor
 from .IRR_result import IRR_result
 
 
@@ -31,7 +32,7 @@ def meancor(ratings, fisher=True):
     r = []
     for i in range(nr - 1):
         for j in range(i + 1, nr):
-            r.append(pearsonr(ratings[:, i], ratings[:, j])[0])
+            r.append(r_cor(ratings[:, i], ratings[:, j]))
 
     r = np.array(r)
     delr = 0
@@ -64,6 +65,6 @@ def meancor(ratings, fisher=True):
         result = {**result, "statistic": u, "stat_name": "z", "pvalue": pvalue}
     if delr > 0:
         error = "perfect correlation was" if delr == 1 else "perfect correlations were"
-        result = {**result, "error": error + "dropped before averaging"}
+        result["error"] = f"{delr} {error} dropped before averaging"
 
     return IRR_result(**result)

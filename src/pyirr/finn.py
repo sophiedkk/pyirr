@@ -1,10 +1,13 @@
+from typing import Literal
+
 import numpy as np
+from numpy.typing import ArrayLike
 from scipy.stats import f
 
 from .IRR_result import IRR_result
 
 
-def finn(ratings, s_levels, model):
+def finn(ratings: ArrayLike, s_levels: int, model: Literal["oneway", "twoway"]) -> IRR_result:
     """Computes the Finn coefficient as an index of the interrater reliability of quantitative data.
 
     Parameters

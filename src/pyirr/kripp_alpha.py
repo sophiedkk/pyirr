@@ -1,5 +1,9 @@
-import numpy as np
+from typing import Literal
 
+import numpy as np
+from numpy.typing import ArrayLike
+
+from ._checks import check_choice
 from .IRR_result import IRR_result
 
 METHODS = ("nominal", "ordinal", "interval", "ratio")
@@ -38,7 +42,9 @@ def _squared_difference(method, c, k, nc, levx):
     return ((levx[c] - levx[k]) / (levx[c] + levx[k])) ** 2  # ratio
 
 
-def kripp_alpha(ratings, method="nominal"):
+def kripp_alpha(
+    ratings: ArrayLike, method: Literal["nominal", "ordinal", "interval", "ratio"] = "nominal"
+) -> IRR_result:
     """Calculates the alpha coefficient of reliability proposed by Krippendorff
 
     Parameters
@@ -55,8 +61,7 @@ def kripp_alpha(ratings, method="nominal"):
         which happens when the pairable values show no variation.
 
     """
-    if method not in METHODS:
-        raise ValueError(f"method must be one of {', '.join(METHODS)}, got {method!r}")
+    check_choice("method", method, METHODS)
 
     ratings = np.asarray(ratings, dtype=float).T
     cm, nmv, levx = coincidence_matrix(ratings)

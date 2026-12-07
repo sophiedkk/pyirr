@@ -2,6 +2,7 @@ import numpy as np
 import pandas as pd
 from scipy.stats import norm
 
+from ._checks import categories
 from .IRR_result import IRR_result
 
 
@@ -25,11 +26,11 @@ def kappam_fleiss(ratings, exact=False, detail=False):
         Returns Fleiss' Kappa as an IRR_result dataclass.
 
     """
-    ratings = pd.DataFrame(ratings)
+    ratings = pd.DataFrame(ratings).dropna()  # irr omits units with a missing rating
     ns = ratings.shape[0]
     nr = ratings.shape[1]
 
-    lev = np.unique(ratings)
+    lev = categories(ratings)
 
     ttab = ratings.apply(lambda row: pd.Categorical(row, lev).value_counts(), axis=1)
 

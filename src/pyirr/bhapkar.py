@@ -2,6 +2,7 @@ import numpy as np
 import pandas as pd
 from scipy.stats import chi2
 
+from ._checks import categories
 from .IRR_result import IRR_result
 
 
@@ -32,7 +33,7 @@ def bhapkar(ratings):
     r1, r2 = ratings.iloc[:, 0], ratings.iloc[:, 1]
 
     # find factor levels
-    levels = np.unique(ratings)
+    levels = categories(ratings)
 
     r1 = pd.Categorical(r1, categories=levels)
     r2 = pd.Categorical(r2, categories=levels)

@@ -22,15 +22,13 @@ def kendall(ratings, correct=False):
         Returns Kendall's coefficient of concordance as an IRR_result dataclass.
 
     """
-    ratings = pd.DataFrame(ratings)
+    ratings = pd.DataFrame(ratings).dropna()  # irr omits units with a missing rating
     ns = ratings.shape[0]
     nr = ratings.shape[1]
 
-    ratings = ratings.dropna()  # drop nans
-
+    error = None
     if correct:
         ratings_rank = ratings.rank()
-        error = None
 
         Tj = 0
         for col in ratings_rank:
@@ -40,13 +38,9 @@ def kendall(ratings, correct=False):
 
         coeff = (12 * np.cov(np.sum(ratings_rank, axis=1)) * (ns - 1)) / (nr**2 * (ns**3 - ns) - nr * Tj)
     else:
-        testties = np.unique(ratings, axis=0)
-
-        if not len(testties):
+        # irr warns when any rater gives the same value to two subjects.
+        if (ratings.nunique() < ns).any():
             error = "Coefficient may be incorrect due to ties"
-        else:
-            if len(testties) < len(ratings):
-                error = "Coefficient may be incorrect due to ties"
 
         ratings_rank = ratings.rank()
 
@@ -57,4 +51,5 @@ def kendall(ratings, correct=False):
     pvalue = 1 - chi2.cdf(Xvalue, df1)
 
     method = "Kendall's coefficient of concordance"
-    return IRR_result(method, ns, nr, "Wt", coeff, Xvalue, f"Chisq ({df1})", pvalue, error=error)
+    name = "Wt" if correct else "W"
+    return IRR_result(method, ns, nr, name, coeff, Xvalue, f"Chisq ({df1})", pvalue, error=error)

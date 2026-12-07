@@ -1,12 +1,17 @@
 from copy import deepcopy
+from typing import Literal
 
 import numpy as np
 import pandas as pd
+from numpy.typing import ArrayLike
 
+from ._checks import categories, check_choice
 from .IRR_result import IRR_result
 
 
-def iota(ratings, scale_data="quantitative", standardize=False):
+def iota(
+    ratings: list[ArrayLike], scale_data: Literal["quantitative", "nominal"] = "quantitative", standardize: bool = False
+) -> IRR_result:
     """Computes iota as an index of interrater agreement of quantitative or nominal multivariate observations.
 
     Parameters
@@ -24,6 +29,8 @@ def iota(ratings, scale_data="quantitative", standardize=False):
     IRR_result
         Returns iota as an IRR_result dataclass.
     """
+    check_choice("scale_data", scale_data, ("quantitative", "nominal"))
+
     ratings = deepcopy(ratings)
     detail = None
     for i, rating in enumerate(ratings):
@@ -42,20 +49,18 @@ def iota(ratings, scale_data="quantitative", standardize=False):
                 ratings[i] = (rating - x.mean()) / x.std()
             detail = "Variables have been z-standardized before the computation"
         ratinglist = [np.array(rating) for rating in ratings]  # Take original as new rating-structure
-    elif scale_data == "nominal":
+    else:  # nominal
         ratinglist = []
         dummyn = 0
         for i, rating in enumerate(ratings):
             # How many levels were used?
-            levels = np.unique(rating.values)
+            levels = categories(rating)
 
             for level in levels:
                 # Build new rating-structure
                 ratinglist.append(np.zeros((ns, nr)))
                 ratinglist[dummyn][ratings[i] == level] = 1 / np.sqrt(2)
                 dummyn += 1
-    else:
-        raise ValueError("Please choose quantitative or nominal.")
 
     # Compute coefficient
     doSS, deSS = 0, 0

@@ -1,3 +1,5 @@
+import warnings
+
 import numpy as np
 from scipy.optimize import linprog
 from scipy.stats import norm
@@ -78,7 +80,7 @@ def N2_cohen_kappa(mrg, k1, k0, alpha=0.05, power=0.8, twosided=False):
     if not np.abs(k1 - k0) > 0:
         raise Exception("Kappa under H0 must be different from H1")
     twosided = 2 if twosided else 1
-    if len(mrg) >= 10:
+    if len(mrg) > 10:
         raise Exception("Valid only up to 10 categories")
     if len(mrg) <= 1:
         raise Exception("Valid only for greater than equal to 2 categories")
@@ -89,7 +91,7 @@ def N2_cohen_kappa(mrg, k1, k0, alpha=0.05, power=0.8, twosided=False):
     if power <= 0 or power >= 1:
         raise Exception("Power must be between 0 and 1")
     if not power - alpha > 0:
-        raise Exception("Power is less than Alpha")
+        warnings.warn("Power is less than Alpha", stacklevel=2)
 
     tau_null = max_tau(mrg, k0)
     tau_alt = max_tau(mrg, k1)

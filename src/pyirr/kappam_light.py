@@ -3,6 +3,7 @@ import pandas as pd
 from scipy.special import comb
 from scipy.stats import norm
 
+from ._checks import categories
 from .IRR_result import IRR_result
 from .kappa2 import kappa2
 
@@ -21,11 +22,9 @@ def kappam_light(ratings):
         Returns Light's Kappa as an IRR_result dataclass.
 
     """
-    ratings = pd.DataFrame(ratings)
+    ratings = pd.DataFrame(ratings).dropna()  # irr omits units with a missing rating
     ns = ratings.shape[0]
     nr = ratings.shape[1]
-
-    ratings = ratings.dropna()  # drop nans
 
     kappas = []
     for i in range(nr - 1):
@@ -35,7 +34,7 @@ def kappam_light(ratings):
     value = np.mean(kappas)
 
     # Variance & Computation of p-value
-    lev = np.unique(ratings)
+    lev = categories(ratings)
     levlen = len(lev)
 
     dis = []

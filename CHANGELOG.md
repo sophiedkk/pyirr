@@ -5,6 +5,10 @@ All notable changes to this project are documented in this file. The format foll
 
 ## [Unreleased]
 
+### Added
+
+- Type hints for the option arguments, and a `py.typed` marker so type checkers and editors use them.
+
 ### Fixed
 
 - `kripp_alpha` weights each pair of ratings in a unit 1/(m - 1), as Krippendorff (2011) defines it. With complete
@@ -15,6 +19,20 @@ All notable changes to this project are documented in this file. The format foll
   on the NumPy version and CPU.
 - `import pyirr` failed with setuptools 81 and later, which no longer ship `pkg_resources`.
 - `N2_cohen_kappa` failed with PuLP 4. It now uses SciPy's linear programming solver and no longer needs PuLP.
+- `N2_cohen_kappa` rejected 10 categories. It now accepts up to 10, as irr does.
+- `N2_cohen_kappa` raised an error when `power` was not above `alpha`. It now warns and returns the sample size,
+  as irr does.
+- `kappam_fleiss` failed on ratings with a missing value. It now leaves out units with a missing rating, as irr does.
+- `kendall` with the default `correct=False` raised `UnboundLocalError` unless two subjects had identical
+  ratings. It now warns about ties when a rater gives the same value twice, as irr does, and labels the
+  uncorrected coefficient `W` instead of `Wt`.
+- `kendall` and `kappam_light` counted units with a missing rating as subjects, which gave wrong test statistics
+  and p-values for data with missing values.
+- `meanrho` warned about ties for every input. It now warns only when a rater gives the same value to two subjects,
+  as irr does, and its method name reads "Mean of bivariate rank correlations Rho", as in irr.
+- `meancor` and `meanrho` did not drop a correlation between two identical columns, because SciPy returned
+  0.9999999999999998 instead of 1. They now compute correlations in the same order as R, so these pairs are
+  dropped as in irr. The error message gives the number of dropped correlations, as irr's does.
 - `rel_inter_intra` failed with pandas 3.
 - `rel_inter_intra` reported wrong lower confidence bounds for intrarater reliability: `low_intra` used
   1 minus the F quantile, and `low_intra_part` was raised to at least 1 instead of capped at 1. Both now match irr.
@@ -28,6 +46,11 @@ All notable changes to this project are documented in this file. The format foll
 - The significance test of ICC(A,1) in `intraclass_correlation` takes its degrees of freedom from `r0`, as irr 0.85
   does, where it used the estimated ICC as irr 0.84.1 did. p-values change; the ICC and its interval do not.
 - `N2_cohen_kappa` raises `ValueError` when no agreement table matches the marginals and kappa.
+- An unknown option in `intraclass_correlation` (`model`, `mtype`, `unit`), `kappa2` (`weight`), `iota`
+  (`scale_data`) or `kripp_alpha` (`method`) raises `ValueError` naming the allowed values. Before, most of
+  these raised `UnboundLocalError`.
+- Ratings that mix text and numbers raise `ValueError` with a hint in `kappa2`, `kappam_fleiss`, `kappam_light`,
+  `bhapkar` and nominal `iota`, where they raised an unclear `TypeError`.
 - pyirr requires Python 3.11 or later.
 - The package metadata declares the license as GPL-3.0-or-later. The license text is unchanged.
 

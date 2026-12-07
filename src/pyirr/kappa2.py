@@ -1,12 +1,18 @@
+from typing import Literal
+
 import numpy as np
 import pandas as pd
+from numpy.typing import ArrayLike
 from pandas.api.types import is_numeric_dtype
 from scipy.stats import norm
 
+from ._checks import categories, check_choice
 from .IRR_result import IRR_result
 
 
-def kappa2(ratings, weight, sort_levels=False):
+def kappa2(
+    ratings: ArrayLike, weight: Literal["unweighted", "equal", "squared"] | ArrayLike, sort_levels: bool = False
+) -> IRR_result:
     """Cohen's Kappa and weighted Kappa for two raters
 
     Parameters
@@ -22,6 +28,9 @@ def kappa2(ratings, weight, sort_levels=False):
     IRR_result
         Returns Cohen's Kappa as an IRR_result dataclass.
     """
+    if isinstance(weight, str):
+        check_choice("weight", weight, ("unweighted", "equal", "squared"))
+
     ratings = pd.DataFrame(ratings)  # make sure ratings is a DataFrame
 
     ratings = ratings.dropna()
@@ -37,7 +46,7 @@ def kappa2(ratings, weight, sort_levels=False):
     if is_numeric_dtype(r1) or is_numeric_dtype(r2):
         sort_levels = True
 
-    levels = np.unique(ratings)
+    levels = categories(ratings)
 
     if sort_levels:
         levels = np.sort(levels)

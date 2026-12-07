@@ -1,6 +1,7 @@
 import numpy as np
-from scipy.stats import norm, spearmanr
+from scipy.stats import norm
 
+from ._correlation import r_cor
 from .IRR_result import IRR_result
 
 
@@ -22,23 +23,18 @@ def meanrho(ratings, fisher=True):
     """
     ratings = np.array(ratings)  # make sure ratings is not a list or DataFrame
 
-    ratings = ratings[~np.isnan(ratings).any(axis=1)]  # drop nans  # drop nans
+    ratings = ratings[~np.isnan(ratings).any(axis=1)]  # drop nans
 
     ns = ratings.shape[0]
     nr = ratings.shape[1]
 
-    testties = np.unique(ratings, axis=0)
-
-    ties = False
-    if len(testties):
-        ties = True
-    elif len(testties) < len(ratings):
-        ties = True
+    # irr warns when any rater gives the same value to two subjects.
+    ties = any(len(np.unique(column)) < ns for column in ratings.T)
 
     r = []
     for i in range(nr - 1):
         for j in range(i + 1, nr):
-            r.append(spearmanr(ratings[:, i], ratings[:, j])[0])
+            r.append(r_cor(ratings[:, i], ratings[:, j], "spearman"))
 
     r = np.array(r)
     delr = 0
@@ -61,7 +57,7 @@ def meanrho(ratings, fisher=True):
         coeff = np.mean(r)
 
     result = {
-        "method": "Mean of bivariate correlations Rho",
+        "method": "Mean of bivariate rank correlations Rho",
         "subjects": ns,
         "raters": nr,
         "irr_name": "Rho",
@@ -71,11 +67,10 @@ def meanrho(ratings, fisher=True):
         result = {**result, "statistic": u, "stat_name": "z", "pvalue": pvalue}
     if delr > 0:
         error = "perfect correlation was" if delr == 1 else "perfect correlations were"
-        result = {**result, "error": error + "dropped before averaging"}
+        result["error"] = f"{delr} {error} dropped before averaging"
         if ties:
-            result["error"] += "\nCoefficient may be incorrect due to ties"
-
-    if delr == 0 and ties:
+            result["error"] += " \n Coefficient may be incorrect due to ties"
+    elif ties:
         result["error"] = "Coefficient may be incorrect due to ties"
 
     return IRR_result(**result)
