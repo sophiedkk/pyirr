@@ -5,6 +5,7 @@ authors:
     given-names: Sophie
     orcid: https://orcid.org/0000-0003-2745-1963
 title: pyirr
+doi: 10.5281/zenodo.6499273
 version: 0.85.1
 date-released: 2026-12-07
 repository-code: https://github.com/sophiedkk/pyirr

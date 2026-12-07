@@ -5,6 +5,12 @@ All notable changes to this project are documented in this file. The format foll
 
 ## [Unreleased]
 
+### Added
+
+- `intraclass_correlation` with `model="twoway"`, `mtype="agreement"` and `unit="average"` warns with a
+  `RuntimeWarning` when the lower bound of the confidence interval exceeds the upper bound. The returned values are
+  unchanged and still match irr 0.85. Thanks to Hiroyuki Tajima for the suggestion.
+
 ## [0.85.1] - 2026-12-07
 
 ### Added
@@ -70,7 +76,7 @@ All notable changes to this project are documented in this file. The format foll
 - The package metadata declares the license as GPL-3.0-or-later. The license text is unchanged.
 
 Thanks to Hiroyuki Tajima for reporting the `kripp_alpha` errors and publishing the test data
-(<https://doi.org/10.5281/zenodo.24909450>).
+(<https://doi.org/10.5281/zenodo.24909449>).
 
 [unreleased]: https://github.com/sophiedkk/pyirr/compare/v0.85.1...HEAD
 [0.85.1]: https://github.com/sophiedkk/pyirr/compare/v0.84.1.2...v0.85.1
