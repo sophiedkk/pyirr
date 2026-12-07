@@ -21,7 +21,7 @@ def kendall(ratings, correct=False):
     IRR_result
         Returns Kendall's coefficient of concordance as an IRR_result dataclass.
 
-   """
+    """
     ratings = pd.DataFrame(ratings)
     ns = ratings.shape[0]
     nr = ratings.shape[1]
@@ -50,7 +50,7 @@ def kendall(ratings, correct=False):
 
         ratings_rank = ratings.rank()
 
-        coeff = (12 * np.cov(np.sum(ratings_rank, axis=1)) * (ns - 1) / (nr**2 * (ns**3 - ns)))
+        coeff = 12 * np.cov(np.sum(ratings_rank, axis=1)) * (ns - 1) / (nr**2 * (ns**3 - ns))
 
     Xvalue = nr * (ns - 1) * coeff
     df1 = ns - 1

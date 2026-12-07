@@ -24,7 +24,7 @@ def kappam_fleiss(ratings, exact=False, detail=False):
     IRR_result
         Returns Fleiss' Kappa as an IRR_result dataclass.
 
-   """
+    """
     ratings = pd.DataFrame(ratings)
     ns = ratings.shape[0]
     nr = ratings.shape[1]
@@ -43,10 +43,10 @@ def kappam_fleiss(ratings, exact=False, detail=False):
         rtab /= ns
 
         cov = np.apply_along_axis(np.cov, 1, rtab)
-        chanceP = np.sum(np.sum(ttab, axis=0)**2) / (ns * nr)**2 - np.sum(cov * (nr - 1) / nr) / (nr - 1)
+        chanceP = np.sum(np.sum(ttab, axis=0) ** 2) / (ns * nr) ** 2 - np.sum(cov * (nr - 1) / nr) / (nr - 1)
     else:
         method = "Fleiss` Kappa for m Raters"
-        chanceP = np.sum(np.sum(ttab, axis=0)**2) / (ns * nr)**2
+        chanceP = np.sum(np.sum(ttab, axis=0) ** 2) / (ns * nr) ** 2
 
     value = (agreeP - chanceP) / (1 - chanceP)
 
@@ -54,10 +54,10 @@ def kappam_fleiss(ratings, exact=False, detail=False):
         pj = np.sum(ttab, axis=0) / (ns * nr)
         qj = 1 - pj
 
-        varkappa = (2 / (sum(pj * qj)**2 * (ns * nr * (nr - 1)))) * (sum(pj * qj)**2 - sum(pj * qj * (qj - pj)))
+        varkappa = (2 / (sum(pj * qj) ** 2 * (ns * nr * (nr - 1)))) * (sum(pj * qj) ** 2 - sum(pj * qj * (qj - pj)))
         SEkappa = np.sqrt(varkappa)
 
-        u = value/SEkappa
+        u = value / SEkappa
         pvalue = 2 * (1 - norm.cdf(np.abs(u)))
 
         if detail:
@@ -66,7 +66,7 @@ def kappam_fleiss(ratings, exact=False, detail=False):
 
             kappaK = (pjk - pj) / (1 - pj)
 
-            varkappaK = 2 / (ns * nr * (nr-1))
+            varkappaK = 2 / (ns * nr * (nr - 1))
             SEkappaK = np.sqrt(varkappaK)
 
             uK = kappaK / SEkappaK

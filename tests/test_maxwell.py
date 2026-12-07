@@ -1,6 +1,6 @@
-from pyirr import maxwell
-
 import pandas as pd
+
+from pyirr import maxwell
 
 
 def test_maxwell(anxiety: pd.DataFrame):

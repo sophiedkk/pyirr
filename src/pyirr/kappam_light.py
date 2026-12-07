@@ -3,8 +3,8 @@ import pandas as pd
 from scipy.special import comb
 from scipy.stats import norm
 
-from .kappa2 import kappa2
 from .IRR_result import IRR_result
+from .kappa2 import kappa2
 
 
 def kappam_light(ratings):
@@ -20,7 +20,7 @@ def kappam_light(ratings):
     IRR_result
         Returns Light's Kappa as an IRR_result dataclass.
 
-   """
+    """
     ratings = pd.DataFrame(ratings)
     ns = ratings.shape[0]
     nr = ratings.shape[1]
@@ -56,7 +56,7 @@ def kappam_light(ratings):
         prod *= int(i)  # numpy overflows here so we need a Python int
     B = len(disrater) * prod
 
-    chanceP = 1 - B / ns**(comb(nr, 2) * 2)
+    chanceP = 1 - B / ns ** (comb(nr, 2) * 2)
     varkappa = chanceP / (ns * (1 - chanceP))
 
     SEkappa = np.sqrt(varkappa)

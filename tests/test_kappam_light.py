@@ -1,5 +1,4 @@
 from pyirr import kappam_light
-from pyirr.IRR_result import IRR_result
 
 
 def test_kappam_light(diagnoses):

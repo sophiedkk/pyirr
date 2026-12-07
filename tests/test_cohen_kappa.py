@@ -1,4 +1,4 @@
-from pyirr import N_cohen_kappa, N2_cohen_kappa
+from pyirr import N2_cohen_kappa, N_cohen_kappa
 
 
 def test_n_cohen_kappa():

@@ -25,23 +25,23 @@ def max_tau(Marg, Kp):
             else:
                 m[ii, jj] = (1 - PI0) ** 2 * (Mrg[ii] + Mrg[jj]) ** 2
 
-    AA = np.diag(np.diag(np.ones((Dim ** 2, Dim ** 2))))
-    BB = np.zeros((Dim, Dim ** 2))
+    AA = np.diag(np.diag(np.ones((Dim**2, Dim**2))))
+    BB = np.zeros((Dim, Dim**2))
     CC = np.diag(np.diag(np.ones((Dim, Dim))))
 
     for i in range(Dim):
-        BB[i, (i * Dim):((i + 1) * Dim)] = 1.
+        BB[i, (i * Dim) : ((i + 1) * Dim)] = 1.0
         if i < Dim - 1:
             CC = np.hstack([CC, np.diag(np.diag(np.ones((Dim, Dim))))])
 
-    DD = np.ones(Dim ** 2)
+    DD = np.ones(Dim**2)
     EE = np.diag(np.diag(np.ones((Dim, Dim)))).ravel()
     A = np.vstack([AA, BB, CC, DD, EE])
 
     f_con = A
     f_obj = m.ravel()
     f_dir = [operator.ge] * Dim**2 + [operator.eq] * (2 * (Dim + 1))
-    f_rhs = np.hstack([np.zeros(Dim ** 2), np.tile(Mrg, 2), 1., PI0])
+    f_rhs = np.hstack([np.zeros(Dim**2), np.tile(Mrg, 2), 1.0, PI0])
 
     Part2, _ = maximize_from_iterables(f_obj, f_con, f_dir, f_rhs)
 
@@ -54,7 +54,7 @@ def max_tau(Marg, Kp):
 
 def maximize_from_iterables(objectives, constraints, directions, rh_constraints):
     try:
-        from pulp import lpDot, lpSum, LpProblem, LpMaximize, LpVariable, value
+        from pulp import LpMaximize, LpProblem, LpVariable, lpDot, lpSum, value
     except ModuleNotFoundError:
         raise ImportError("This function requires the pulp library, please install that library first.")
 
@@ -123,14 +123,14 @@ def N2_cohen_kappa(mrg, k1, k0, alpha=0.05, power=0.8, twosided=False):
         raise Exception("Alpha must be between 0 and 1")
     if power <= 0 or power >= 1:
         raise Exception("Power must be between 0 and 1")
-    if not power-alpha > 0:
+    if not power - alpha > 0:
         raise Exception("Power is less than Alpha")
 
     tau_null = max_tau(mrg, k0)
     tau_alt = max_tau(mrg, k1)
     z_alpha = norm.ppf(1 - alpha / twosided)
     z_beta = norm.ppf(power)
-    raw_n = (((z_alpha * tau_null) + (z_beta * tau_alt)) / (k0 - k1))**2
+    raw_n = (((z_alpha * tau_null) + (z_beta * tau_alt)) / (k0 - k1)) ** 2
     n = np.ceil(raw_n)
 
     return int(n)

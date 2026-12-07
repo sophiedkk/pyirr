@@ -41,3 +41,10 @@ include = ["src", "tests", "CHANGELOG.md", "CITATION.cff"]
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 addopts = ["--import-mode=importlib", "-ra"]
+
+[tool.ruff]
+line-length = 120
+extend-exclude = ["irr_audit_deposit"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "NPY", "PD", "RUF"]

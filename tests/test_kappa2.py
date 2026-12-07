@@ -12,7 +12,7 @@ def test_kappa2(anxiety):
     assert round(kappa_result.statistic, 3) == 1.34
     assert round(kappa_result.pvalue, 3) == 0.180
 
-    kappa_weights = kappa2(anxiety.iloc[:, :2], np.arange(6)**2)
+    kappa_weights = kappa2(anxiety.iloc[:, :2], np.arange(6) ** 2)
     assert round(kappa_weights.value, 3) == 0.297
 
 

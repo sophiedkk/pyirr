@@ -1,6 +1,7 @@
+from dataclasses import asdict, dataclass
+
 import numpy as np
 from scipy.stats import f
-from dataclasses import dataclass, asdict
 
 
 @dataclass
@@ -29,7 +30,7 @@ class ICC_result:
         model_string += f"Subjects = {self.subjects}\nRaters = {self.raters}\n{self.name} = {self.value:.2f}\n\n"
         model_string += f"F-Test, H0: r0 = {self.r0} ; H1 : r0 > {self.r0}\n"
         model_string += f"F({self.df1:.2f},{self.df2:.2f}) = {self.Fvalue:.2f}, p = {self.pvalue:.4f}\n\n"
-        model_string += f"{self.conf_level*100:.0f}%-Confidence Interval for ICC Population Values:\n"
+        model_string += f"{self.conf_level * 100:.0f}%-Confidence Interval for ICC Population Values:\n"
         model_string += f"{self.lower_bound:.3f} < ICC < {self.upper_bound:.3f}\n"
         model_string += "=" * 50
         return model_string
@@ -83,8 +84,8 @@ def intraclass_correlation(ratings, model="oneway", mtype="consistency", unit="s
             pvalue = 1 - f.cdf(Fvalue, df1, df2)
 
             # confindence interval
-            FL = (MSr / MSw) / f.ppf(1 - alpha/2, ns - 1, ns * (nr - 1))
-            FU = (MSr / MSw) * f.ppf(1 - alpha/2, ns * (nr - 1), ns - 1)
+            FL = (MSr / MSw) / f.ppf(1 - alpha / 2, ns - 1, ns * (nr - 1))
+            FU = (MSr / MSw) * f.ppf(1 - alpha / 2, ns * (nr - 1), ns - 1)
             lbound = (FL - 1) / (FL + nr - 1)
             ubound = (FU - 1) / (FU + nr - 1)
         elif model == "twoway":
@@ -115,7 +116,7 @@ def intraclass_correlation(ratings, model="oneway", mtype="consistency", unit="s
                 Fvalue = MSr / (a * MSc + b * MSe)
                 a = (nr * coeff) / (ns * (1 - coeff))
                 b = 1 + (nr * coeff * (ns - 1)) / (ns * (1 - coeff))
-                v = (a * MSc + b * MSe)**2 / ((a * MSc)**2 / (nr - 1) + (b * MSe)**2 / ((ns - 1) * (nr - 1)))
+                v = (a * MSc + b * MSe) ** 2 / ((a * MSc) ** 2 / (nr - 1) + (b * MSe) ** 2 / ((ns - 1) * (nr - 1)))
                 df1 = ns - 1
                 df2 = v
                 pvalue = 1 - f.cdf(Fvalue, df1, df2)
@@ -160,7 +161,7 @@ def intraclass_correlation(ratings, model="oneway", mtype="consistency", unit="s
                 coeff = (MSr - MSe) / (MSr + (MSc - MSe) / ns)
                 a = r0 / (ns * (1 - r0))
                 b = 1 + (r0 * (ns - 1)) / (ns * (1 - r0))
-                v = (a * MSc + b * MSe)**2 / ((a * MSc)**2 / (nr - 1) + (b * MSe)**2 / ((ns - 1) * (nr - 1)))
+                v = (a * MSc + b * MSe) ** 2 / ((a * MSc) ** 2 / (nr - 1) + (b * MSe) ** 2 / ((ns - 1) * (nr - 1)))
                 Fvalue = MSr / (a * MSc + b * MSe)
                 df1 = ns - 1
                 df2 = v

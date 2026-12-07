@@ -44,12 +44,12 @@ def kripp_alpha(ratings, method="nominal"):
     IRR_result
         Returns Krippendorff's coefficient as an IRR_result dataclass.
 
-   """
+    """
     ratings = np.array(ratings).T
     cm, nmv, levx = coincidence_matrix(ratings)
     dimcm = cm.shape
 
-    triu1, triu2 = np.triu_indices_from(cm, k=len(cm)//2 - 1)
+    triu1, triu2 = np.triu_indices_from(cm, k=len(cm) // 2 - 1)
     triu2inds = triu2.argsort()  # R sorts rows first, numpy columns first
     triu1 = triu1[triu2inds]
     triu2 = triu2[triu2inds]
@@ -63,24 +63,24 @@ def kripp_alpha(ratings, method="nominal"):
     ck = 0
 
     if dimcm[1] < 2:
-        value = 1.
+        value = 1.0
     else:
         for k in range(1, dimcm[1]):
             for c in range(k):
                 ncnk[ck] = nc[c] * nc[k]
                 if method == "nominal":
-                    diff2[ck] = 1.
+                    diff2[ck] = 1.0
                 elif method == "ordinal":
                     diff2[ck] = nc[c] / 2
                     if k > c:
-                        for g in range(c+1, k):
+                        for g in range(c + 1, k):
                             diff2[ck] += nc[g]
                         diff2[ck] += nc[k] / 2
                         diff2[ck] **= 2
                 elif method == "interval":
-                    diff2[ck] = (dv[c] - dv[k])**2
+                    diff2[ck] = (dv[c] - dv[k]) ** 2
                 elif method == "ratio":
-                    diff2[ck] = (dv[c] - dv[k])**2 / (dv[c] + dv[k])**2
+                    diff2[ck] = (dv[c] - dv[k]) ** 2 / (dv[c] + dv[k]) ** 2
                 else:
                     raise Exception("Please specify a nominal/ordinal/interval/ratio data level")
 

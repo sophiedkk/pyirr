@@ -27,11 +27,11 @@ def rater_bias(ratings):
         raise Exception("More than two raters, cannot compute")
 
     rbx = pd.crosstab(ratings.iloc[:, 0], ratings.iloc[:, 1])
-    rbb = np.sum(np.triu(rbx, k=len(rbx)//2 - 1))
-    rbc = np.sum(np.tril(rbx, k=-len(rbx)//2 + 1))
-    rb = np.abs(rbb/(rbb+rbc))
-    rbstat = (rbb - rbc)**2 / (rbb + rbc)
+    rbb = np.sum(np.triu(rbx, k=len(rbx) // 2 - 1))
+    rbc = np.sum(np.tril(rbx, k=-len(rbx) // 2 + 1))
+    rb = np.abs(rbb / (rbb + rbc))
+    rbstat = (rbb - rbc) ** 2 / (rbb + rbc)
 
     pvalue = 1 - chi2.cdf(rbstat, 1)
 
-    return IRR_result("Rater bias coefficient", ns, nr, "Ratio", rb, rbstat, f"Chisq(1)", pvalue)
+    return IRR_result("Rater bias coefficient", ns, nr, "Ratio", rb, rbstat, "Chisq(1)", pvalue)

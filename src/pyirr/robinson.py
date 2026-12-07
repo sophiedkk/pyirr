@@ -4,7 +4,7 @@ from .IRR_result import IRR_result
 
 
 def robinson(ratings):
-    """Computes Robinson’s A as an index of the interrater reliability of quantitative data.
+    """Computes Robinson's A as an index of the interrater reliability of quantitative data.
 
     Parameters
     ----------

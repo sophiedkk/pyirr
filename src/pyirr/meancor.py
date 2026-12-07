@@ -29,7 +29,7 @@ def meancor(ratings, fisher=True):
     nr = ratings.shape[1]
 
     r = []
-    for i in range(nr-1):
+    for i in range(nr - 1):
         for j in range(i + 1, nr):
             r.append(pearsonr(ratings[:, i], ratings[:, j])[0])
 
@@ -53,8 +53,13 @@ def meancor(ratings, fisher=True):
     else:
         coeff = np.mean(r)
 
-    result = {"method": "Mean of bivariate correlations R", "subjects": ns, "raters": nr, "irr_name": "R",
-              "value": coeff}
+    result = {
+        "method": "Mean of bivariate correlations R",
+        "subjects": ns,
+        "raters": nr,
+        "irr_name": "R",
+        "value": coeff,
+    }
     if fisher:
         result = {**result, "statistic": u, "stat_name": "z", "pvalue": pvalue}
     if delr > 0:

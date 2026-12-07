@@ -36,7 +36,7 @@ def meanrho(ratings, fisher=True):
         ties = True
 
     r = []
-    for i in range(nr-1):
+    for i in range(nr - 1):
         for j in range(i + 1, nr):
             r.append(spearmanr(ratings[:, i], ratings[:, j])[0])
 
@@ -60,8 +60,13 @@ def meanrho(ratings, fisher=True):
     else:
         coeff = np.mean(r)
 
-    result = {"method": "Mean of bivariate correlations Rho", "subjects": ns, "raters": nr, "irr_name": "Rho",
-              "value": coeff}
+    result = {
+        "method": "Mean of bivariate correlations Rho",
+        "subjects": ns,
+        "raters": nr,
+        "irr_name": "Rho",
+        "value": coeff,
+    }
     if fisher:
         result = {**result, "statistic": u, "stat_name": "z", "pvalue": pvalue}
     if delr > 0:

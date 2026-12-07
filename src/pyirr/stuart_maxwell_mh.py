@@ -50,6 +50,6 @@ def stuart_maxwell_mh(ratings):
 
     p = 1 - chi2.cdf(smstat, k_minus1)
 
-    return IRR_result("Stuart-Maxwell marginal homogeneity", int(np.sum(smx)), 2, "Chisq", smstat, smstat,
-                      f"Chisq({k_minus1})", p)
-
+    return IRR_result(
+        "Stuart-Maxwell marginal homogeneity", int(np.sum(smx)), 2, "Chisq", smstat, smstat, f"Chisq({k_minus1})", p
+    )

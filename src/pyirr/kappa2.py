@@ -7,7 +7,7 @@ from .IRR_result import IRR_result
 
 
 def kappa2(ratings, weight, sort_levels=False):
-    """Cohen’s Kappa and weighted Kappa for two raters
+    """Cohen's Kappa and weighted Kappa for two raters
 
     Parameters
     ----------
@@ -51,9 +51,9 @@ def kappa2(ratings, weight, sort_levels=False):
     if not isinstance(weight, str):
         w = 1 - (np.asarray(weight) - min(weight)) / (max(weight) - min(weight))
     elif weight == "equal":
-        w = np.arange((nc-1), -1, -1) / (nc-1)
+        w = np.arange((nc - 1), -1, -1) / (nc - 1)
     elif weight == "squared":
-        w = 1 - np.arange(0, nc, 1)**2 / (nc-1)**2
+        w = 1 - np.arange(0, nc, 1) ** 2 / (nc - 1) ** 2
     elif weight == "unweighted":
         w = np.zeros(nc)
         w[0] = 1
@@ -63,7 +63,7 @@ def kappa2(ratings, weight, sort_levels=False):
     weight_tab = np.zeros((nw, nw))
 
     for i in range(nw):
-        weight_tab[i, :] = wvec[(nw - i - 1):(2 * nw - i - 1)]
+        weight_tab[i, :] = wvec[(nw - i - 1) : (2 * nw - i - 1)]
 
     agreeP = np.sum(ttab * weight_tab) / ns
 
@@ -77,12 +77,12 @@ def kappa2(ratings, weight, sort_levels=False):
     value = (agreeP - chanceP) / (1 - chanceP)
 
     # Compute statistics
-    wi = np.sum(np.broadcast_to(tm2/ns, (nc, nc)).T * weight_tab, 0)
-    wj = np.sum(np.repeat(tm1/ns, nc).reshape((nc, nc)).T * weight_tab, 1)
+    wi = np.sum(np.broadcast_to(tm2 / ns, (nc, nc)).T * weight_tab, 0)
+    wj = np.sum(np.repeat(tm1 / ns, nc).reshape((nc, nc)).T * weight_tab, 1)
 
     var_matrix = (eij / ns) * (weight_tab - np.sum(np.meshgrid(wi, wj), axis=0).T) ** 2
 
-    var_kappa = (np.sum(var_matrix) - chanceP ** 2) / (ns * (1 - chanceP) ** 2)
+    var_kappa = (np.sum(var_matrix) - chanceP**2) / (ns * (1 - chanceP) ** 2)
 
     SE_kappa = np.sqrt(var_kappa)
     u = value / SE_kappa
