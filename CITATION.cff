@@ -6,7 +6,7 @@ authors:
     orcid: https://orcid.org/0000-0003-2745-1963
 title: pyirr
 doi: 10.5281/zenodo.6499273
-version: 0.85.2
-date-released: 2026-12-07
+version: 0.85.3
+date-released: 2026-12-08
 repository-code: https://github.com/sophiedkk/pyirr
 license: GPL-3.0-or-later

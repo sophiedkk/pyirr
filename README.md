@@ -111,8 +111,9 @@ Subjects = 30
 ==================================================
 ```
 
-# AI Statement
-Since version 0.85.1, pyirr is developed with help from Claude, an AI assistant made by Anthropic. The maintainer 
+## Use of AI
+
+Since version 0.85.1, pyirr is developed with help from Claude, an AI assistant made by Anthropic. The maintainer
 reviews every change, and the tests check the results against R's irr and against exact reference values.
 
 ## References
