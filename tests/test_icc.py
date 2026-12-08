@@ -44,14 +44,25 @@ def test_intraclass_correlation_mtype():
     [(0, 1.82677165354331, 38, 0.0562012735474976), (0.3, 1.23563151117874, 39.9972903255617, 0.279130823820235)],
 )
 def test_agreement_average_matches_irr(anxiety, r0, Fvalue, df2, pvalue):
-    # Values from irr 0.85: icc(anxiety, "twoway", "agreement", "average", r0 = r0). The interval does not depend on r0.
+    # Values from irr 0.85: icc(anxiety, "twoway", "agreement", "average", r0 = r0). The interval differs from irr's
+    # and is checked in test_agreement_average_interval_follows_mcgraw_wong.
     icc = intraclass_correlation(anxiety, "twoway", "agreement", "average", r0=r0)
     assert icc.value == pytest.approx(0.425498753117207)
     assert icc.Fvalue == pytest.approx(Fvalue)
     assert icc.df2 == pytest.approx(df2)
     assert icc.pvalue == pytest.approx(pvalue)
-    assert icc.lower_bound == pytest.approx(-0.137308090502411)
-    assert icc.upper_bound == pytest.approx(0.746325723570516)
+
+
+@pytest.mark.parametrize("r0", [0, 0.3])
+def test_agreement_average_interval_follows_mcgraw_wong(anxiety, r0):
+    # With the c and d of the correction to McGraw & Wong (1996), v for ICC(A,k) equals v for ICC(A,1), so the
+    # ICC(A,k) limits are the Spearman-Brown transform of the ICC(A,1) limits. Those come from irr 0.85, whose
+    # ICC(A,1) interval follows Table 7; irr 0.85 gives (-0.137, 0.746) with Table 7 as printed.
+    k = 3
+    lower, upper = (k * x / (1 + (k - 1) * x) for x in (-0.0389106260931603, 0.493573945972123))
+    icc = intraclass_correlation(anxiety, "twoway", "agreement", "average", r0=r0)
+    assert icc.lower_bound == pytest.approx(lower)
+    assert icc.upper_bound == pytest.approx(upper)
 
 
 def test_agreement_single_r0_matches_irr(anxiety):
@@ -65,8 +76,8 @@ def test_agreement_single_r0_matches_irr(anxiety):
 
 
 def test_agreement_average_warns_on_inverted_interval():
-    # Dataset 9 of the irr comparison corpus; irr 0.85 returns the same inverted interval.
-    ratings = json.loads((DATA / "irr_comparison_corpus.json").read_text())["icc"][8]
+    # Dataset 31 of the irr comparison corpus.
+    ratings = json.loads((DATA / "irr_comparison_corpus.json").read_text())["icc"][30]
     with pytest.warns(RuntimeWarning, match=r"interval of ICC\(A,2\) is inverted"):
         icc = intraclass_correlation(ratings, "twoway", "agreement", "average")
     assert icc.lower_bound > icc.upper_bound

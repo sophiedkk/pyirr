@@ -12,7 +12,7 @@ as an exercise to learn more about R. For documentation I highly recommend you h
 in a lot of effort for the documentation!
 
 pyirr follows irr 0.85. On the 468 cases in `tests/test_against_irr.py` it gives the same results as irr, except
-for `kripp_alpha` (see below). `scripts/compare_with_irr` recomputes the saved irr results.
+for `kripp_alpha` and the confidence interval of ICC(A,k) (see below). `scripts/compare_with_irr` recomputes the saved irr results.
 
 ## Differences from irr
 
@@ -23,6 +23,13 @@ for `kripp_alpha` (see below). `scripts/compare_with_irr` recomputes the saved i
   differ from irr for that kind of data.
 - When the pairable ratings show no variation, the expected disagreement is 0 and alpha = 1 - Do/De has no value.
   irr returns 1 for a single category; pyirr returns NaN.
+
+`intraclass_correlation` with `model="twoway"`, `mtype="agreement"` and `unit="average"` can give a different
+confidence interval from irr 0.85. irr uses Table 7 of McGraw and Wong (1996) [3] as printed in the article. pyirr also
+applies the authors' correction [4], published later that year, which changes the degrees of freedom for ICC(A,k). The
+corrected interval is the Spearman-Brown transform of the ICC(A,1) interval, as in psych and DescTools. When the
+ICC(A,1) lower bound is below -1/(k - 1), the transformed interval is inverted; pyirr returns it and raises a
+`RuntimeWarning`.
 
 These differences were reported by Hiroyuki Tajima, who also published the test data in `tests/data`.
 
@@ -109,3 +116,7 @@ Subjects = 30
 1. Gamer, M., Lemon, J., Fellows, I. and Singh, P. irr: Various Coefficients of Interrater Reliability and Agreement.
    R package. <https://CRAN.R-project.org/package=irr>
 2. Krippendorff, K., 2011. Computing Krippendorff's alpha-reliability. <https://repository.upenn.edu/asc_papers/43>
+3. McGraw, K. O. and Wong, S. P., 1996. Forming inferences about some intraclass correlation coefficients.
+   Psychological Methods, 1(1), 30-46. <https://doi.org/10.1037/1082-989X.1.1.30>
+4. McGraw, K. O. and Wong, S. P., 1996. "Forming inferences about some intraclass correlations coefficients":
+   Correction. Psychological Methods, 1(4), 390. <https://doi.org/10.1037/1082-989X.1.4.390>

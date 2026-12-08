@@ -187,14 +187,17 @@ def intraclass_correlation(
                 pvalue = float(1 - f.cdf(Fvalue, df1, df2))
 
                 # confidence interval (McGraw & Wong, 1996)
-                a = (nr * coeff) / (ns * (1 - coeff))
-                b = 1 + (nr * coeff * (ns - 1)) / (ns * (1 - coeff))
+                # NOTE: the correction to McGraw & Wong (1996), Psychological Methods 1(4), 390, replaces a and b of
+                # Table 7 by c and d without the factor k for ICC(A,k). irr 0.85 uses Table 7 as printed.
+                a = coeff / (ns * (1 - coeff))
+                b = 1 + (coeff * (ns - 1)) / (ns * (1 - coeff))
                 v = (a * MSc + b * MSe) ** 2 / ((a * MSc) ** 2 / (nr - 1) + (b * MSe) ** 2 / ((ns - 1) * (nr - 1)))
                 FL = f.ppf(1 - alpha / 2, ns - 1, v)
                 FU = f.ppf(1 - alpha / 2, v, ns - 1)
                 lbound = (ns * (MSr - FL * MSe)) / (FL * (MSc - MSe) + ns * MSr)
                 ubound = (ns * (FU * MSr - MSe)) / (MSc - MSe + ns * FU * MSr)
-                # NOTE: irr 0.85 also returns the inverted interval; we keep its values and only warn.
+                # NOTE: these bounds are the Spearman-Brown transform of the ICC(A,1) bounds (correction, 1(4), 390),
+                # which inverts when the ICC(A,1) lower bound is below -1/(k - 1). We keep the values and warn.
                 if lbound > ubound:
                     warnings.warn(
                         f"The confidence interval of {name} is inverted (lower bound {lbound:.3f} > upper bound "
