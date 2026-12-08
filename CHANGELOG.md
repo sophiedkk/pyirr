@@ -5,6 +5,14 @@ All notable changes to this project are documented in this file. The format foll
 
 ## [Unreleased]
 
+### Fixed
+
+- `intraclass_correlation` with `model="twoway"`, `mtype="agreement"` and `unit="average"` computes the confidence
+  interval with the degrees of freedom from the authors' correction to McGraw and Wong (1996),
+  <https://doi.org/10.1037/1082-989X.1.4.390>. irr 0.85 uses Table 7 as printed in the article, so the interval can
+  differ from irr's. It matches the exact references of Hiroyuki Tajima's audit on all 1,081 ICC datasets. The value
+  and the F test are unchanged.
+
 ## [0.85.2] - 2026-12-07
 
 ### Added

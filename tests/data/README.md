@@ -18,6 +18,7 @@ computed by `scripts/compare_with_irr/update_reference.fish`; its header names t
 
 `tajima_audit_kappa_icc.json.gz` holds the 2,712 Cohen's kappa, Fleiss' kappa and ICC datasets of the same
 replication package (all corpora), with the exact reference values from `outputs/reference.json` (`null` where the
-coefficient is undefined). Each entry has the dataset `id`, `family`, `corpus`, `units` and `reference`. Only the
-selection and the file format were changed. `test_kripp_alpha.py` also uses the exact alpha values for irr's example
+coefficient is undefined). Each entry has the dataset `id`, `family`, `corpus`, `units` and `reference`. The 1,081 ICC
+datasets of corpora C1 and C2 also have `reference_ci`: the exact 95% confidence interval of each ICC from
+`outputs/reference_se.json` (Study 3 of version 2). Only the selection and the file format were changed. `test_kripp_alpha.py` also uses the exact alpha values for irr's example
 datasets from `outputs/posthoc.json`.

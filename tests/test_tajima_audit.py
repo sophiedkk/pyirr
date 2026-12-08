@@ -24,6 +24,10 @@ ALPHA = json.loads(gzip.decompress((DATA / "krippendorff_alpha_audit.json.gz").r
 # NOTE: Tajima's study counts a value as matching the exact reference when it is within 1e-9 (SAP v1,
 # "match <= 1e-9"); the same bound applies to the metamorphic relations.
 TOLERANCE = 1e-9
+# NOTE: Study 3 of the audit counts a confidence bound as matching within 1e-6 (SAP v3, "Classification"),
+# because its reference computes F quantiles numerically.
+CI_TOLERANCE = 1e-6
+ICC_CI = [case for case in KAPPA_ICC if "reference_ci" in case]
 
 KAPPA2_WEIGHTS = {"None": "unweighted", "linear": "equal", "quadratic": "squared"}
 ICC_FORMS = {
@@ -105,6 +109,19 @@ def test_reference_value(case):
     values = coefficients(case["family"], case["units"])
     assert values.keys() == case["reference"].keys()
     mismatches = {key: (values[key], ref) for key, ref in case["reference"].items() if not same(values[key], ref)}
+    assert not mismatches, mismatches
+
+
+@pytest.mark.parametrize("case", ICC_CI, ids=lambda case: f"icc-ci-{case['id']}")
+def test_reference_confidence_interval(case):
+    ratings = np.array(case["units"], dtype=float)
+    mismatches = {}
+    with warnings.catch_warnings():
+        warnings.simplefilter("ignore", RuntimeWarning)  # inverted intervals warn; the bounds are still compared
+        for key, (lower, upper) in case["reference_ci"].items():
+            icc = intraclass_correlation(ratings, *ICC_FORMS[key])
+            if abs(icc.lower_bound - lower) > CI_TOLERANCE or abs(icc.upper_bound - upper) > CI_TOLERANCE:
+                mismatches[key] = ((icc.lower_bound, icc.upper_bound), (lower, upper))
     assert not mismatches, mismatches
 
 

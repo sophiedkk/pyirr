@@ -30,6 +30,16 @@ KNOWN_DIFFERENCES = {
     )
     for level in ("nominal", "ordinal", "interval", "ratio")
 }
+# Fields pyirr deliberately computes differently from irr, by case-name fragment, with the reason. The other fields of
+# these cases are still compared.
+KNOWN_FIELD_DIFFERENCES = {
+    "twoway agreement average": (
+        {"lbound", "ubound"},
+        "irr computes the degrees of freedom of the interval with Table 7 of McGraw and Wong (1996); pyirr uses "
+        "the c and d of their correction (Psychological Methods 1(4), 390). test_icc.py and test_tajima_audit.py "
+        "check the interval.",
+    )
+}
 
 anxiety, diagnoses, video, vision, nmm, gonio = (
     p.read_data(name) for name in ("anxiety", "diagnoses", "video", "vision", "nmm", "gonio")
@@ -212,8 +222,11 @@ def test_matches_irr(case_id: str) -> None:
         assert_close("value", result, expected["value"])
         return
 
+    skipped = {
+        name for fragment, (names, _) in KNOWN_FIELD_DIFFERENCES.items() if fragment in case_id for name in names
+    }
     for irr_name, attribute in ATTRIBUTES.items():
-        if irr_name in expected:
+        if irr_name in expected and irr_name not in skipped:
             assert_close(attribute, getattr(result, attribute), expected[irr_name])
     if "error" in expected:
         assert result.error == expected["error"]
